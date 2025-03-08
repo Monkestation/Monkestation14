@@ -1,5 +1,3 @@
-# SPDX-License-Identifier: AGPL-3.0-or-later
-
 - type: entity
   name: ore bag
   id: OreBag
@@ -8,22 +6,15 @@
   components:
   - type: MagnetPickup
   - type: Sprite
-    sprite: Objects/Specific/Mining/ore_bag.rsi
-    layers: # Lavaland Change
-    - state: icon
-      map: [ "enum.ToggleableVisuals.Layer" ]
+    sprite: _Starlight/Objects/Specific/Mining/ore_bag.rsi
+    state: icon
   - type: Clothing
-    sprite: Objects/Specific/Mining/ore_bag.rsi
+    sprite: _Starlight/Objects/Specific/Mining/ore_bag.rsi
     quickEquip: false
     slots:
     - belt
   - type: Item
     size: Ginormous
-    inhandVisuals: # Goob fixed inhand visuals
-      left:
-      - state: inhand-left
-      right:
-      - state: inhand-right
   - type: Storage
     maxItemSize: Normal
     grid:
@@ -35,32 +26,3 @@
         - ArtifactFragment
         - Ore
   - type: Dumpable
-  # Lavaland Change start
-  - type: OreBag
-  - type: ItemToggle
-    soundActivate:
-      collection: sparks
-      params:
-        variation: 0.250
-    soundDeactivate:
-      collection: sparks
-      params:
-        variation: 0.250
-  - type: Appearance
-  - type: GenericVisualizer
-    visuals:
-      enum.ToggleableVisuals.Enabled:
-        enum.ToggleableVisuals.Layer:
-          True: { state: orebag_on }
-          False: { state: icon }
-  # Lavaland Change end
-
-- type: entity
-  parent: OreBag
-  id: BorgOreBag
-  name: integrated ore bag
-  description: A large ore bag built into the frame of a mining cyborg.
-  components:
-    - type: Storage
-      grid:
-      - 0,0,9,5
