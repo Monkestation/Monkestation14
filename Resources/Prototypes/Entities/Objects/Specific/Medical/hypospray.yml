@@ -664,6 +664,8 @@
   name: combat medipen
   description: A single-dose, non-refillable medipen containing a chemical cocktail that treats most forms of damage.
   components:
+  - type: Fish # omu
+    difficulty: 0.023
   - type: Item
     inhandVisuals:
       left:
