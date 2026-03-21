@@ -43,6 +43,7 @@
     priority: 1
   - type: ApcPowerReceiver
     powerLoad: 200
+  - type: StationAiWhitelist # Omu
   - type: Rotatable
   - type: Transform
     noRot: false
@@ -113,6 +114,7 @@
       priority: 1
     - type: ApcPowerReceiver
       powerLoad: 200
+    - type: StationAiWhitelist # Omu
     - type: Rotatable
     - type: Transform
       noRot: false
@@ -239,6 +241,7 @@
   - type: GuideHelp
     guides:
     - PressureRegulator
+  - type: StationAiWhitelist # Omu
 
 - type: entity
   parent: GasBinaryBase
