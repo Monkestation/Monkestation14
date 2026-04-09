@@ -55,6 +55,7 @@
     - id: FoodSnackLollypopWrappedCarpEvil # Omu
     - id: CombatMedipen # Omu
     - id: MobXenomorphMaid # Omu
+    - id: MedkitCombatFilled
 
 # Fish from water
 - type: entityTable
@@ -112,8 +113,7 @@
     - id: FishBananiumOre
     - id: FishBluespaceOre
     - id: MobShark
-    - id: MedkitCombatFilled
-    - id: MaterialGoliathHide
+    - id: MaterialGoliathHide1
     
 # Omu end
 
