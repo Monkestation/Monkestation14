@@ -1524,6 +1524,7 @@
   - ArmorVest
   - ArmorVestSlim
   - SecurityOfficerWintercoat
+  - LongcoatBrigmedic # DeltaV Longcoats
 
 - type: loadoutGroup
   id: BrigmedicJobTrinkets

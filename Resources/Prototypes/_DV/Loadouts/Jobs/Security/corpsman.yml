@@ -1,0 +1,4 @@
+- type: loadout
+  id: LongcoatBrigmedic
+  equipment:
+    outerClothing: ClothingLongcoatBrigmedic
