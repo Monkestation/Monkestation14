@@ -1096,6 +1096,7 @@
   - BSOArmoredCoat # EE
   - BSOMarineVest # EE
   - BSOArmoredVest # EE
+  - BSOLongcoat # Omu
 
 - type: loadoutGroup
   id: BlueshieldOfficerNeck
