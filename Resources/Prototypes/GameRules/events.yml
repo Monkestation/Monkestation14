@@ -36,6 +36,7 @@
     - id: CrewletOmen # Omu
     - !type:NestedSelector # Goobstation
       tableId: FestiveEventTable
+    - id: SyndicateDeadDrop #Starlight
 
 - type: entityTable
   id: BasicAntagEventsTable
