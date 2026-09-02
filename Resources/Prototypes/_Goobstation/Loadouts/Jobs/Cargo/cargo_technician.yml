@@ -70,6 +70,7 @@
   - !type:SpeciesLoadoutEffect # Goobstation - EE Plasmeme Change.
     species:
     - Plasmaman
+  groupBy: "envirohelmstandard" # Omu
 
 - type: loadout
   id: CourierEnvirosuit
@@ -88,6 +89,7 @@
   - !type:SpeciesLoadoutEffect # Goobstation - EE Plasmeme Change.
     species:
     - Plasmaman
+  groupBy: "envirohelmstandard" # Omu
 
 - type: loadout
   id: CargoTechnicianOveralls
