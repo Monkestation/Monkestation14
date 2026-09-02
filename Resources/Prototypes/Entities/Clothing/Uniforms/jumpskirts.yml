@@ -295,17 +295,17 @@
   description: It's got a plus on it, that's a good thing right?
   components:
   - type: Sprite
-    sprite: _Goobstation/Clothing/Uniforms/Jumpskirt/Medical/paramedic.rsi # Goob
-  - type: Item # Goob
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        color: "#364660"
-      right:
-      - state: inhand-right
-        color: "#364660"
+    sprite: Clothing/Uniforms/Jumpskirt/paramedic.rsi # Omu, reverted to default textures
+  #  - type: Item # Omu, Now has its own inhand sprite
+  #    inhandVisuals:
+  #      left:
+  #      - state: inhand-left
+  #        color: "#364660"
+  #      right:
+  #      - state: inhand-right
+  #        color: "#364660"
   - type: Clothing
-    sprite: _Goobstation/Clothing/Uniforms/Jumpskirt/Medical/paramedic.rsi # Goob
+    sprite: Clothing/Uniforms/Jumpskirt/paramedic.rsi # Omu, reverted to default textures
 
 - type: entity
   parent: ClothingUniformSkirtBase
