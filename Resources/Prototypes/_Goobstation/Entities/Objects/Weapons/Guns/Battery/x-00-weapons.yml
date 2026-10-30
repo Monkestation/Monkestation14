@@ -40,6 +40,18 @@
     steps: 5
     zeroVisible: true
   - type: Appearance
+  - type: StealTarget #Omu
+    stealGroup: WeaponEnergyGunLawbringer #Omu
+  - type: RestrictById # Omu start, ID lock the HoS weapons like the Lawbringer
+    restrictMelee: true
+    restrictRanged: true
+    isEmaggable: true
+  - type: TriggerOnVoiceIdLocked
+    keyPhrase: "lawbringer-phrase"
+    listenRange: 1
+    holderOnly: true
+  - type: AccessReader
+    access: [['HeadOfSecurity']] # Omu end
 
 - type: entity
   name: X-6 "Threadripper"
@@ -88,6 +100,18 @@
     steps: 5
     zeroVisible: true
   - type: Appearance
+  - type: StealTarget #Omu
+    stealGroup: WeaponEnergyGunLawbringer #Omu
+  - type: RestrictById # Omu start, ID lock the HoS weapons like the Lawbringer
+    restrictMelee: true
+    restrictRanged: true
+    isEmaggable: true
+  - type: TriggerOnVoiceIdLocked
+    keyPhrase: "lawbringer-phrase"
+    listenRange: 1
+    holderOnly: true
+  - type: AccessReader
+    access: [['HeadOfSecurity']] # Omu end
 
 - type: entity
   name: X-12 "Flamberge"
@@ -128,6 +152,18 @@
     magState: mag
     steps: 5
     zeroVisible: true
+  - type: StealTarget #Omu start
+    stealGroup: WeaponEnergyGunLawbringer #Omu
+  - type: RestrictById # Omu, ID lock the HoS weapons like the Lawbringer
+    restrictMelee: true
+    restrictRanged: true
+    isEmaggable: true
+  - type: TriggerOnVoiceIdLocked
+    keyPhrase: "lawbringer-phrase"
+    listenRange: 1
+    holderOnly: true
+  - type: AccessReader
+    access: [['HeadOfSecurity']] # Omu end
 
 - type: entity
   name: X-18 "Ranought"
@@ -163,6 +199,9 @@
   - type: BatteryAmmoProvider
     proto: LaserSniper
     fireCost: 100
+  - type: BatterySelfRecharger # Omu start, self-recharging on all HoS weapons
+    autoRechargeRate: 20 # 5s per bullet
+    autoRechargePauseTime: 60 # Omu end
   - type: SpeedModifiedOnWield
     walkModifier: 0.80
     sprintModifier: 0.80
@@ -176,3 +215,15 @@
     magState: mag
     steps: 5
     zeroVisible: true
+  - type: StealTarget #Omu
+    stealGroup: WeaponEnergyGunLawbringer #Omu
+  - type: RestrictById # Omu start, ID lock the HoS weapons like the Lawbringer
+    restrictMelee: true
+    restrictRanged: true
+    isEmaggable: true
+  - type: TriggerOnVoiceIdLocked
+    keyPhrase: "lawbringer-phrase"
+    listenRange: 1
+    holderOnly: true
+  - type: AccessReader
+    access: [['HeadOfSecurity']] # Omu end
