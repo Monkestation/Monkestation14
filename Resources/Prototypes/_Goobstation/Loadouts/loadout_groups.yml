@@ -1104,6 +1104,7 @@
   loadouts:
   - BlueshieldOfficerOuterBlueshieldMantle
   - BlueshieldOfficerOuterBlueshieldMantleBlack # Omu
+  - BlueshieldOfficerOffcoat # Omu
   - BlueshieldOfficerEnsemble
 
 - type: loadoutGroup
