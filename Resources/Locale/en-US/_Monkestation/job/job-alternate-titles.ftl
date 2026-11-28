@@ -267,4 +267,5 @@ job-name-alt-secoff-1 = Security Operative
 job-name-alt-secoff-2 = Peacekeeper
 job-name-alt-secoff-3 = Guardsman
 job-name-alt-secoff-4 = Deputy
-job-name-alt-secoff-5 = Jr. Security Officer
+job-name-alt-secoff-5 = Hall Monitor
+job-name-alt-secoff-6 = Jr. Security Officer
