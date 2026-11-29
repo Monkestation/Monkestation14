@@ -789,6 +789,7 @@
     allowMovement: true
     name: ghost-role-information-shiva-name
     description: ghost-role-information-shiva-description
+    rules: ghost-role-information-sentientanimal-rules #Monke
   - type: GhostTakeoverAvailable # DeltaV
   - type: InteractionPopup
     successChance: 0.5 # spider is mean
@@ -835,7 +836,7 @@
     damage:
       types:
         Piercing: 8
-        Poison: 2 # Omu, Sleep poison instead of die poison
+        Poison: 8
   - type: Spider
     spawnsWebsAsNonPlayer: false
   - type: Grammar
@@ -850,25 +851,8 @@
     - FootstepSound
   - type: StealTarget
     stealGroup: AnimalShiva
-  - type: SolutionContainerManager # Omu start
-    solutions:
-      melee:
-        maxVol: 12
-  - type: SolutionRegeneration
-    solution: melee
-    generated:
-      reagents:
-      - ReagentId: Nocturine
-        Quantity: 0.1
-  - type: MeleeChemicalInjector
-    solution: melee
-    transferAmount: 3
-  - type: Access
-    tags:
-    - Security
-    - Brig
-  - type: Puller
-    needsHands: false # Omu end
+  - type: Puller #Omu
+    needsHands: false # Omu
   - type: LanguageKnowledge # Einstein Engines - Language
     speaks:
     - Xeno
