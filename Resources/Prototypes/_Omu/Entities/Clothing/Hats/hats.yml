@@ -15,3 +15,8 @@
     - HamsterWearable
     - MouseWearable # Goobstation
     - WhitelistChameleon
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+      HeadSide : HEAD

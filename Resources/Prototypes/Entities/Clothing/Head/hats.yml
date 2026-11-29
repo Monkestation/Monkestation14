@@ -631,11 +631,11 @@
     - MouseWearable # Goobstation
     - WhitelistChameleon
     # Omu Start
-#  - type: HideLayerClothing
-#    layers:
-#      Hair: HEAD
-#      HeadTop : HEAD
-#      HeadSide : HEAD
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+      HeadSide : HEAD
     # Omu End
 
 - type: entity
@@ -656,11 +656,11 @@
     - HamsterWearable
     - MouseWearable # Goobstation
     - WhitelistChameleon
-#  - type: HideLayerClothing
-#    layers:
-#      Hair: HEAD
-#      HeadTop : HEAD
-#      HeadSide : HEAD
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+      HeadSide : HEAD
     # Omu End
 
 - type: entity
@@ -681,11 +681,11 @@
     - HamsterWearable
     - MouseWearable # Goobstation
     - WhitelistChameleon
-#  - type: HideLayerClothing
-#    layers:
-#      Hair: HEAD
-#      HeadTop : HEAD
-#      HeadSide : HEAD
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+      HeadSide : HEAD
     # Omu End
 
 - type: entity
