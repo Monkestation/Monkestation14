@@ -12,3 +12,5 @@ ms-guide-entry-rules-silicon = Silicon Policy
 ms-guide-entry-rules-s1 = S1
 ms-guide-entry-rules-s2 = S2
 ms-guide-entry-rules-s3 = S3
+
+guide-entry-header = yes
