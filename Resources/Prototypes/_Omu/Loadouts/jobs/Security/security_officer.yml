@@ -14,3 +14,9 @@
   dummyEntity: OfficerGunCase
   equipment:
     pocket1: OfficerGunCase
+  
+# Jumpsuits / Jumpskirts
+- type: loadout
+  id: BlackRedUniform
+  equipment:
+    jumpsuit: ClothingUniformBlackRedSecUniform

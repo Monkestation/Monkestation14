@@ -187,5 +187,117 @@
   id: 22
   time: '2026-11-23T04:38:07Z'
   url: https://github.com/Monkestation/Monkestation14/pull/19
+- author: Blumbee
+  changes:
+  - message: Cargo, Service and Engineering lathes now properly alert to new research.
+    type: Tweak
+  id: 23
+  time: '2026-11-29T04:19:57Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/43
+- author: DuskTheSnep
+  changes:
+  - message: Resprited the EMT and Medical belts.
+    type: Tweak
+  id: 24
+  time: '2026-11-29T04:20:25Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/42
+- author: Natch, Blumbee, adamsogm
+  changes:
+  - message: Jobs can now be given a cosmetic alternate title in the character editor.
+      It shows on your ID, PDA, the crew manifest and your arrival announcement.
+    type: Add
+  id: 25
+  time: '2026-11-29T04:19:01Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/24
+- author: asterisksoda, Blumbee
+  changes:
+  - message: The Amber alert sound is now a different sound.
+    type: Tweak
+  id: 26
+  time: '2026-11-29T04:19:12Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/36
+- author: iamlcarus, Jerulean, Thesia000, Petraea, Duuckie
+  changes:
+  - message: Cadets no longer start with an MK58 magazine.
+    type: Fix
+  - message: Positronic brains are no longer deleted by maxing out organ damage.
+    type: Fix
+  - message: Surgery to repair destroyed positronic brains.
+    type: Add
+  - message: Arachnid now only have one organ of each type
+    type: Fix
+  - message: Fixed incorrect name of Super Salvage Equipment research
+    type: Fix
+  - message: Energy guns can now melee again.
+    type: Fix
+  - message: The energy shotgun now self-recharges again.
+    type: Fix
+  id: 27
+  time: '2026-11-24T23:29:54Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/23
+- author: Diggy
+  changes:
+  - message: Added two uniforms and a jacket to Cargo Technicians.
+    type: Add
+  - message: Added two uniforms for Quartermaster.
+    type: Add
+  - message: Added more outer clothing to the Blueshield Officer.
+    type: Add
+  - message: Added a jacket for Paramedic.
+    type: Add
+  - message: Added a new jacket for Brigmedic.
+    type: Add
+  - message: Added the parade uniform and new jackets for Head of Security and Head
+      of Personnel.
+    type: Add
+  - message: Added a new cloak and jacket to the Centdrobe.
+    type: Add
+  - message: Added a new cloak for the research director.
+    type: Add
+  id: 28
+  time: '2026-11-29T04:19:26Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/38
+- author: DuskTheSnep
+  changes:
+  - message: Resprited the handheld crew monitor, syndicate crew monitor, and BSO's
+      command monitor.
+    type: Tweak
+  id: 29
+  time: '2026-11-29T04:19:36Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/40
+- author: DuskTheSnep
+  changes:
+  - message: Resprited every bio suit, bio hood, and their associated lockers.
+    type: Tweak
+  id: 30
+  time: '2026-11-29T04:19:46Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/41
+- author: NikVolkov, JustAdler
+  changes:
+  - message: Command, Security, AI, CentCom, and some antag headsets now chime when
+      transmitting over the radio. Pay attention!
+    type: Add
+  - message: Audio settings includes a radio chimes mute toggle.
+    type: Add
+  id: 31
+  time: '2026-11-21T14:26:28Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/13
+- author: RadsammyT
+  changes:
+  - message: Salvage have been given their own pinpointers. They can be found in their
+      respective salvage lockers. They only lock onto an individual salvage ID, are
+      used for search-and-rescue operations, and reports on movement inactivity.
+    type: Add
+  id: 32
+  time: '2026-11-21T00:39:53Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/4
+- author: Blumbee, Alkheemist
+  changes:
+  - message: Thanks to the latest in NT technologies, Plasmaman can now wear select
+      hats atop their helmets.
+    type: Add
+  id: 33
+  time: '2026-11-21T00:39:27Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/2
 Name: Monkelog
 Order: -2
