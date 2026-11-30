@@ -30,7 +30,7 @@
 - type: bark
   id: Berb
   name: Berb
-  volume: 1
+  volume: 0.7
   frequency: 0.6
   soundCollection:
     collection: BerbBark
@@ -49,10 +49,10 @@
 - type: bark
   id: Tok
   name: Tok
-  volume: 1
+  volume: 1.5
   frequency: 0.6
-  minPitch: 0.9
-  maxPitch: 1.1
+  minPitch: 0.7
+  maxPitch: 0.9
   soundCollection:
     collection: TokBark
 
@@ -70,7 +70,7 @@
 - type: bark
   id: Yaap
   name: Yaap
-  volume: 1
+  volume: 0.9
   frequency: 0.7
   minPitch: 0.9
   maxPitch: 1.1
