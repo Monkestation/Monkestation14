@@ -1926,6 +1926,48 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.ToTable("whitelist", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Shared.Database.MonkestationTokenPurchase", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("monkestation_token_purchases_id");
+
+                    b.Property<Guid?>("GrantingAdmin")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("granting_admin");
+
+                    b.Property<int>("PurchaseRound")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("purchase_round");
+
+                    b.Property<string>("TokenType")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("token_type");
+
+                    b.Property<int?>("UsedRound")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("used_round");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("user_id");
+
+                    b.Property<Guid?>("UsingAdmin")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("using_admin");
+
+                    b.HasKey("Id")
+                        .HasName("PK_monkestation_token_purchases");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("UserId", "TokenType", "UsedRound");
+
+                    b.ToTable("monkestation_token_purchases", (string)null);
+                });
+
             modelBuilder.Entity("PlayerRound", b =>
                 {
                     b.Property<int>("PlayersId")

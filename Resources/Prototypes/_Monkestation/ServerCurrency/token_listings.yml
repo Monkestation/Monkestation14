@@ -1,0 +1,7 @@
+- type: tokenListing
+  id: AntagToken
+  name: ms-balanceui-shop-buy-token-antag
+  label: ms-balanceui-shop-token-antag
+  description: ms-balanceui-shop-buy-token-antag-desc
+  price: 3000
+  selfServiceData: !type:AntagTokenUseData

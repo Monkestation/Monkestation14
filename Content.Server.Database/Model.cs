@@ -70,6 +70,8 @@ namespace Content.Server.Database
 
         // Monkestation Begin
         public DbSet<MonkestationRoleTimeExemption> MonkestationRoleTimeExemptions { get; set; } = default!;
+
+        public DbSet<MonkestationTokenPurchase> MonkestationTokenPurchases { get; set; } = default!;
         // Monkestation End
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
@@ -443,6 +445,11 @@ namespace Content.Server.Database
             // Monkestation Begin
             modelBuilder.Entity<MonkestationRoleTimeExemption>()
                 .HasIndex(e => e.UserId);
+
+            modelBuilder.Entity<MonkestationTokenPurchase>()
+                .HasIndex(e => e.UserId);
+            modelBuilder.Entity<MonkestationTokenPurchase>()
+                .HasIndex(e => new { e.UserId, e.TokenType, e.UsedRound });
             // Monkestation End
         }
 
@@ -552,7 +559,7 @@ namespace Content.Server.Database
 
         public string JobName { get; set; } = null!;
         public string AlternateTitle { get; set; } = null!;
-    }    
+    }
     public class PlayerJobPriority
     {
         public int Id { get; set; }
@@ -1270,6 +1277,44 @@ namespace Content.Server.Database
         /// The userid this exemption applies to
         /// </summary>
         public required Guid UserId { get; set; }
+    }
+
+    /// <summary>
+    /// A record of a purchase of a token from the store
+    /// </summary>
+    public class MonkestationTokenPurchase
+    {
+        public int Id { get; set; }
+
+        /// <summary>
+        /// The userid this token belongs to
+        /// </summary>
+        public required Guid UserId { get; set; }
+
+        /// <summary>
+        /// The prototype id of the token
+        /// </summary>
+        public required string TokenType { get; set; }
+
+        /// <summary>
+        /// The round the token was purchased during
+        /// </summary>
+        public required int PurchaseRound { get; set; }
+
+        /// <summary>
+        /// The admin who granted this token, null if the token was purchased
+        /// </summary>
+        public Guid? GrantingAdmin { get; set; }
+
+        /// <summary>
+        /// The round the token was used
+        /// </summary>
+        public int? UsedRound { get; set; }
+
+        /// <summary>
+        /// The admin who marked the token as used, null if unused or used through self service
+        /// </summary>
+        public Guid? UsingAdmin { get; set; }
     }
     // End Monkestation
 }

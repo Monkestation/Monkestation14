@@ -2027,6 +2027,50 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.ToTable("whitelist", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Shared.Database.MonkestationTokenPurchase", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasColumnName("monkestation_token_purchases_id");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<Guid?>("GrantingAdmin")
+                        .HasColumnType("uuid")
+                        .HasColumnName("granting_admin");
+
+                    b.Property<int>("PurchaseRound")
+                        .HasColumnType("integer")
+                        .HasColumnName("purchase_round");
+
+                    b.Property<string>("TokenType")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("token_type");
+
+                    b.Property<int?>("UsedRound")
+                        .HasColumnType("integer")
+                        .HasColumnName("used_round");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("user_id");
+
+                    b.Property<Guid?>("UsingAdmin")
+                        .HasColumnType("uuid")
+                        .HasColumnName("using_admin");
+
+                    b.HasKey("Id")
+                        .HasName("PK_monkestation_token_purchases");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("UserId", "TokenType", "UsedRound");
+
+                    b.ToTable("monkestation_token_purchases", (string)null);
+                });
+
             modelBuilder.Entity("PlayerRound", b =>
                 {
                     b.Property<int>("PlayersId")

@@ -5,7 +5,6 @@ using System.Linq;
 using Content.Shared.Random.Helpers; // Goobstation
 using Robust.Shared.Player;
 using Robust.Shared.Random;
-using Robust.Shared.Utility;
 
 namespace Content.Server.Antag;
 

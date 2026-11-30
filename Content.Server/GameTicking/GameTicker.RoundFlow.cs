@@ -32,6 +32,7 @@ using Content.Shared.Mobs;
 using Content.Shared.Mobs.Components;
 using Content.Shared.FixedPoint;
 using Content.Goobstation.Shared.Mind.Components;
+using Content.Server._Monkestation.Tokens;
 using Content.Server.Maps;
 using Content.Shared.Maps;
 using Content.Shared.Damage.Components;
@@ -51,6 +52,10 @@ namespace Content.Server.GameTicking
         [Dependency] private readonly RoleSystem _role = default!;
         [Dependency] private readonly ITaskManager _taskManager = default!;
         [Dependency] private readonly SiliconLawSystem _law = default!; // Omu - End of Round Silicon Summary
+
+        // Monkestation edit start
+        [Dependency] private readonly AntagTokenManager _antagTokens = default!;
+        // Monkestation edit end
 
         private static readonly Counter RoundNumberMetric = Metrics.CreateCounter(
             "ss14_round_number",
@@ -744,6 +749,8 @@ namespace Content.Server.GameTicking
             ResettingCleanup();
             IncrementRoundNumber();
             SendRoundStartingDiscordMessage();
+
+            _antagTokens.ResetTokens(); // Monkestation edit
 
             if (!LobbyEnabled)
             {

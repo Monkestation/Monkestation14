@@ -699,6 +699,67 @@ namespace Content.Server.Database
             await db.DbContext.MonkestationRoleTimeExemptions.AddRangeAsync(data);
             await db.DbContext.SaveChangesAsync();
         }
+
+        public async Task<List<MonkestationTokenPurchase>> GetTokenPurchases(Guid player, CancellationToken cancel)
+        {
+            await using var db = await GetDb(cancel);
+
+            return await db.DbContext.MonkestationTokenPurchases
+                .Where(r => r.UserId == player)
+                .ToListAsync(cancel);
+        }
+
+        public async Task<List<MonkestationTokenPurchase>> GetTokenPurchases(Guid player)
+        {
+            await using var db = await GetDb();
+
+            return await db.DbContext.MonkestationTokenPurchases
+                .Where(r => r.UserId == player)
+                .ToListAsync();
+        }
+
+        public async Task<MonkestationTokenPurchase?> GetUnusedTokenOfType(Guid player, string tokenType)
+        {
+            await using var db = await GetDb();
+
+            return await db.DbContext.MonkestationTokenPurchases
+                .Where(r => r.UserId == player && r.TokenType == tokenType && r.UsedRound == null)
+                .OrderBy(r => r.Id)
+                .FirstOrDefaultAsync();
+        }
+
+        public async Task<MonkestationTokenPurchase?> GetUnusedTokenOfType(Guid player, string tokenType, CancellationToken cancellationToken)
+        {
+            await using var db = await GetDb(cancellationToken);
+
+            return await db.DbContext.MonkestationTokenPurchases
+                .Where(r => r.UserId == player && r.TokenType == tokenType)
+                .OrderBy(r => r.Id)
+                .FirstOrDefaultAsync(cancellationToken);
+        }
+
+        public async Task AddTokenPurchase(Guid userId, string tokenType, int roundId, Guid? admin)
+        {
+            var data = new MonkestationTokenPurchase()
+            {
+                UserId = userId,
+                TokenType = tokenType,
+                PurchaseRound = roundId,
+                GrantingAdmin = admin,
+            };
+            await using var db = await GetDb();
+            await db.DbContext.MonkestationTokenPurchases.AddAsync(data);
+            await db.DbContext.SaveChangesAsync();
+        }
+
+        public async Task EditTokenPurchase(int id, int round, Guid? admin)
+        {
+            await using var db = await GetDb();
+            var purchase = await db.DbContext.MonkestationTokenPurchases.Where(purchase => purchase.Id == id).SingleAsync();
+            purchase.UsedRound = round;
+            purchase.UsingAdmin = admin;
+            await db.DbContext.SaveChangesAsync();
+        }
         // Monkestation end
 
         #endregion
