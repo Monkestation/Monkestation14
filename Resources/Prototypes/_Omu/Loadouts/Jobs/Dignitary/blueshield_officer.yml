@@ -44,4 +44,11 @@
   equipment:
     neck: ClothingNeckMantleTwoBlueshield
 
-
+# boots
+- type: loadout
+  id: BSOAdvancedJackBoots
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorBlueshieldOfficer
+  equipment:
+    shoes: ClothingShoesBootsBSOJackAdvancedFilled
