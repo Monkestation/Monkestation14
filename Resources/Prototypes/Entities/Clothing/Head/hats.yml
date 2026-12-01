@@ -620,9 +620,35 @@
   description: A blue cap surgeons wear during operations. Keeps their hair from tickling your internal organs.
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hats/surgcap_blue.rsi
+    sprite: _Omu/Clothing/Hats/surgcap_blue.rsi # Omu
   - type: Clothing
-    sprite: Clothing/Head/Hats/surgcap_blue.rsi
+    sprite: _Omu/Clothing/Hats/surgcap_blue.rsi # Omu
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
+    - HamsterWearable
+    - MouseWearable # Goobstation
+    - WhitelistChameleon
+    # Omu Start
+  - type: HideLayerClothing
+    layers:
+      Hair: HEAD
+      HeadTop : HEAD
+      HeadSide : HEAD
+    # Omu End
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingHeadHatSurgcapGreen
+  name: green surgical cap
+  description: A green cap surgeons wear during operations. Keeps their hair from tickling your internal organs.
+  components:
+  - type: Sprite
+    sprite: _Omu/Clothing/Hats/surgcap_green.rsi # Omu
+  - type: Clothing
+    sprite: _Omu/Clothing/Hats/surgcap_green.rsi # Omu
+    # Omu Start
   - type: Tag
     tags:
     - ClothMade
@@ -635,22 +661,7 @@
       Hair: HEAD
       HeadTop : HEAD
       HeadSide : HEAD
-
-- type: entity
-  parent: ClothingHeadBase
-  id: ClothingHeadHatSurgcapGreen
-  name: green surgical cap
-  description: A green cap surgeons wear during operations. Keeps their hair from tickling your internal organs.
-  components:
-  - type: Sprite
-    sprite: Clothing/Head/Hats/surgcap_green.rsi
-  - type: Clothing
-    sprite: Clothing/Head/Hats/surgcap_green.rsi
-  - type: HideLayerClothing
-    layers:
-      Hair: HEAD
-      HeadTop : HEAD
-      HeadSide : HEAD
+    # Omu End
 
 - type: entity
   parent: ClothingHeadBase
@@ -659,14 +670,23 @@
   description: A purple cap surgeons wear during operations. Keeps their hair from tickling your internal organs.
   components:
   - type: Sprite
-    sprite: Clothing/Head/Hats/surgcap_purple.rsi
+    sprite: _Omu/Clothing/Hats/surgcap_purple.rsi # Omu
   - type: Clothing
-    sprite: Clothing/Head/Hats/surgcap_purple.rsi
+    sprite: _Omu/Clothing/Hats/surgcap_purple.rsi # Omu
+    # Omu Start
+  - type: Tag
+    tags:
+    - ClothMade
+    - Recyclable
+    - HamsterWearable
+    - MouseWearable # Goobstation
+    - WhitelistChameleon
   - type: HideLayerClothing
     layers:
       Hair: HEAD
       HeadTop : HEAD
       HeadSide : HEAD
+    # Omu End
 
 - type: entity
   parent: ClothingHeadBase
