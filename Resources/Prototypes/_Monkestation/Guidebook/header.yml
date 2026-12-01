@@ -1,0 +1,7 @@
+- type: guideEntry
+  id: Header
+  name: guide-entry-header
+  text: "/ServerInfo/_Monkestation/Guidebook/header.xml"
+  children:
+  - Antagonists
+  - MartialArts # Goobstation - idk where to put it
