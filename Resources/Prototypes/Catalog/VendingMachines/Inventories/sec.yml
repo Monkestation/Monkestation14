@@ -11,6 +11,7 @@
     GrenadeStinger: 4
     Flash: 5
     Tourniquet: 5
+    SecurityPrybar: 8 # Omu; this should be enough for most Sec teams
     FlashlightSeclite: 5
     ClothingEyesGlassesSunglasses: 4 # Goobstation
     ClothingEyesHudSecurity: 2
@@ -34,6 +35,7 @@
     CartridgeSaline: 2
     CartridgeBicaridine: 2
     CartridgeDermaline: 2 # Goobstation - end
+
   # security officers need to follow a diet regimen!
   contrabandInventory:
     WeaponMeleeNeedle: 2
