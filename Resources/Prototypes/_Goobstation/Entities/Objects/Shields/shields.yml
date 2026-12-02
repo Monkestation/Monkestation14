@@ -20,8 +20,6 @@
     - type: ItemToggleActiveSound
       activeSound:
         path: /Audio/_Goobstation/Weapons/Effects/nanotrasenenergyhum.ogg
-        params: # Omu
-          volume: -3
     - type: ItemToggleSize
       activatedSize: Ginormous
     - type: Clothing
