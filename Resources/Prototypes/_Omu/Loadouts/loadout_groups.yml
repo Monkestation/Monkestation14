@@ -6,5 +6,25 @@
   minLimit: 1
   maxLimit: 1
   loadouts:
+  - OfficerGunCase
   - SecurityOfficerMk58
   - WeaponPistolMk58Gold
+
+- type: loadoutGroup
+  id: TrinketsSecurityDetective
+  name: loadout-group-detective-gun
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - DetectiveWeaponRevolverInspector 
+
+- type: loadoutGroup
+  id: TrinketsSecurityBrigmed
+  name: loadout-group-security-gun
+  minLimit: 1
+  maxLimit: 1
+  loadouts:
+  - BrigMedCase 
+  - SecurityOfficerMk58
+  - WeaponPistolMk58Gold
+  - WeaponDisablerSMG
