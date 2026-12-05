@@ -461,7 +461,7 @@ public sealed partial class CrewletBrainSystem
         }
     }
 
-    private DoAfter? OwnerDoAfter(EntityUid owner, ushort index)
+    private Content.Shared.DoAfter.DoAfter? OwnerDoAfter(EntityUid owner, ushort index)
     {
         if (!TryComp<DoAfterComponent>(owner, out var doAfters))
             return null;
