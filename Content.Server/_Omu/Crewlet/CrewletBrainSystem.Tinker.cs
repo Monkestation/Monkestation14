@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 
 using System.Numerics;
-using Content.Shared._Omu.Paper;
+//using Content.Shared._Omu.Paper;
 using Content.Shared.Paper;
 using Robust.Shared.Map;
 using Robust.Shared.Random;

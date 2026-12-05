@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: MIT
 
 using System.Numerics;
-using Content.Common._Omu.Paper;
+//using Content.Common._Omu.Paper;
 using Content.Shared._Omu.Crewlet;
 using Content.Server._DV.Paper;
 using Content.Server.Chat.Systems;
@@ -65,13 +65,13 @@ namespace Content.Server._Omu.Crewlet;
 public sealed partial class CrewletBrainSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly IMapManager _mapManager = default!;
+    [Dependency] private readonly SharedMapSystem _mapManager = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly AccessReaderSystem _accessReader = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly ChatSystem _chat = default!;
-    [Dependency] private readonly CommonSignatureFontSystem _signatureFont = default!;
+    //[Dependency] private readonly CommonSignatureFontSystem _signatureFont = default!;
     [Dependency] private readonly CrewletMergeSystem _merge = default!;
     [Dependency] private readonly CrewletReputationSystem _reputation = default!;
     [Dependency] private readonly CrewletSystem _crewlet = default!;
