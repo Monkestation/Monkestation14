@@ -3,7 +3,7 @@
 using Content.Shared._Omu.Crewlet;
 using Content.Server.Verbs;
 using Content.Shared.Chat;
-using Content.Shared.Damage;
+using Content.Shared.Damage.Systems;
 using Content.Shared.Examine;
 using Content.Shared.IdentityManagement;
 using Content.Shared.Input;

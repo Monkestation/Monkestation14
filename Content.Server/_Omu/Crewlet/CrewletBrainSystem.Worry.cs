@@ -2,7 +2,7 @@
 
 using System.Numerics;
 using Content.Shared.FixedPoint;
-using Content.Shared.Damage;
+using Content.Shared.Damage.Systems;
 using Robust.Shared.Map;
 
 namespace Content.Server._Omu.Crewlet;

@@ -44,7 +44,6 @@ public sealed class CrewletGestationSystem : EntitySystem
 
         _humanoidQuery = GetEntityQuery<HumanoidAppearanceComponent>();
 
-        SubscribeLocalEvent<BloodstreamComponent, TargetBeforeInjectEvent>(OnBeforeInject);
         SubscribeLocalEvent<BloodstreamComponent, SolutionContainerChangedEvent>(OnBloodChanged);
         SubscribeLocalEvent<CrewletGestationComponent, EntityUnpausedEvent>(OnUnpaused);
         SubscribeLocalEvent<PrototypesReloadedEventArgs>(OnPrototypesReloaded);
@@ -153,12 +152,6 @@ public sealed class CrewletGestationSystem : EntitySystem
             LogImpact.Medium,
             $"{ToPrettyString(host):target} grew {ToPrettyString(crewlet.Value):entity}"
             + $" following {ToPrettyString(owner):user}");
-    }
-
-    private void OnBeforeInject(Entity<BloodstreamComponent> ent, ref TargetBeforeInjectEvent args)
-    {
-        if (!args.Cancelled)
-            _injection = (ent.Owner, args.EntityUsingInjector, _timing.CurTick);
     }
 
     private void OnBloodChanged(Entity<BloodstreamComponent> ent, ref SolutionContainerChangedEvent args)

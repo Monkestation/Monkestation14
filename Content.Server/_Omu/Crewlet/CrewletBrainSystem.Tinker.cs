@@ -366,8 +366,8 @@ public sealed partial class CrewletBrainSystem
                     || !_actionBlocker.CanInteract(ent, paper))
                     return false;
 
-                var font = _signatureFont.GetFont(owner, pen) ?? DefaultSignatureFont;
-                EnsureComp<SignatureFontComponent>(ent).Font = font;
+            //    var font = _signatureFont.GetFont(owner, pen) ?? DefaultSignatureFont;
+            //    EnsureComp<SignatureFontComponent>(ent).Font = font;
                 return _signature.TrySignPaper((paper, sheet), ent, pen);
             case CrewletToolAction.Activate:
                 if (brain.ToolTarget is not { } device)

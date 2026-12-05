@@ -15,7 +15,7 @@ using Content.Shared._Shitmed.Targeting;
 using Content.Shared.Chat;
 using Content.Shared.Cloning;
 using Content.Shared.Cloning.Events;
-using Content.Shared.Damage;
+using Content.Shared.Damage.Systems;
 using Content.Shared.Damage.Components;
 using Content.Shared.Hands.EntitySystems;
 using Content.Shared.Humanoid;
@@ -225,11 +225,10 @@ public sealed class CrewletSystem : EntitySystem
             if (damageable.TotalDamage <= 0 || !regen.AllowedStates.Contains(mobState.CurrentState))
                 continue;
 
-            _damageable.TryChangeDamage(uid,
+            _damageable.TryChangeDamage((uid, damageable),
                 regen.Damage,
                 true,
                 false,
-                damageable,
                 targetPart: TargetBodyPart.All,
                 splitDamage: SplitDamageBehavior.SplitEnsureAll);
         }
