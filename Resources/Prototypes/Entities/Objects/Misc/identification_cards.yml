@@ -148,6 +148,10 @@
   - type: Shreddable
     shredderState: shredding_gold
   # </Goob>
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/captain.ogg
+
 
 - type: entity
   parent: IDCardStandard
@@ -160,18 +164,24 @@
     - state: idsecurityofficer
   - type: PresetIdCard
     job: SecurityOfficer
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/secoff.ogg
 
 - type: entity
   parent: IDCardStandard
   id: WardenIDCard
   name: warden ID card
   components:
-    - type: Sprite
-      layers:
-        - state: default
-        - state: idwarden
-    - type: PresetIdCard
-      job: Warden
+  - type: Sprite
+    layers:
+      - state: default
+      - state: idwarden
+  - type: PresetIdCard
+    job: Warden
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/secoff.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -264,6 +274,9 @@
       heldPrefix: silver
     - type: PresetIdCard
       job: Quartermaster
+    - type: RadioChime # Monke
+      sound:
+        path: /Audio/_Starlight/Effects/Radio/qm.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -428,6 +441,9 @@
     heldPrefix: silver
   - type: PresetIdCard
     job: ChiefEngineer
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/ce.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -442,6 +458,9 @@
     heldPrefix: silver
   - type: PresetIdCard
     job: ChiefMedicalOfficer
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/cmo.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -456,6 +475,9 @@
     heldPrefix: silver
   - type: PresetIdCard
     job: ResearchDirector
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/rd.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -470,6 +492,9 @@
     heldPrefix: silver
   - type: PresetIdCard
     job: HeadOfSecurity
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/hos.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -497,6 +522,9 @@
     - state: idbrigmedic
   - type: PresetIdCard # goob
     job: Brigmedic
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/brigmedic.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -513,6 +541,9 @@
     job: CentralCommandOfficial
   - type: NanoChatCard # DeltaV
     listNumber: false
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/cc.ogg
 
 - type: entity
   parent: IDCardStandard
@@ -703,6 +734,9 @@
     - SyndicateAgent
   - type: NanoChatCard # DeltaV
     listNumber: false
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/marauder.ogg
 
 - type: entity
   parent: [ SyndicateIDCard, BaseSyndicateContraband ]
@@ -904,6 +938,9 @@
     layers:
     - state: default
     - state: idseniorofficer
+  - type: RadioChime # Monke
+    sound:
+      path: /Audio/_Starlight/Effects/Radio/secoff.ogg
 
 - type: entity
   parent: IDCardStandard
