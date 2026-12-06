@@ -66,7 +66,6 @@ namespace Content.Server._Omu.Crewlet;
 public sealed partial class CrewletBrainSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
-    [Dependency] private readonly SharedMapSystem _mapManager = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly AccessReaderSystem _accessReader = default!;
