@@ -11,17 +11,6 @@
 
 - type: entity
   parent: ClothingHeadEnvirohelmBase
-  id: ClothingHeadEnvirohelmSeniorChemist
-  name: senior chemist envirosuit helmet
-  description: A robust containment helmet, for only the most experienced chemists. Somehow, the inside smells of bratwurst.
-  components:
-  - type: Sprite
-    sprite: _Omu/Clothing/Head/Envirohelms/senior_chemist.rsi
-  - type: Clothing
-    sprite: _Omu/Clothing/Head/Envirohelms/senior_chemist.rsi
-
-- type: entity
-  parent: ClothingHeadEnvirohelmBase
   id: ClothingHeadEnvirohelmSeniorEngineer
   name: senior engineer envirosuit helmet
   description: A special helmet painted the colors of engineering and atmospherics, with a robust auto-darkening lens for long supermatter tans.

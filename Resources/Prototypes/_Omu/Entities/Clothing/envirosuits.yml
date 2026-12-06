@@ -11,17 +11,6 @@
 
 - type: entity
   parent: ClothingUniformEnvirosuitBase
-  id: ClothingUniformEnvirosuitSeniorChemist
-  name: senior chemist envirosuit
-  description: This heavy suit is a sign of skill, prestige, and alchemical prowess. Every burn mark is carried with pride.
-  components:
-  - type: Sprite
-    sprite: _Omu/Clothing/Uniforms/Envirosuits/senior_chemist.rsi
-  - type: Clothing
-    sprite: _Omu/Clothing/Uniforms/Envirosuits/senior_chemist.rsi
-
-- type: entity
-  parent: ClothingUniformEnvirosuitBase
   id: ClothingUniformEnvirosuitSeniorEngineer
   name: senior engineer envirosuit
   description: This jumpsuit and its barely-fitting overalls are a mark of engineering skill and prestige.

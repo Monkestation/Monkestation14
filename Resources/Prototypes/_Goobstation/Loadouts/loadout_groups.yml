@@ -96,7 +96,6 @@
   maxLimit: 1
   loadouts:
   - ChiefMedicalOfficerEnvirohelm
-  - CMOVetEnvirohelm # Omu
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerEnvirosuit
@@ -105,7 +104,6 @@
   maxLimit: 1
   loadouts:
   - ChiefMedicalOfficerEnvirosuit
-  - CMOVetEnvirosuit # Omu
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerEnvirogloves
@@ -1434,7 +1432,6 @@
   loadouts:
   - ChemistEnvirohelm
   - SeniorPhysicianEnvirohelm # Omu
-  - SeniorChemistEnvirohelm # Omu
 
 - type: loadoutGroup
   id: ChemistEnvirosuit
@@ -1444,7 +1441,6 @@
   loadouts:
   - ChemistEnvirosuit
   - SeniorPhysicianEnvirosuit # Omu
-  - SeniorChemistEnvirosuit # Omu
 
 - type: loadoutGroup
   id: ChemistEnvirogloves
