@@ -27,6 +27,7 @@ using Content.Shared.StatusIcon; // Goobstation
 using Content.Goobstation.Shared.Radio; // Goobstation
 using Content.Shared.Ghost; // Nuclear-14
 using Content.Shared._Starlight.Radio.Components; // Starlight
+using Content.Shared._Monke.Radio.Systems; // Monke
 
 namespace Content.Server.Radio.EntitySystems;
 
@@ -44,6 +45,7 @@ public sealed partial class RadioSystem : EntitySystem
     [Dependency] private readonly RadioJobIconSystem _radioIconSystem = default!; // Goobstation - radio icons
     [Dependency] private readonly LanguageSystem _language = default!; // Einstein Engines - Language
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!; // Goobstation - Whitelisted radio channels
+    [Dependency] private readonly RadioChimeSystem _radioChimeSystem = default!; // Monke - ID card based chimes
 
     // set used to prevent radio feedback loops.
     private readonly HashSet<string> _messages = new();
@@ -210,6 +212,11 @@ public sealed partial class RadioSystem : EntitySystem
             msg.Chime = chime.Sound;
             notUdsMsg.Chime = chime.Sound;
         }
+        else if (_radioChimeSystem.TryGetJobChime(messageSource, out chime)) // Monke - Check for a radio chime on ID card
+        {
+            msg.Chime = chime.Sound;
+            notUdsMsg.Chime = chime.Sound;
+        } // End Monke
         // Starlight end
 
         var sendAttemptEv = new RadioSendAttemptEvent(channel, radioSource);
