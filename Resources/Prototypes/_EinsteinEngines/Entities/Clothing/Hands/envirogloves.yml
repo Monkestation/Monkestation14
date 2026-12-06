@@ -649,38 +649,6 @@
 
 - type: entity
   parent: ClothingHandsGlovesEnviroglovesBase
-  id: ClothingHandsGlovesEnviroglovesAdminAssistant
-  name: administrative assistant's envirogloves
-  description: Covers up those scandalous boney hands.
-  components:
-  - type: Sprite
-    #sprite: Clothing/Hands/Gloves/Color/color.rsi # Omu
-    sprite: _Omu/Clothing/Hands/Gloves/Envirogloves/color.rsi # Omu
-    layers:
-    - state: icon
-      color: "#315266"
-  - type: Item
-    #sprite: Clothing/Hands/Gloves/Color/color.rsi # Omu
-    sprite: _Omu/Clothing/Hands/Gloves/Envirogloves/color.rsi # Omu
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        color: "#315266"
-      right:
-      - state: inhand-right
-        color: "#315266"
-  - type: Clothing
-    #sprite: Clothing/Hands/Gloves/Color/color.rsi # Omu
-    sprite: _Omu/Clothing/Hands/Gloves/Envirogloves/color.rsi # Omu
-    clothingVisuals:
-      gloves:
-      - state: equipped-HAND
-        color: "#315266"
-  - type: Fiber
-    fiberColor: fibers-blue
-
-- type: entity
-  parent: ClothingHandsGlovesEnviroglovesBase
   id: ClothingHandsGlovesEnviroglovesColorDarkGreen
   name: dark green envirogloves
   description: Covers up those scandalous boney hands.

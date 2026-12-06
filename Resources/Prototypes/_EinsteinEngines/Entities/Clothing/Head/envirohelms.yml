@@ -982,46 +982,6 @@
 
 - type: entity
   parent: ClothingHeadEnvirohelmCustomBase
-  id: ClothingHeadEnvirohelmAdminAssistant
-  name: administrative assistant's envirosuit helmet
-  description: A white envirosuit helmet with dark blue stripes.
-  components:
-  - type: Sprite
-    layers:
-    - state: icon
-      color: "#ffffff"
-    - state: accent-icon
-      color: "#315266"
-    - state: visor-icon
-    - state: icon-flash
-      visible: false
-      shader: unshaded
-      map: [ "light" ]
-  - type: Item
-    inhandVisuals:
-      left:
-      - state: inhand-left
-        color: "#ffffff"
-      - state: accent-inhand-left
-        color: "#315266"
-      - state: visor-inhand-left
-      right:
-      - state: inhand-right
-        color: "#ffffff"
-      - state: accent-inhand-right
-        color: "#315266"
-      - state: visor-inhand-right
-  - type: Clothing
-    clothingVisuals:
-      head:
-      - state: equipped-HELMET
-        color: "#ffffff"
-      - state: accent-equipped-HELMET
-        color: "#315266"
-      - state: visor-equipped-HELMET
-
-- type: entity
-  parent: ClothingHeadEnvirohelmCustomBase
   id: ClothingHeadEnvirohelmBlackPink
   name: black pink envirosuit helmet
   description: How you like that envirosuit helmet?
