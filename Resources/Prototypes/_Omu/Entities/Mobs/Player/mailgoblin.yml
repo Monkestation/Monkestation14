@@ -1,7 +1,7 @@
 - type: entity
   name: mail goblin
   id: MobMailGoblin
-  parent: [SimpleSpaceMobBase, DVNodeCrawler] # Omu, add DVNodeCrawler
+  parent: SimpleSpaceMobBase
   description: A tamed, slightly more fruity floor goblin that got a job. Neither delamination, singuloose, nor terrorist attack will stop it from delivering mail.
   components:
   - type: Sprite
@@ -67,7 +67,7 @@
   - type: NpcFactionMember
     factions:
     - SimpleNeutral
-  #- type: VentCrawler # Omu, use nodecrawler
+  - type: VentCrawler 
   - type: MeleeWeapon
     soundHit:
       path: /Audio/Effects/bite.ogg
