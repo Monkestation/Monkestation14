@@ -5,9 +5,9 @@
   playTimeTracker: JobMailGoblin
   overrideConsoleVisibility: false
   guides: # goobstation
-  - CourierSOP
+  - CargoSOP
   - Cargo
-  icon: "JobIconCourier"
+  icon: "JobIconCargoTechnician"
   supervisors: job-supervisors-qm
   canBeAntag: false
   goobcoins: 10 #Goob content
