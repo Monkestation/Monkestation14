@@ -112,7 +112,7 @@
 - type: announcementSound
   id: BlobCritical
   defaultSound:
-    path: /Audio/StationEvents/blobin_time.ogg
+    path: /Audio/_Goobstation/StationEvents/blobin_time.ogg
 
 - type: announcementSound
   id: HisGraceAscension
@@ -222,4 +222,4 @@
 - type: announcementSound
   id: RescueImminent
   defaultSound:
-    path: /Audio/StationEvents/rescue_imminent.ogg
+    path: /Audio/_Goobstation/StationEvents/rescue_imminent.ogg
