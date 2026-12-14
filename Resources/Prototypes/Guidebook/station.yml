@@ -7,10 +7,11 @@
   children:
   - Jobs
   - Survival
-  - Antagonists
+  #- Antagonists
   - Glossary
-  - MartialArts # Goobstation - idk where to put it
+  #- MartialArts # Goobstation - idk where to put it
   - SOP # Goobstation - Make it look good.
+  - Header #Monke
 
 - type: guideEntry
   id: Glossary

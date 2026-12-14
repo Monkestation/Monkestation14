@@ -299,5 +299,118 @@
   id: 33
   time: '2026-11-21T00:39:27Z'
   url: https://github.com/Monkestation/Monkestation14/pull/2
+- author: adamsong
+  changes:
+  - message: Added new features from upstream, check their changelog.
+    type: Add
+  id: 34
+  time: '2026-12-14T15:24:35Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/65
+- author: raincall, CliveOcelot
+  changes:
+  - message: Shiva is now a ghostrole
+    type: Tweak
+  - message: Smile is now a bit more tanky.
+    type: Tweak
+  - message: Smile injects super tiny amounts of omnizine now, instead of harming.
+      Smile slime!
+    type: Tweak
+  - message: Smile the slime's hit sound is now a little pop instead of a punch.
+    type: Tweak
+  id: 35
+  time: '2026-12-14T15:26:08Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/37
+- author: Cygnye, Blumbee
+  changes:
+  - message: Added Weapon Selectors for Captain and nearly all of Security.
+    type: Add
+  - message: HoS CQC belt!
+    type: Add
+  - message: HoS relic blade!
+    type: Add
+  - message: Hos gets the X-Series guns back.
+    type: Tweak
+  - message: Terminus can be selected roundstart.
+    type: Add
+  - message: Brigmedics can now utilize a less lethal approach with the DisablerSMG
+      roundstart.
+    type: Add
+  id: 36
+  time: '2026-12-14T15:27:49Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/44
+- author: feistyfedora
+  changes:
+  - message: Ensured APCs have the correct state on round start.
+    type: Fix
+  id: 37
+  time: '2026-12-14T15:29:04Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/45
+- author: DuskTheSnep
+  changes:
+  - message: Updated the sprites of Surgical Caps, and the icons of Medical Scrubs
+      and Medical Labcoats.
+    type: Tweak
+  - message: The basic Labcoat now matches with the rest of its variants.
+    type: Tweak
+  id: 38
+  time: '2026-12-14T15:32:32Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/46
+- author: Blumbee
+  changes:
+  - message: Added a header to the guidebook to enable easier usage.
+    type: Tweak
+  id: 39
+  time: '2026-12-14T15:34:30Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/48
+- author: Skarlet
+  changes:
+  - message: Added 4 new voices to pick from in the character customization screen!
+    type: Add
+  id: 40
+  time: '2026-12-14T15:36:34Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/49
+- author: Anui-ElXx
+  changes:
+  - message: You can now wear most shields in your suitstorage slot!
+    type: Tweak
+  id: 41
+  time: '2026-12-14T15:41:55Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/53
+- author: Anui-ElXx
+  changes:
+  - message: Radial menu added to Janitorial Trolleys
+    type: Add
+  id: 42
+  time: '2026-12-14T16:19:01Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/56
+- author: Alkheemist
+  changes:
+  - message: Radio chimes additionally sound by checking your ID. IPCs rejoice.
+    type: Tweak
+  id: 43
+  time: '2026-12-14T16:23:16Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/58
+- author: DuskTheSnep
+  changes:
+  - message: Resprited nearly every Plasmaman Envirosuit available! Cover that scandalous,
+      bony body of yours in Style!
+    type: Tweak
+  - message: Resprited the Enviroglove icons to differentiate them from regular gloves.
+    type: Tweak
+  - message: 'Added new Plasmaman Envirosuits: Purple RD, Senior Physician, Senior
+      Engineer.'
+    type: Add
+  - message: 'Added new Plasmaman Envirogloves: Captain, RD, Quartermaster, Latex.'
+    type: Add
+  id: 44
+  time: '2026-12-14T16:25:10Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/59
+- author: Jerulean
+  changes:
+  - message: Added the Mail Goblin.
+    type: Add
+  id: 45
+  time: '2026-12-14T16:26:32Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/60
 Name: Monkelog
 Order: -2
