@@ -59,7 +59,7 @@
     BlobDetected:
       path: /Audio/_Goobstation/Announcements/blob_detected.ogg
     BlobCritical:
-      path: /Audio/StationEvents/blobin_time.ogg
+      path: /Audio/_Goobstation/StationEvents/blobin_time.ogg
     HisGraceAscension:
       path: /Audio/_Goobstation/Ambience/Antag/hisgrace_ascension.ogg
       params:
@@ -109,7 +109,7 @@
       params:
         volume: -3
     RescueImminent:
-      path: /Audio/StationEvents/rescue_imminent.ogg
+      path: /Audio/_Goobstation/StationEvents/rescue_imminent.ogg
 
 - type: announcer
   id: BwoinkAnnouncer

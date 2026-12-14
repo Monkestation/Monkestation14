@@ -1,0 +1,78 @@
+# Bloub
+- type: soundCollection
+  id: BloubBark
+  files:
+  - /Audio/_Monkestation/Voice/Barks/Bloub/1.ogg
+  - /Audio/_Monkestation/Voice/Barks/Bloub/2.ogg
+  - /Audio/_Monkestation/Voice/Barks/Bloub/3.ogg
+  - /Audio/_Monkestation/Voice/Barks/Bloub/4.ogg
+  - /Audio/_Monkestation/Voice/Barks/Bloub/5.ogg
+  - /Audio/_Monkestation/Voice/Barks/Bloub/6.ogg
+
+- type: bark
+  id: Bloub
+  name: Bloub
+  volume: 1
+  soundCollection:
+    collection: BloubBark
+
+# Berb
+- type: soundCollection
+  id: BerbBark
+  files:
+  - /Audio/_Monkestation/Voice/Barks/Berb/1.ogg
+  - /Audio/_Monkestation/Voice/Barks/Berb/2.ogg
+  - /Audio/_Monkestation/Voice/Barks/Berb/3.ogg
+  - /Audio/_Monkestation/Voice/Barks/Berb/4.ogg
+  - /Audio/_Monkestation/Voice/Barks/Berb/5.ogg
+  - /Audio/_Monkestation/Voice/Barks/Berb/6.ogg
+
+- type: bark
+  id: Berb
+  name: Berb
+  volume: 0.7
+  frequency: 0.6
+  soundCollection:
+    collection: BerbBark
+
+# Tok
+- type: soundCollection
+  id: TokBark
+  files:
+  - /Audio/_Monkestation/Voice/Barks/Tok/1.ogg
+  - /Audio/_Monkestation/Voice/Barks/Tok/2.ogg
+  - /Audio/_Monkestation/Voice/Barks/Tok/3.ogg
+  - /Audio/_Monkestation/Voice/Barks/Tok/4.ogg
+  - /Audio/_Monkestation/Voice/Barks/Tok/5.ogg
+  - /Audio/_Monkestation/Voice/Barks/Tok/6.ogg
+
+- type: bark
+  id: Tok
+  name: Tok
+  volume: 1.5
+  frequency: 0.6
+  minPitch: 0.7
+  maxPitch: 0.9
+  soundCollection:
+    collection: TokBark
+
+# Yaap
+- type: soundCollection
+  id: YaapBark
+  files:
+  - /Audio/_Monkestation/Voice/Barks/Yaap/1.ogg
+  - /Audio/_Monkestation/Voice/Barks/Yaap/2.ogg
+  - /Audio/_Monkestation/Voice/Barks/Yaap/3.ogg
+  - /Audio/_Monkestation/Voice/Barks/Yaap/4.ogg
+  - /Audio/_Monkestation/Voice/Barks/Yaap/5.ogg
+  - /Audio/_Monkestation/Voice/Barks/Yaap/6.ogg
+
+- type: bark
+  id: Yaap
+  name: Yaap
+  volume: 0.9
+  frequency: 0.7
+  minPitch: 0.9
+  maxPitch: 1.1
+  soundCollection:
+    collection: YaapBark

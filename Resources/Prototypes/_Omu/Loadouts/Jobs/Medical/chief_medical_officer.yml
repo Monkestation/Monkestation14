@@ -1,0 +1,9 @@
+- type: loadout
+  id: ChiefMedicalOfficerSurgicalCap
+  equipment:
+    head: ClothingHeadHatSurgcapTurquoise
+
+- type: loadout
+  id: ChiefMedicalOfficerScrubs
+  equipment:
+    jumpsuit: UniformScrubsColorTurquoise
