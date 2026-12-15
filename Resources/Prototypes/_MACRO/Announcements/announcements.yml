@@ -220,6 +220,11 @@
       volume: -3
 
 - type: announcementSound
+  id: AlertLevelCyan
+  defaultSound:
+    path: /Audio/_Funkystation/Misc/cyan.ogg #Monke
+
+- type: announcementSound
   id: RescueImminent
   defaultSound:
     path: /Audio/StationEvents/rescue_imminent.ogg

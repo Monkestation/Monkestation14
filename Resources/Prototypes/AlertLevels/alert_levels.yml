@@ -98,7 +98,7 @@
       emergencyLightColor: "#8A3324"
     cyan: # Funky
       announcement: alert-level-cyan-announcement
-      sound: /Audio/_Funkystation/Misc/cyan.ogg
+      sound: AlertLevelCyan # monkestation edit - announcer variation
       color: Cyan
       emergencyLightColor: Cyan
       forceEnableEmergencyLights: true
