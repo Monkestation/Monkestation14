@@ -110,11 +110,8 @@
   equipment:
     neck: ClothingNeckCloakVetCap
   effects:
-  - !type:JobRequirementLoadoutEffect
-    requirement:
-      !type:RoleTimeRequirement
-      role: JobCaptain
-      time: 360000 #100 hrs
+  - !type:GroupLoadoutEffect
+    proto: GrandMasterCap
 
 - type: loadout # Goobstation - Ensembles
   id: CaptainEnsemble

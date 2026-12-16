@@ -40,7 +40,7 @@
   id: BlueshieldOfficerOuterBlueshieldMantleBlack
   effects:
   - !type:GroupLoadoutEffect
-    proto: SeniorBlueshieldOfficer
+    proto: VeteranBlueshieldOfficer
   equipment:
     neck: ClothingNeckMantleTwoBlueshield
 

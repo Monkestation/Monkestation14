@@ -1,6 +1,15 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 - type: loadoutEffectGroup
+  id: VeteranBlueshieldOfficer
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobBlueshieldOfficer
+      time: 15h #Monke
+
+- type: loadoutEffectGroup
   id: SeniorBlueshieldOfficer
   effects:
   - !type:JobRequirementLoadoutEffect
@@ -123,7 +132,7 @@
   id: BlueshieldOfficerOuterBlueshieldMantle
   effects:
   - !type:GroupLoadoutEffect
-    proto: SeniorBlueshieldOfficer
+    proto: VeteranBlueshieldOfficer
   equipment:
     neck: ClothingNeckMantleBlueshield
 
