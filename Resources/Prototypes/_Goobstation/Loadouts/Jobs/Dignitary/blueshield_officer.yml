@@ -7,7 +7,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobBlueshieldOfficer
-      time: 187200
+      time: 25h #Monke
 
 # Goobstation - For Ensembles
 - type: loadoutEffectGroup
@@ -17,7 +17,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobBlueshieldOfficer
-      time: 360000 # 100 hrs
+      time: 45h #Monke
 
 # Hats
 - type: loadout
@@ -134,6 +134,16 @@
     proto: GrandMasterBSO
   equipment:
     neck: ClothingNeckEnsembleBlueshield
+
+# Omu start
+- type: loadout
+  id: BlueshieldOfficerOffcoat
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: SeniorBlueshieldOfficer
+  equipment:
+    neck: ClothingNeckCloakBSOCoat
+# Omu end
 
 # Mask
 - type: loadout

@@ -180,8 +180,8 @@
   - CaptainCloak
   - CaptainCloakFormal
   - CaptainMantle
-  - VeteranCaptainCloak # goob
   - CaptainOffcoat # Omu
+  - VeteranCaptainCloak # goob
   - CaptainEnsemble # goob
 
 - type: loadoutGroup
@@ -1174,9 +1174,9 @@
   name: loadout-group-research-director-neck
   minLimit: 0
   loadouts:
-  - ResearchDirectorMantle
   - ResearchDirectorCloak
   - ResearchDirectorDecoratedCloak
+  - ResearchDirectorMantle
   - ResearchDirectorOffcoat #Omu
   - ResearchDirectorEnsemble # goob
 
