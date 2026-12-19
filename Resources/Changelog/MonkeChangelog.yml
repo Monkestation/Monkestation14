@@ -505,5 +505,12 @@
   id: 55
   time: '2026-12-19T18:26:06Z'
   url: https://github.com/Monkestation/Monkestation14/pull/70
+- author: adamsong
+  changes:
+  - message: Removed existing token shop items. Replacement solution is in progress.
+    type: Remove
+  id: 56
+  time: '2026-12-19T18:33:12Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/72
 Name: Monkelog
 Order: -2
