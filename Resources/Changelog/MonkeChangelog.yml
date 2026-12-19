@@ -488,5 +488,12 @@
   id: 53
   time: '2026-12-19T18:01:34Z'
   url: https://github.com/Monkestation/Monkestation14/pull/54
+- author: CliveOcelot
+  changes:
+  - message: Ported Cyan alert from Funky
+    type: Add
+  id: 54
+  time: '2026-12-19T18:23:21Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/67
 Name: Monkelog
 Order: -2
