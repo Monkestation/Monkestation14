@@ -108,6 +108,8 @@
       path: /Audio/Misc/delta_alt.ogg #Monke
       params:
         volume: -3
+    AlertLevelCyan:
+      path: /Audio/_Funkystation/Misc/cyan.ogg #Monke
     RescueImminent:
       path: /Audio/_Goobstation/StationEvents/rescue_imminent.ogg
 
@@ -195,6 +197,8 @@
     AlertLevelHonk:
       path: /Audio/Effects/adminhelp.ogg
     AlertLevelAmber:
+      path: /Audio/Effects/adminhelp.ogg
+    AlertLevelCyan:
       path: /Audio/Effects/adminhelp.ogg
     RescueImminent:
       path: /Audio/Effects/adminhelp.ogg
