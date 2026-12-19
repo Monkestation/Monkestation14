@@ -481,5 +481,12 @@
   id: 52
   time: '2026-12-19T16:10:56Z'
   url: https://github.com/Monkestation/Monkestation14/pull/71
+- author: Holorain4312, PhantomDergwulf, Duuckie
+  changes:
+  - message: Security gains prybars. Find them at the local sectech!
+    type: Add
+  id: 53
+  time: '2026-12-19T18:01:34Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/54
 Name: Monkelog
 Order: -2
