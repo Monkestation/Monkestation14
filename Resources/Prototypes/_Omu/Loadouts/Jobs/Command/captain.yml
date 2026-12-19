@@ -1,0 +1,17 @@
+# Omu - For Off-Coat
+- type: loadoutEffectGroup
+  id: VeteranCap
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobCaptain
+      time: 25h #Monke
+
+- type: loadout
+  id: CaptainOffcoat
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranCap
+  equipment:
+    neck: ClothingNeckCloakCAPCoat

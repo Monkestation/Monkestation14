@@ -7,7 +7,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobChiefEngineer
-      time: 20h
+      time: 15h #Monke
 
 # Goobstation - For Ensembles
 - type: loadoutEffectGroup
@@ -17,7 +17,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobChiefEngineer
-      time: 360000 # 100 hrs
+      time: 45h #Monke
 
 # Jumpsuit
 - type: loadout

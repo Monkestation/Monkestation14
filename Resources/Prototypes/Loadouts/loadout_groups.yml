@@ -180,6 +180,7 @@
   - CaptainCloak
   - CaptainCloakFormal
   - CaptainMantle
+  - CaptainOffcoat # Omu
   - VeteranCaptainCloak # goob
   - CaptainEnsemble # goob
 
@@ -235,6 +236,7 @@
   loadouts:
   - HoPCloak
   - HoPMantle
+  - HeadofPersonnelOffcoat # Omu
   - HeadOfPersonnelEnsemble # goob
 
 - type: loadoutGroup
@@ -847,6 +849,7 @@
   loadouts:
   - QuartermasterCloak
   - QuartermasterMantle
+  - QuartermasterOffcoat # Omu
   - QuartermasterEnsemble # goob
 
 - type: loadoutGroup
@@ -995,6 +998,8 @@
   - ClothingNeckCloakGreenCe # goob
   - ClothingNeckMantleWhiteCE # goob
   - ClothingNeckMantleOrangeCE # goob
+  - ChiefEngineerWhiteOffcoat #Omu
+  - ChiefEngineerGreenOffcoat #Omu
   - ClothingNeckEnsembleChiefEngineerWhite # goob
   - ClothingNeckEnsembleChiefEngineerGreen # goob
 
@@ -1169,9 +1174,10 @@
   name: loadout-group-research-director-neck
   minLimit: 0
   loadouts:
-  - ResearchDirectorMantle
   - ResearchDirectorCloak
   - ResearchDirectorDecoratedCloak
+  - ResearchDirectorMantle
+  - ResearchDirectorOffcoat #Omu
   - ResearchDirectorEnsemble # goob
 
 - type: loadoutGroup
@@ -1337,9 +1343,10 @@
   name: loadout-group-head-of-security-neck
   minLimit: 0
   loadouts:
+  - Bodycam # Goobstation - Body cameras
   - HeadofSecurityCloak
   - HeadofSecurityMantle
-  - Bodycam # Goobstation - Body cameras
+  - HeadofSecurityOffcoat # Omu
   - HeadOfSecurityEnsemble # goob
 
 - type: loadoutGroup
@@ -1577,6 +1584,7 @@
   loadouts:
   - ChiefMedicalOfficerCloak
   - ChiefMedicalOfficerMantle
+  - ChiefMedicalOfficerOffcoat # Omu
   - ChiefMedicalOfficerEnsemble # goob
 
 - type: loadoutGroup

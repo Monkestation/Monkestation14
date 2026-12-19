@@ -1,3 +1,23 @@
+# for off-coat
+- type: loadoutEffectGroup
+  id: VeteranQM
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobQuartermaster
+      time: 25h #Monke
+
+# Neck
+- type: loadout
+  id: QuartermasterOffcoat
+  effects:
+  - !type:GroupLoadoutEffect
+    proto: VeteranQM
+  equipment:
+    neck: ClothingNeckCloakQMCoat
+
+# Jumpsuits
 - type: loadout
   id: QuartermasterUniform
   equipment:
