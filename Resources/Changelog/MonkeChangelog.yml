@@ -466,5 +466,12 @@
   id: 50
   time: '2026-12-19T15:14:20Z'
   url: https://github.com/Monkestation/Monkestation14/pull/68
+- author: Blumbee
+  changes:
+  - message: The coscult event now properly announces
+    type: Fix
+  id: 51
+  time: '2026-12-19T15:21:16Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/69
 Name: Monkelog
 Order: -2
