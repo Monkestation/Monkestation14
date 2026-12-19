@@ -495,5 +495,15 @@
   id: 54
   time: '2026-12-19T18:23:21Z'
   url: https://github.com/Monkestation/Monkestation14/pull/67
+- author: Blumbee, Duuckie
+  changes:
+  - message: The HoS's phoron guns (X-6 "Threadripper", X-8 "Station Sweeper", X-12
+      "Flamberge", X-18 "Ranought") are all ID-locked now.
+    type: Tweak
+  - message: The X-Series has lost some of its visual gold.
+    type: Tweak
+  id: 55
+  time: '2026-12-19T18:26:06Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/70
 Name: Monkelog
 Order: -2
