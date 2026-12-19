@@ -454,5 +454,17 @@
   id: 49
   time: '2026-12-19T15:01:32Z'
   url: https://github.com/Monkestation/Monkestation14/pull/66
+- author: Cryptisy, Blumbee
+  changes:
+  - message: Added eight new off-coats for the departmental heads + BSO. Show off
+      your title in style!
+    type: Add
+  - message: Added one new off-coat for CCOs!
+    type: Add
+  - message: Timelocks for command clothing has been reduced
+    type: Tweak
+  id: 50
+  time: '2026-12-19T15:14:20Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/68
 Name: Monkelog
 Order: -2
