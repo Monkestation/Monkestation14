@@ -473,5 +473,13 @@
   id: 51
   time: '2026-12-19T15:21:16Z'
   url: https://github.com/Monkestation/Monkestation14/pull/69
+- author: adamsong
+  changes:
+  - message: Added a bunch of features from Goob! Look at their changelog for more
+      details!
+    type: Add
+  id: 52
+  time: '2026-12-19T16:10:56Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/71
 Name: Monkelog
 Order: -2
