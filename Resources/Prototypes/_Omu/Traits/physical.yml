@@ -2,7 +2,7 @@
   id: Redshirt
   name: trait-redshirt-name
   description: trait-redshirt-desc
-  category: PhysicalTraits
+  category: Disabilities
   components:
   - type: NoCrit
   globalCost: -4
