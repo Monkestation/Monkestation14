@@ -342,7 +342,6 @@
   - PassengerWintercoat
   - LongcoatBlack # DeltaV Longcoats
   - LongcoatBrown # DeltaV Longcoats
-  - LongcoatNanoTrasen # DeltaV Longcoats
 
 - type: loadoutGroup
   id: PassengerShoes

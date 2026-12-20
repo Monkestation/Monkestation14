@@ -7,8 +7,3 @@
   id: LongcoatBrown
   equipment:
     outerClothing: ClothingLongcoatBrown
-
-- type: loadout
-  id: LongcoatNanoTrasen
-  equipment:
-    outerClothing: ClothingLongcoatNanoTrasen
