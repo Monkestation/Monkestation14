@@ -510,7 +510,7 @@
   - BE ANNOYING
   - BE DISTRACTED
   - BE EFFICIENT
-  # - BE A REAL SCRUNGLE, JUST A CUTE LIL' GUY # Not this playerbase mate
+  - BE A REAL SCRUNGLE, JUST A CUTE LIL' GUY
   - BE HAPPY
   - BE POLITE
   - BE QUIET
@@ -619,6 +619,8 @@
   - THREE
   - TWENTY
   - TWO
+# Monkestation
+  - SIXTY-SEVEN
 
 - type: dataset
   id: IonStormNumberMod
@@ -633,6 +635,9 @@
   - TRILLION
   - TIMES TEN
   - DIVIDED BY TWO
+# Monkestation
+  - MORBILLION
+  - GAZILLION
 
 # Objects are anything that can be found on the station or elsewhere, plural.
 - type: dataset
@@ -942,7 +947,7 @@
   - JOB
   - EMPLOYMENT
   - CHUDS
-  - DURK'S STEAK AND WINE
+#  - DURK'S STEAK AND WINE # Monkestation doesn't have Durk
   - THE SWAP
   - FELINID-FREE COMMAND
   - FIVE HUNDRED CIGARETTES
@@ -950,7 +955,7 @@
   - EVERYPONY
   - CUTIE MARKS
   - DARKHOOF DREADMANE
-  - RUSSIAN RAIDERS
+  - RAIDERS # Monkestation - Raiders not all in the same basket :D
   - FEDERAL AGENTS
 
 # Specific actions that either harm humans or must be done to not
