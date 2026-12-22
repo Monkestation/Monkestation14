@@ -5,7 +5,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobChef
-      time: 252000 # 70hr
+      time: 30h
   storage:
     back:
     - GoldKitchenKnife
@@ -17,7 +17,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobChef
-      time: 252000 # 70hr
+      time: 30h
   storage:
     back:
     - GoldButchCleaver
