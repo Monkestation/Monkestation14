@@ -22,3 +22,6 @@
     - displayName: stock-trading-company-arcadia
       basePrice: 50
       currentPrice: 50
+    - displayName: stock-trading-company-salami
+      basePrice: 125
+      currentPrice: 125
