@@ -5,7 +5,7 @@
     requirement:
       !type:RoleTimeRequirement
       role: JobChef
-      time: 30h
+      time: 20h
   storage:
     back:
     - GoldKitchenKnife
