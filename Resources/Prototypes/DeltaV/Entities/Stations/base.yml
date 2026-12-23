@@ -28,3 +28,6 @@
     - displayName: stock-trading-company-mutagrow
       basePrice: 50
       currentPrice: 50
+    - displayName: stock-trading-company-ethos
+      basePrice: 225
+      currentPrice: 225
