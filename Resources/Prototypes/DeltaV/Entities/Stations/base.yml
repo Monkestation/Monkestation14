@@ -19,3 +19,6 @@
     - displayName: stock-trading-company-donk
       basePrice: 90
       currentPrice: 90
+    - displayName: stock-trading-company-arcadia
+      basePrice: 50
+      currentPrice: 50
