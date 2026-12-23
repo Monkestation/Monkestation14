@@ -20,8 +20,11 @@
       basePrice: 90
       currentPrice: 90
     - displayName: stock-trading-company-arcadia
-      basePrice: 50
-      currentPrice: 50
+      basePrice: 175
+      currentPrice: 175
     - displayName: stock-trading-company-salami
       basePrice: 125
       currentPrice: 125
+    - displayName: stock-trading-company-mutagrow
+      basePrice: 50
+      currentPrice: 50
