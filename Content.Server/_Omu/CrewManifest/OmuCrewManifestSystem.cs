@@ -13,6 +13,7 @@ using Content.Shared.Silicons.Borgs.Components;
 using Content.Shared.Silicons.StationAi;
 using Content.Shared._DV.Silicons.Laws;
 using Robust.Shared.Prototypes;
+using Content.Shared.Roles.Components;
 
 namespace Content.Server._Omu.CrewManifest;
 
@@ -73,10 +74,10 @@ public sealed class OmuCrewManifestSystem : EntitySystem
             if (!_stationAiSystem.TryGetHeld((uid, core), out var held))
                 continue;
 
-            if (!IsCrewSiliconMind(held, StationAiJobId))
+            if (!IsCrewSiliconMind(held.Value, StationAiJobId))
                 continue;
 
-            args.Entries.Add((stationAiJob, BuildSiliconEntry(held, stationAiJob)));
+            args.Entries.Add((stationAiJob, BuildSiliconEntry(held.Value, stationAiJob)));
         }
     }
 
