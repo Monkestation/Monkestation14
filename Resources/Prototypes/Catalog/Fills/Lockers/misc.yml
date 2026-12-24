@@ -208,8 +208,8 @@
     - !type:NestedSelector
       tableId: SyndieMaintLoot
       prob: 0.05
-    - id: SyringeParthenol # Omu
-      prob: 0.05 # Omu
+    #- id: SyringeParthenol # Omu # Monkestation hates locker crewlets
+    #  prob: 0.05 # Omu # Monkestation hates locker crewlets
     # Recursive
     - id: ClosetMaintenanceFilledRandom
       prob: 0.01
