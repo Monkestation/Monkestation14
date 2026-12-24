@@ -36,6 +36,13 @@ using Content.Server.Maps;
 using Content.Shared.Maps;
 using Content.Shared.Damage.Components;
 
+// Omu Station - End of Round Silicon Summary
+using Content.Shared.Silicons.Laws.Components;
+using Content.Shared.Silicons.Laws;
+using Content.Shared.Roles;
+using Content.Server.Silicons.Laws;
+using Robust.Shared.Prototypes;
+
 namespace Content.Server.GameTicking
 {
     public sealed partial class GameTicker
@@ -43,6 +50,7 @@ namespace Content.Server.GameTicking
         [Dependency] private readonly DiscordWebhook _discord = default!;
         [Dependency] private readonly RoleSystem _role = default!;
         [Dependency] private readonly ITaskManager _taskManager = default!;
+        [Dependency] private readonly SiliconLawSystem _law = default!; // Omu - End of Round Silicon Summary
 
         private static readonly Counter RoundNumberMetric = Metrics.CreateCounter(
             "ss14_round_number",
@@ -594,15 +602,38 @@ namespace Content.Server.GameTicking
                 // Get mob state and damage if the mob still exists
                 if (lastMob != null && !TerminatingOrDeleted(lastMob))
                 {
+                    // Omu - End of Round Silicon Summary
                     if (TryComp<MobStateComponent>(lastMob, out var mobStateComp))
                         mobState = mobStateComp.CurrentState;
 
                     if (TryComp<DamageableComponent>(lastMob, out var damageableComp))
                         damagePerGroup = damageableComp.DamagePerGroup;
+
+                    // Omu - End of Round Silicon Summary
+                    _pvsOverride.AddGlobalOverride(lastMob.Value);
                 }
 
                 #endregion
                 // END
+
+                // Omu Start - End of Round Silicon Summary
+                #region Omu Station
+
+                var found = TryGetNetEntity(lastMob, out var borgPassEnt);
+
+                SiliconLawset? _lawset = null;
+                if (lastMob != null && !TerminatingOrDeleted(lastMob))
+                {
+                    if (TryComp<SiliconLawProviderComponent>(lastMob, out var providerComp))
+                    {
+                        if (providerComp.Lawset == null)
+                            _lawset = _law.GetLawset(providerComp.Laws);
+                        else
+                            _lawset = providerComp.Lawset;
+                    }
+                }
+                #endregion
+                // Omu End
 
                 var playerEndRoundInfo = new RoundEndMessageEvent.RoundEndPlayerInfo()
                 {
@@ -624,7 +655,11 @@ namespace Content.Server.GameTicking
                     // Goob Station - End of Round Screen
                     LastWords = lastWords,
                     EntMobState = mobState,
-                    DamagePerGroup = damagePerGroup
+                    DamagePerGroup = damagePerGroup,
+                    // Omu Start - End of Round Silicon Summary
+                    laws = _lawset,
+                    borgEnt = borgPassEnt
+                    // Omu End
                 };
                 listOfPlayerInfo.Add(playerEndRoundInfo);
             }

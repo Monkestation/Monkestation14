@@ -12,6 +12,7 @@ using Robust.Shared.Timing;
 using Robust.Shared.Audio;
 using Content.Shared.FixedPoint; // Goob Station - Round End Screen
 using Content.Shared.Mobs; // Goob Station - Round End Screen
+using Content.Shared.Silicons.Laws; // Omu - Silicon Summary
 
 namespace Content.Shared.GameTicking
 {
@@ -213,6 +214,10 @@ namespace Content.Shared.GameTicking
             public MobState EntMobState;
 
             public Dictionary<string, FixedPoint2> DamagePerGroup;
+
+            public SiliconLawset? laws; // Omu
+
+            public NetEntity? borgEnt; // Omu
             #endregion
         }
 
