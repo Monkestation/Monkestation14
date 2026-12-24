@@ -1,0 +1,33 @@
+- type: entity
+  id: BaseStationStockMarket
+  abstract: true
+  components:
+  - type: StationStockMarket
+    companies:
+    - displayName: stock-trading-company-nanotrasen
+      basePrice: 100
+      currentPrice: 100
+    - displayName: stock-trading-company-gorlex
+      basePrice: 75
+      currentPrice: 75
+    - displayName: stock-trading-company-interdyne
+      basePrice: 300
+      currentPrice: 300
+    - displayName: stock-trading-company-fishinc
+      basePrice: 25
+      currentPrice: 25
+    - displayName: stock-trading-company-donk
+      basePrice: 90
+      currentPrice: 90
+    - displayName: stock-trading-company-arcadia
+      basePrice: 175
+      currentPrice: 175
+    - displayName: stock-trading-company-salami
+      basePrice: 125
+      currentPrice: 125
+    - displayName: stock-trading-company-mutagrow
+      basePrice: 50
+      currentPrice: 50
+    - displayName: stock-trading-company-ethos
+      basePrice: 225
+      currentPrice: 225
