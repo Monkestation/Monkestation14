@@ -1,0 +1,23 @@
+- type: loadout
+  id: GoldKitchenKnife
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobChef
+      time: 20h
+  storage:
+    back:
+    - GoldKitchenKnife
+
+- type: loadout
+  id: GoldButchCleaver
+  effects:
+  - !type:JobRequirementLoadoutEffect
+    requirement:
+      !type:RoleTimeRequirement
+      role: JobChef
+      time: 20h
+  storage:
+    back:
+    - GoldButchCleaver
