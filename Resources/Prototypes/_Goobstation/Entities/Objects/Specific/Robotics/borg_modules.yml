@@ -79,10 +79,10 @@
     - item: MedicalStitches
     - item: BoneGel
     - item: Bonesetter
-    - item: OrganHumanBrain
-      hand:
+    #- item: OrganHumanBrain #Monke
+    - hand:
         emptyLabel: borg-slot-organs-empty-goob
-        emptyRepresentative: OrganHumanBrain
+        emptyRepresentative: OrganHumanHeart #Monke, was brain
         whitelist:
           components:
           - BodyPart
@@ -105,10 +105,10 @@
     - item: EnergyCautery
     - item: AdvancedRetractor
     - item: AdvancedBoneGel
-    - item: OrganHumanBrain
-      hand:
+    #- item: OrganHumanBrain #Monke
+    - hand:
         emptyLabel: borg-slot-organs-empty-goob
-        emptyRepresentative: OrganHumanBrain
+        emptyRepresentative: OrganHumanHeart #Monke, was brain
         whitelist:
           components:
           - BodyPart
