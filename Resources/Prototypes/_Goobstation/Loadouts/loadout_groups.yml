@@ -1096,6 +1096,7 @@
   - BSOArmoredCoat # EE
   - BSOMarineVest # EE
   - BSOArmoredVest # EE
+  - BSOLongcoat # Omu
 
 - type: loadoutGroup
   id: BlueshieldOfficerNeck
@@ -1524,6 +1525,7 @@
   - ArmorVest
   - ArmorVestSlim
   - SecurityOfficerWintercoat
+  - LongcoatBrigmedic # DeltaV Longcoats
 
 - type: loadoutGroup
   id: BrigmedicJobTrinkets

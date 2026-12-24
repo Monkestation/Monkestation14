@@ -1,0 +1,4 @@
+- type: loadout
+  id: LongcoatSecurity
+  equipment:
+    outerClothing: ClothingLongcoatSecurity
