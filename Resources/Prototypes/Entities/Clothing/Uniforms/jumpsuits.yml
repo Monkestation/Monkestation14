@@ -461,7 +461,7 @@
     sprite: _Goobstation/Clothing/Uniforms/Jumpsuit/Civilian/mime.rsi # Goob
 
 - type: entity
-  parent: [ClothingUniformBase, ClothingUniformFoldableBase] # Goob
+  parent: ClothingUniformBase #Monke
   id: ClothingUniformJumpsuitParamedic
   name: paramedic jumpsuit
   description: It's got a plus on it, that's a good thing right?
