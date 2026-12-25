@@ -1758,6 +1758,8 @@
   loadouts:
   - ParamedicJumpsuit
   - ParamedicJumpskirt
+  - ParamedUniformBlue # OmuStation
+  - ParamedUniformBlueSkirt # OmuStation
   - SeniorPhysicianJumpsuit # Goobstation
   - SeniorPhysicianJumpskirt # Goobstation
   - ParamedMJ # goob

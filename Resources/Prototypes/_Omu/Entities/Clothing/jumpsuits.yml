@@ -65,7 +65,7 @@
     sprite: _Omu/Clothing/Uniforms/Jumpsuit/cargotechshirt.rsi
 
 - type: entity
-  parent: ClothingUniformBase
+  parent: [ClothingUniformBase, ClothingUniformFoldableBase] # Monke
   id: ClothingUniformJumpsuitParamedUniform
   name: paramedic uniform
   description: It's made of a special fiber that provides minor protection against caustic hazards. It has a dark blue cross on the chest denoting that the wearer is a trained paramedic.
@@ -74,10 +74,6 @@
     sprite: _Omu/Clothing/Uniforms/Jumpsuit/paramedicuniform.rsi
   - type: Clothing
     sprite: _Omu/Clothing/Uniforms/Jumpsuit/paramedicuniform.rsi
-  - type: Armor
-    modifiers:
-      coefficients:
-        Caustic: 0.85
 
 - type: entity
   parent: ClothingUniformJumpsuitBlueshieldOfficer
