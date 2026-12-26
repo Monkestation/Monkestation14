@@ -28,3 +28,34 @@
     sprite: _Monkestation/Objects/Fun/Plushies/ook.rsi
     slots:
     - HEAD
+- type: entity
+  parent: BasePlushie
+  id: MSPlushieAdminSkarlet
+  name: admiral deckard plushie
+  description: A cute recreation of the man in control of the Department of Finance. Probably don't want to anger the guy that handles your paychecks...
+  components:
+  - type: Sprite
+    sprite: _Monkestation/Objects/Fun/Plushies/Admins/skarlet.rsi
+    state: icon
+  - type: EmitSoundOnUse
+    sound: &PlushieSkarletUse
+      path: /Audio/_Goobstation/Machines/SlotMachine/slotmachine_spin.ogg
+  - type: EmitSoundOnLand
+    sound: &PlushieSkarletBoing
+      path: /Audio/Misc/boing.ogg
+  - type: EmitSoundOnActivate
+    sound: *PlushieSkarletUse
+  - type: EmitSoundOnTrigger
+    sound: *PlushieSkarletBoing
+  - type: EmitSoundOnCollide
+    sound: *PlushieSkarletBoing
+  - type: Edible
+    sound: &PlushieSkarletEat
+        path: /Audio/_Goobstation/Items/handling/ring_pickup.ogg
+  - type: MeleeWeapon
+    soundHit: *PlushieSkarletBoing
+  - type: Clothing
+    quickEquip: false
+    sprite: _Monkestation/Objects/Fun/Plushies/ook.rsi
+    slots:
+    - HEAD
