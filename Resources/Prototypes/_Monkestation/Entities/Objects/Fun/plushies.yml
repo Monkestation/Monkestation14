@@ -54,8 +54,3 @@
         path: /Audio/_Goobstation/Items/handling/ring_pickup.ogg
   - type: MeleeWeapon
     soundHit: *PlushieSkarletBoing
-  - type: Clothing
-    quickEquip: false
-    sprite: _Monkestation/Objects/Fun/Plushies/ook.rsi
-    slots:
-    - HEAD
