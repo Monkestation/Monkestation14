@@ -12,9 +12,10 @@
         - id: ClothingMaskBreath
         - id: EmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
+        - id: SpaceMedipen # Monke
         - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -34,9 +35,10 @@
         - id: ClothingMaskBreath
         - id: ExtendedEmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
+        - id: SpaceMedipen # Monke
         - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -56,9 +58,10 @@
         - id: ClothingMaskGasSecurity
         - id: EmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
+        - id: SpaceMedipen # Monke
         - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -78,9 +81,10 @@
         - id: ClothingMaskBreathMedical
         - id: EmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
+        - id: SpaceMedipen # Monke
         - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -100,9 +104,10 @@
         - id: ClothingMaskBreath
         - id: EmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
+        - id: SpaceMedipen # Monke
         - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Label
     currentLabel: reagent-name-water
 
@@ -118,9 +123,10 @@
         - id: ClothingMaskBreath
         - id: EmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
+        - id: SpaceMedipen # Monke
         - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -140,8 +146,10 @@
         - id: ClothingMaskGasSyndicate
         - id: ExtendedEmergencyWaterVaporTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
+        - id: SpaceMedipen # Monke
+        #- id: Flare #Monke
+        #- id: FoodBreadCottonNutriBatard #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
