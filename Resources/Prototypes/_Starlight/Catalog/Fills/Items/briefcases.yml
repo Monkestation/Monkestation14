@@ -1,17 +1,5 @@
 # Syndicate dead drop
 - type: entity
-  parent: MarkerBase
-  id: SyndieDeadDropSpawner
-  name: Syndicate High Command # Used for radio announcement
-  categories: [ HideSpawnMenu ]
-  components:
-  - type: EntityTableSpawner
-    table: !type:AllSelector
-      children:
-      - id: BriefcaseSyndieDeadDrop
-      - id: EffectFlashRedspace
-
-- type: entity
   parent: [ BaseSubfloorAnchorStorageAnchored, BriefcaseSyndicateRedspace, BaseMinorContraband ]
   id: BriefcaseSyndieDeadDrop
   name: syndicate briefcase
