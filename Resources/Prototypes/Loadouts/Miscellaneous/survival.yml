@@ -119,32 +119,32 @@
     species:
     - Moth
 
-- type: loadout
-  id: EmergencyOxygenMime
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: OxygenBreatherMime
-  storage:
-    back:
-    - BoxMime #Monke , return of the containers
+#- type: loadout
+#  id: EmergencyOxygenMime
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: OxygenBreatherMime
+#  storage:
+#    back:
+#    - BoxMime #Monke , return of the containers
 
-- type: loadout
-  id: EmergencyNitrogenMime
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: NitrogenBreather
-  storage:
-    back:
-    - BoxMimeNitrogen #Monke , return of the containers
+#- type: loadout
+#  id: EmergencyNitrogenMime
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: NitrogenBreather
+#  storage:
+#    back:
+#    - BoxMimeNitrogen #Monke , return of the containers
 
-- type: loadout
-  id: EmergencySpeciesMothMime
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: OxygenBreatherMimeMoth
-  storage:
-    back:
-    - BoxMimeMoth #Monke , return of the containers
+#- type: loadout
+#  id: EmergencySpeciesMothMime
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: OxygenBreatherMimeMoth
+#  storage:
+#    back:
+#    - BoxMimeMoth #Monke , return of the containers
 
 # Engineering / Extended
 - type: loadout
