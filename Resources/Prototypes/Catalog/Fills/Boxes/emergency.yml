@@ -241,62 +241,62 @@
   - type: Label
     currentLabel: reagent-name-nitrogen
 
-- type: entity
-  parent: BoxSurvival
-  id: BoxMime
-  suffix: Mime, Emergency
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyOxygenTankFilled
-        - id: EmergencyMedipen
-        - id: SpaceMedipen # Monke
-        - id: Flare
-        #- id: FoodBreadNutriBatard #Monke
-        #- id: DrinkWaterBottleFull #Monke
+#- type: entity #Monke start, no reason to keep multiple exact boxes
+#  parent: BoxSurvival
+#  id: BoxMime
+#  suffix: Mime, Emergency
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyOxygenTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke
 
-- type: entity
-  parent: BoxSurvivalNitrogen
-  id: BoxMimeNitrogen
-  suffix: Mime, Emergency N2
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyNitrogenTankFilled
-        - id: EmergencyMedipen
-        - id: SpaceMedipen # Monke
-        - id: Flare
-        #- id: FoodBreadNutriBatard #Monke
-        #- id: DrinkWaterBottleFull #Monke
-  - type: Sprite
-    layers:
-    - state: internals
-    - state: nitrogentank
-  - type: Label
-    currentLabel: reagent-name-nitrogen
+#- type: entity
+#  parent: BoxSurvivalNitrogen
+#  id: BoxMimeNitrogen
+#  suffix: Mime, Emergency N2
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyNitrogenTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke
+#  - type: Sprite
+#    layers:
+#    - state: internals
+#    - state: nitrogentank
+#  - type: Label
+#    currentLabel: reagent-name-nitrogen
 
-- type: entity
-  parent: BoxSurvival
-  id: BoxMimeMoth
-  suffix: Mime, Emergency moth
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyOxygenTankFilled
-        - id: EmergencyMedipen
-        - id: SpaceMedipen # Monke
-        - id: Flare
-        #- id: FoodBreadCottonNutriBatard #Monke
-        #- id: DrinkWaterBottleFull #Monke
+#- type: entity
+#  parent: BoxSurvival
+#  id: BoxMimeMoth
+#  suffix: Mime, Emergency moth
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyOxygenTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadCottonNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke #Monke end
 
 - type: entity
   parent: BoxSurvival

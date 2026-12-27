@@ -111,28 +111,28 @@
   - type: Label
     currentLabel: reagent-name-water
 
-- type: entity
-  parent: BoxSurvivalWaterVapor
-  id: BoxMimeWaterVapor
-  suffix: Mime, Emergency H2O
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyWaterVaporTankFilled
-        - id: EmergencyMedipen
-        - id: SpaceMedipen # Monke
-        - id: Flare
-        #- id: FoodBreadCottonNutriBatard #Monke
-        #- id: DrinkWaterBottleFull #Monke
-  - type: Sprite
-    layers:
-    - state: internals
-    - state: watertank
-  - type: Label
-    currentLabel: reagent-name-water
+#- type: entity #Monke start, no reason to keep multiple exact boxes
+#  parent: BoxSurvivalWaterVapor
+#  id: BoxMimeWaterVapor
+#  suffix: Mime, Emergency H2O
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyWaterVaporTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadCottonNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke
+#  - type: Sprite
+#    layers:
+#    - state: internals
+#    - state: watertank
+#  - type: Label
+#    currentLabel: reagent-name-water #Monke end
 
 - type: entity
   parent: BoxSurvivalSyndicate

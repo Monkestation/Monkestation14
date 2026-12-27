@@ -746,13 +746,13 @@
   minLimit: 2
   hidden: true
   loadouts:
-  - EmergencyNitrogenMime
-  - EmergencyOxygenMime
-  - EmergencySpeciesMothMime
-  - EmergencyPlasmaMime
+  - EmergencyNitrogen #Monke
+  - EmergencyOxygen #Monke
+  #- EmergencySpeciesMothMime #Monke
+  - EmergencyPlasma #Monke
   - LoadoutSpeciesVoxNitrogen
   - LoadoutSpeciesPlasma # Goobstation
-  - EmergencyWaterVaporMime # Delta-V
+  - EmergencyWaterVapor # Delta-V #Monke
   - EmergencySilicon
 
 - type: loadoutGroup
