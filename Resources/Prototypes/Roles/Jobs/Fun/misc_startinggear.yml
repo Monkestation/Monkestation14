@@ -16,7 +16,7 @@
     ears: ClothingHeadsetGrey
   storage:
     back:
-    - BoxSurvivalSlots # Goobstation - Slots Based Survival Boxes
+    - BoxSurvival #Monke
 
 # Syndicate Operative Outfit - Civilian
 - type: startingGear
@@ -45,7 +45,7 @@
   - WeaponPistolViper # Goobstation - no fistfighting
   storage:
     back:
-    - BoxSurvivalSlots # Goobstation - Slots Based Survival Boxes
+    - BoxSurvival #Monke
 
 # Syndicate Footsoldier Gear
 - type: startingGear
@@ -89,7 +89,7 @@
     gloves: ClothingHandsGlovesCombat
   storage:
     back:
-    - BoxSurvivalSlotsSecurity # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalSecurity #Monke , return of the containers
     - Flash
     - MagazinePistol
 

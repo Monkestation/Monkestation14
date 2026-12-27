@@ -111,7 +111,7 @@
   storage:
     back:
     - ClothingShoesSlippers
-    - BoxSurvivalSlotsMedical
+    - BoxSurvivalMedical #Monke , return of the containers
     - Stunbaton
 
 # Lead Intern Gear
@@ -136,7 +136,7 @@
     - NerdInternCoin
     - InternCoin
     - InternCoin
-    - BoxSurvivalSlotsMedical
+    - BoxSurvivalMedical #Monke
 
 # NT Intern Gear
 - type: startingGear
@@ -156,5 +156,5 @@
   storage:
     back:
     - Vape # interns ammiright?
-    - BoxSurvivalSlotsMedical
+    - BoxSurvivalMedical #Monke
     - Stunbaton
