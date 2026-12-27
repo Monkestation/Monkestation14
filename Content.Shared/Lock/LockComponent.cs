@@ -128,6 +128,12 @@ public sealed partial class LockComponent : Component
     [DataField]    //Starlight-edit
     [AutoNetworkedField]
     public bool MindShieldLock = false;
+    
+    /// <summary>
+    /// Whether this lock can be locked again after being unlocked.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool AllowRepeatedLocking = true;
 
     /// <summary>
     ///  Whether or not the lock can be auto unlocked when pickuped.
@@ -140,13 +146,6 @@ public sealed partial class LockComponent : Component
     /// </summary>
     [DataField]
     public bool AutoLock = true; // Starlight-edit
-
-    /// <summary>
-    /// If true, will show verbs to lock and unlock the item. Otherwise, it will not.
-    /// </summary>
-    [DataField, AutoNetworkedField]     //Starlight-edit
-    public bool ShowLockVerbs = true;
-
 
 }
 
