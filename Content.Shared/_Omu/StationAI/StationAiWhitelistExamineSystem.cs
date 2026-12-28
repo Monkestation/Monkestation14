@@ -1,7 +1,7 @@
 using Content.Shared.Silicons.StationAi;
 using Content.Shared.Examine;
 
-namespace Content.Omu.Shared.StationAi;
+namespace Content.Shared._Omu.StationAi;
 
 public partial class SharedStationAiWhitelistExamineSystem : EntitySystem
 {
