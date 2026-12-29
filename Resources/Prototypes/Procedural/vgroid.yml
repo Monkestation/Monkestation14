@@ -33,55 +33,55 @@
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockIron
-      count: 50
+      count: 30 #Monke
       minGroupSize: 20
       maxGroupSize: 30
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockCoal
-      count: 50
+      count: 30 #Monke
       minGroupSize: 15
       maxGroupSize: 20
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockQuartz
-      count: 50
+      count: 30 #Monke
       minGroupSize: 20
       maxGroupSize: 30
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockGold
-      count: 50
+      count: 30 #Monke
       minGroupSize: 10
       maxGroupSize: 20
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockSilver
-      count: 50
+      count: 30 #Monke
       minGroupSize: 10
       maxGroupSize: 20
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockPlasma
-      count: 50
+      count: 30 #Monke
       minGroupSize: 10
       maxGroupSize: 20
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockUranium
-      count: 50
+      count: 30 #Monke
       minGroupSize: 10
       maxGroupSize: 20
     - !type:OreDunGen #Goob wiznerf partial revert
       replacement: IronRock
       entity: IronRockBananium
-      count: 50
+      count: 30 #Monke
       minGroupSize: 5
       maxGroupSize: 10
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockArtifactFragment
-      count: 50
+      count: 30 #Monke
       minGroupSize: 2
       maxGroupSize: 4
     - !type:OreDunGen
@@ -93,13 +93,13 @@
     - !type:OreDunGen # Goobstation
       replacement: IronRock
       entity: IronRockBSCrystal
-      count: 40
+      count: 10 #Monke
       minGroupSize: 2
       maxGroupSize: 5
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockGibtonite
-      count: 60 # you don't really hit it on purpose so it should be common
+      count: 30 #Monke
       minGroupSize: 1
       maxGroupSize: 1
     
