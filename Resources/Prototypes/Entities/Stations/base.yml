@@ -123,7 +123,7 @@
           nameDataset: NamesBorer
           stationGrid: false
           addComponents:
-          - type: ForceAnchor  #Omu add force anchor
+          #- type: ForceAnchor  #Omu add force anchor #Monke, to be added with gas mining (_NF c#)
           - type: Gravity
             enabled: true
             inherent: true
