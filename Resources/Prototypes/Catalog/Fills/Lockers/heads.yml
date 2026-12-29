@@ -13,7 +13,7 @@
       prob: 0.75
     - id: ClothingHeadsetAltCargo
     - id: DoorRemoteCargo
-    - id: LavalandShuttleConsoleCircuitboard # Goobstation - Mining Shuttle Board
+    #- id: LavalandShuttleConsoleCircuitboard #Monke, moved to circuit tote
     - id: AstroNavCartridge
     - id: CargoTechFabCircuitboard # Goobstation - Cargo Techfab
     - id: ClothingHandsKnuckleDustersQM # Goobstation - ROCK THAT MF!!

@@ -91,6 +91,8 @@
         - id: SalvageMagnetMachineCircuitboard
         - id: SalvageJobBoardComputerCircuitboard
         - id: MailTeleporterMachineCircuitboard
+        - id: LavalandShuttleConsoleCircuitboard #Monke
+        - id: SalvageExpeditionsComputerCircuitboard #Monke
 
 - type: entity
   parent: BoxStamps
