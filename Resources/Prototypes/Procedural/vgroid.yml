@@ -34,55 +34,55 @@
       replacement: IronRock
       entity: IronRockIron
       count: 30 #Monke
-      minGroupSize: 20
-      maxGroupSize: 30
+      minGroupSize: 10 #Monke
+      maxGroupSize: 20 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockCoal
       count: 30 #Monke
-      minGroupSize: 15
-      maxGroupSize: 20
+      minGroupSize: 5 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockQuartz
       count: 30 #Monke
-      minGroupSize: 20
-      maxGroupSize: 30
+      minGroupSize: 5 #Monke
+      maxGroupSize: 15 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockGold
       count: 30 #Monke
-      minGroupSize: 10
-      maxGroupSize: 20
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockSilver
       count: 30 #Monke
-      minGroupSize: 10
-      maxGroupSize: 20
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockPlasma
       count: 30 #Monke
-      minGroupSize: 10
-      maxGroupSize: 20
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockUranium
       count: 30 #Monke
-      minGroupSize: 10
-      maxGroupSize: 20
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen #Goob wiznerf partial revert
       replacement: IronRock
       entity: IronRockBananium
-      count: 30 #Monke
-      minGroupSize: 5
-      maxGroupSize: 10
+      count: 15 #Monke
+      minGroupSize: 1 #Monke
+      maxGroupSize: 5 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockArtifactFragment
-      count: 30 #Monke
-      minGroupSize: 2
+      count: 15 #Monke
+      minGroupSize: 1 #Monke
       maxGroupSize: 4
     - !type:OreDunGen
       replacement: IronRock
@@ -94,7 +94,7 @@
       replacement: IronRock
       entity: IronRockBSCrystal
       count: 10 #Monke
-      minGroupSize: 2
+      minGroupSize: 1 #Monke
       maxGroupSize: 5
     - !type:OreDunGen
       replacement: IronRock
@@ -102,6 +102,12 @@
       count: 30 #Monke
       minGroupSize: 1
       maxGroupSize: 1
+    - !type:OreDunGen #Monke
+      replacement: IronRock
+      entity: IronRockSalt
+      count: 15 
+      minGroupSize: 1
+      maxGroupSize: 6
     
 # Configs
 - type: dungeonConfig
