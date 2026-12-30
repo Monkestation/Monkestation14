@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Icon originally from monkestation13's admin_plushies.dmi's 'no name' state at commit https://github.com/Monkestation/Monkestation2.0/commit/9460f4532b8fa3a7b1b0c63d2014cd635ffdf7ad edited by deaconbirbspy (discord)",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "icon"
+        }
+    ]
+}
