@@ -92,6 +92,7 @@
     - id: Flash
       prob: 0.5
     - id: ClothingEyesGlassesSecurity
+    - id: SecurityTicketPrinter # Goobstation
     # - id: ClothingHeadsetSecurity, Goob, over ear headsets
     - id: ClothingHandsGlovesColorBlack
     - id: ClothingShoesBootsJack
@@ -190,6 +191,7 @@
         #Goobend
     - id: FlippoEngravedLighter
     - id: FlashlightSeclite
+    - id: FlashlightUV # Goob
     - id: ForensicScanner
     - id: LogProbeCartridge
     - id: BoxForensicPad
