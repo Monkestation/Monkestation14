@@ -18,7 +18,7 @@ import yaml
 import time
 
 DEBUG = os.environ.get("SS14_CHANGELOG_DEBUG", "").lower() in {"1", "true", "yes"}
-DEBUG_CHANGELOG_FILE_OLD = Path("Resources/Changelog/Old.yml")
+DEBUG_CHANGELOG_FILE_OLD = Path(os.environ.get("SS14_CHANGELOG_OLD_FILE", "Resources/Changelog/Old.yml"))
 DEBUG_DISCORD_DUMP_FILE = Path("Resources/Changelog/DiscordDebug.md")
 GITHUB_API_URL = os.environ.get("GITHUB_API_URL", "https://api.github.com")
 
@@ -27,7 +27,7 @@ DISCORD_SPLIT_LIMIT = 2000
 DISCORD_WEBHOOK_URL = os.environ.get("DISCORD_WEBHOOK_URL")
 TRUNCATION_SUFFIX = " [...]"
 
-CHANGELOG_FILE = "Resources/Changelog/MonkeChangelog.yml"
+CHANGELOG_FILE = os.environ.get("SS14_CHANGELOG_FILE", "Resources/Changelog/MonkeChangelog.yml")
 
 TYPES_TO_EMOJI = {"Fix": "🐛", "Add": "🆕", "Remove": "❌", "Tweak": "⚒️"}
 
