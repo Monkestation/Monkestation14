@@ -33,7 +33,6 @@
     - id: PlushieBingle
       amount: 3
     - id: PlushieBingleSmall
-    - id: PlushieBongle
 #    - id: PlushieBingleYakub #Degoobify
     - id: PlushieBinglePony
 
@@ -73,7 +72,7 @@
       entity_storage: !type:AllSelector
         children:
         - !type:NestedSelector
-          tableId: RandomAnomalyCoreEnchantTable 
+          tableId: RandomAnomalyCoreEnchantTable
         - !type:NestedSelector
           tableId: RandomAnomalyCoreInertEnchantTable
           rolls: 2

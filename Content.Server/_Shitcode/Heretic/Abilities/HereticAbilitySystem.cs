@@ -374,7 +374,7 @@ public sealed partial class HereticAbilitySystem : SharedHereticAbilitySystem
         EnsureComp<CollectiveMindComponent>(args.Target).Channels.Add(MansusLinkMind);
 
         // this "* 1000f" (divided by 1000 in FlashSystem) is gonna age like fine wine :clueless:
-        // updated: get upstream'ed you clanker
+        // updated: get upstream'ed
         _flash.Flash(args.Target, null, null, TimeSpan.FromSeconds(2f), 0f, false, true, stunDuration: TimeSpan.FromSeconds(1f));
     }
 

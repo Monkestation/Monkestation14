@@ -59,7 +59,7 @@
     proto: OxygenBreather
   storage:
     back:
-    - BoxSurvivalSlots # Goobstation - Slots Based Survival Boxes
+    - BoxSurvival #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogen
@@ -68,7 +68,7 @@
     proto: NitrogenBreather
   storage:
     back:
-    - BoxSurvivalSlotsNitrogen # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalNitrogen #Monke , return of the containers
 
 # Clown
 - type: loadout
@@ -78,7 +78,7 @@
     proto: OxygenBreather
   storage:
     back:
-    - BoxHugSlots # Goobstation - Slots Based Survival Boxes
+    - BoxHug #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogenClown
@@ -87,7 +87,7 @@
     proto: NitrogenBreather
   storage:
     back:
-    - BoxHugSlotsNitrogen # Goobstation - Slots Based Survival Boxes
+    - BoxHugNitrogen #Monke , return of the containers
 
 # Mime
 - type: loadoutEffectGroup
@@ -119,32 +119,32 @@
     species:
     - Moth
 
-- type: loadout
-  id: EmergencyOxygenMime
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: OxygenBreatherMime
-  storage:
-    back:
-    - BoxMimeSlots # Goobstation - Slots Based Survival Boxes
+#- type: loadout
+#  id: EmergencyOxygenMime
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: OxygenBreatherMime
+#  storage:
+#    back:
+#    - BoxMime #Monke , return of the containers
 
-- type: loadout
-  id: EmergencyNitrogenMime
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: NitrogenBreather
-  storage:
-    back:
-    - BoxMimeSlotsNitrogen # Goobstation - Slots Based Survival Boxes
+#- type: loadout
+#  id: EmergencyNitrogenMime
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: NitrogenBreather
+#  storage:
+#    back:
+#    - BoxMimeNitrogen #Monke , return of the containers
 
-- type: loadout
-  id: EmergencySpeciesMothMime
-  effects:
-  - !type:GroupLoadoutEffect
-    proto: OxygenBreatherMimeMoth
-  storage:
-    back:
-    - BoxMimeMothSlots # Goobstation - Slots Bases Survival Boxes
+#- type: loadout
+#  id: EmergencySpeciesMothMime
+#  effects:
+#  - !type:GroupLoadoutEffect
+#    proto: OxygenBreatherMimeMoth
+#  storage:
+#    back:
+#    - BoxMimeMoth #Monke , return of the containers
 
 # Engineering / Extended
 - type: loadout
@@ -154,7 +154,7 @@
     proto: OxygenBreather
   storage:
     back:
-    - BoxSurvivalSlotsEngineering # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalEngineering #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogenExtended
@@ -163,7 +163,7 @@
     proto: NitrogenBreather
   storage:
     back:
-    - BoxSurvivalSlotsEngineeringNitrogen # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalEngineeringNitrogen #Monke , return of the containers
 
 # Medical
 - type: loadout
@@ -173,7 +173,7 @@
     proto: OxygenBreather
   storage:
     back:
-    - BoxSurvivalSlotsMedical # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalMedical #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogenMedical
@@ -182,7 +182,7 @@
     proto: NitrogenBreather
   storage:
     back:
-    - BoxSurvivalSlotsMedicalNitrogen # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalMedicalNitrogen #Monke , return of the containers
 
 # Security
 - type: loadout
@@ -192,7 +192,7 @@
     proto: OxygenBreather
   storage:
     back:
-    - BoxSurvivalSlotsSecurity # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalSecurity #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogenSecurity
@@ -201,7 +201,7 @@
     proto: NitrogenBreather
   storage:
     back:
-    - BoxSurvivalSlotsSecurityNitrogen # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalSecurityNitrogen #Monke , return of the containers
 
 # Syndicate
 - type: loadout
@@ -211,7 +211,7 @@
     proto: OxygenBreather
   storage:
     back:
-    - BoxSurvivalSlotsSyndicate # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalSyndicate #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogenSyndicate
@@ -220,7 +220,7 @@
     proto: NitrogenBreather
   storage:
     back:
-    - BoxSurvivalSlotsSyndicateNitrogen # Goobstation - Slots Based Survival Boxes
+    - BoxSurvivalSyndicateNitrogen #Monke , return of the containers
 
 # Military / Double Extended
 - type: loadout
@@ -232,7 +232,7 @@
  #   pocket1: DoubleEmergencyOxygenTankFilled
   storage:
     back:
-    - BoxSurvivalSlotsEngineering # Goobstation
+    - BoxSurvivalEngineering #Monke , return of the containers
 
 - type: loadout
   id: EmergencyNitrogenMilitaryDouble
@@ -243,7 +243,7 @@
   #  pocket1: DoubleEmergencyNitrogenTankFilled
   storage:
     back:
-    - BoxSurvivalSlotsEngineeringNitrogen # Goobstation
+    - BoxSurvivalEngineeringNitrogen #Monke , return of the containers
 
 # Pre-equipped species gear
 

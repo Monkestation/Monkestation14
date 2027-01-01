@@ -14,7 +14,7 @@
     proto: WaterBreather
   storage:
     back:
-    - BoxSurvivalSlotsWaterVapor
+    - BoxSurvivalWaterVapor #Monke , return of the containers
 
 # Clown
 - type: loadout
@@ -24,7 +24,7 @@
     proto: WaterBreather
   storage:
     back:
-    - BoxHugSlotsWaterVapor
+    - BoxHugWaterVapor #Monke , return of the containers
 
 # Mime
 - type: loadout
@@ -44,7 +44,7 @@
     proto: WaterBreather
   storage:
     back:
-    - BoxSurvivalSlotsEngineeringWaterVapor
+    - BoxSurvivalEngineeringWaterVapor #Monke , return of the containers
 
 # Medical
 - type: loadout
@@ -54,7 +54,7 @@
     proto: WaterBreather
   storage:
     back:
-    - BoxSurvivalSlotsMedicalWaterVapor
+    - BoxSurvivalMedicalWaterVapor #Monke , return of the containers
 
 # Security
 - type: loadout
@@ -64,7 +64,7 @@
     proto: WaterBreather
   storage:
     back:
-    - BoxSurvivalSlotsSecurityWaterVapor
+    - BoxSurvivalSecurityWaterVapor #Monke , return of the containers
 
 # Syndicate
 - type: loadout
@@ -74,7 +74,7 @@
     proto: WaterBreather
   storage:
     back:
-    - BoxSurvivalSlotsWaterVapor
+    - BoxSurvivalSyndicateWaterVapor #Monke , return of the containers
 
 # Full EVA Tank, Any Species
 - type: loadout
