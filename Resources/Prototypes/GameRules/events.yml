@@ -33,7 +33,7 @@
     - id: MalignRiftSpawn # DeltaV
     - id: FloorGoblinMidRound # Goobstation
     - id: ClownGoblinMigration # Goobstation - New Midrounds
-    - id: CrewletOmen # Omu
+    # - id: CrewletOmen # Omu # Monkestation doesn't want midround crewlets. For now
     - !type:NestedSelector # Goobstation
       tableId: FestiveEventTable
 

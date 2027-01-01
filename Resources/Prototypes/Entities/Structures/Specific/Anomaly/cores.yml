@@ -120,10 +120,10 @@
   - type: SolutionContainerManager
     solutions:
       core:
-        maxVol: 10
+        maxVol: 5 # Monkestation - Less parthenol per core
         reagents:
         - ReagentId: Parthenol
-          Quantity: 10
+          Quantity: 5 # Monkestation - Less parthenol per core
   # Omu end
 
 - type: entity
@@ -359,10 +359,10 @@
   - type: SolutionContainerManager
     solutions:
       core:
-        maxVol: 10
+        maxVol: 5 # Monkestation - Less parthenol per core
         reagents:
         - ReagentId: Parthenol
-          Quantity: 10
+          Quantity: 5 # Monkestation - Less parthenol per core
   # Omu end
 
 - type: entity
