@@ -542,5 +542,14 @@
   id: 60
   time: '2027-01-01T00:21:08Z'
   url: https://github.com/Monkestation/Monkestation14/pull/75
+- author: Skarlet
+  changes:
+  - message: Nerfed the ways to get crewlets. Meat cores only grind into 5u, the event
+      spawning them has been disabled, and they are unable to be acquired through
+      maints loot.
+    type: Tweak
+  id: 61
+  time: '2027-01-01T00:23:34Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/77
 Name: Monkelog
 Order: -2
