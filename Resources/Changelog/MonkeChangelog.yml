@@ -559,5 +559,12 @@
   id: 62
   time: '2027-01-01T00:29:31Z'
   url: https://github.com/Monkestation/Monkestation14/pull/79
+- author: Marikiii
+  changes:
+  - message: Foam Dart Sniper! Comes with the Foam Force crate!
+    type: Add
+  id: 63
+  time: '2027-01-01T00:36:24Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/84
 Name: Monkelog
 Order: -2
