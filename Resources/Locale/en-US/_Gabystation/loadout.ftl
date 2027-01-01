@@ -1,4 +1,4 @@
-loadout-group-trinkets-job = Main Weapon
+loadout-group-trinkets-job = Job Tool
 
 #Monke
 loadout-group-security-gun = Main Weapon 

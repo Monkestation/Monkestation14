@@ -39,6 +39,8 @@
     ClothingHeadHatCanadaBeanie: 4
     ClothingHeadHatSantahat: 2
     ClothingHeadHatXmasCrown: 2
+    ClothingLongcoatBlack: 2 # DeltaV Longcoats
+    ClothingLongcoatBrown: 2 # DeltaV Longcoats
   contrabandInventory:
     ClothingOuterDavidsJacket: 1 # Goobstation
     ClothingNeckScarfStripedSyndieGreen: 3

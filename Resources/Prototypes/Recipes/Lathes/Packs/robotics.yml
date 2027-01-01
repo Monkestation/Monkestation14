@@ -45,6 +45,7 @@
   - BorgModuleAdvancedClowning
   - BorgModuleAdvancedTopical
   - BorgModuleAdvancedMining
+  - BorgModuleParamedic
 
 - type: latheRecipePack
   id: MechParts

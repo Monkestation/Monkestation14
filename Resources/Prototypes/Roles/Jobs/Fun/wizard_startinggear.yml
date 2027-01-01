@@ -14,7 +14,7 @@
     pocket2: WizardsGrimoire
   storage:
     back:
-    - BoxSurvivalSlots # Goobstation - Slots Based Survival Boxes
+    - BoxSurvival #Monke
 
 - type: startingGear
   id: WizardRedGear

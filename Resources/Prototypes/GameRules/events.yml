@@ -33,7 +33,7 @@
     - id: MalignRiftSpawn # DeltaV
     - id: FloorGoblinMidRound # Goobstation
     - id: ClownGoblinMigration # Goobstation - New Midrounds
-    - id: CrewletOmen # Omu
+    # - id: CrewletOmen # Omu # Monkestation doesn't want midround crewlets. For now
     - !type:NestedSelector # Goobstation
       tableId: FestiveEventTable
 
@@ -63,6 +63,8 @@
     - id: LoneAbductorSpawn # Shitmed - Starlight Abductors
     - id: DuoAbductorSpawn # Shitmed - Starlight Abductors
     - id: BingleSpawn #Goobstation - Bingle
+    - id: BongleSpawn #Goobstation - Bongle
+    - id: BingleBongleSpawn #Goobstation - Bongle
     - id: SlaughterDemonMidround # Goobstation - Slaughter Demon
     - id: XenomorphsInfestation # WD EDIT
     - id: SlasherSpawn # Goobstation - The Slasher

@@ -512,5 +512,127 @@
   id: 56
   time: '2026-12-19T18:33:12Z'
   url: https://github.com/Monkestation/Monkestation14/pull/72
+- author: adamsong
+  changes:
+  - message: Added new features from Goob! Check out their changelog for details!
+    type: Add
+  id: 57
+  time: '2026-12-31T23:38:45Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/96
+- author: feistyfedora
+  changes:
+  - message: The Round End Summary now summarizes silicon lawsets!
+    type: Add
+  id: 58
+  time: '2027-01-01T00:00:45Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/73
+- author: raincall
+  changes:
+  - message: Ported the longcoats from delta v, look in command loadouts
+    type: Add
+  - message: Medical doctors have like 2 more shoes in their loadout hooray
+    type: Tweak
+  id: 59
+  time: '2027-01-01T00:07:40Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/74
+- author: pinktanuki
+  changes:
+  - message: Redshirt Trait
+    type: Add
+  id: 60
+  time: '2027-01-01T00:21:08Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/75
+- author: Skarlet
+  changes:
+  - message: Nerfed the ways to get crewlets. Meat cores only grind into 5u, the event
+      spawning them has been disabled, and they are unable to be acquired through
+      maints loot.
+    type: Tweak
+  id: 61
+  time: '2027-01-01T00:23:34Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/77
+- author: Skarlet
+  changes:
+  - message: Added a tiny few additions to the possible ion law terms & edited some
+      existing ones.
+    type: Tweak
+  id: 62
+  time: '2027-01-01T00:29:31Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/79
+- author: Marikiii
+  changes:
+  - message: Foam Dart Sniper! Comes with the Foam Force crate!
+    type: Add
+  id: 63
+  time: '2027-01-01T00:36:24Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/84
+- author: Anui-ElXx
+  changes:
+  - message: Chefs can now select premium golden version of the kitchen's knife and
+      butcher's cleaver at the job loadout.
+    type: Add
+  id: 64
+  time: '2027-01-01T00:39:52Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/85
+- author: CliveOcelot
+  changes:
+  - message: Changed the RPD in CE's locker to a unique experimental version
+    type: Tweak
+  id: 65
+  time: '2027-01-01T00:41:13Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/86
+- author: Raze500
+  changes:
+  - message: AI and Crew Borgs now show up on the manifest.
+    type: Tweak
+  id: 66
+  time: '2027-01-01T00:42:32Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/87
+- author: SirCannonFodder, Blumbee
+  changes:
+  - message: Crew monitor research now unlocks a paramedic module for medical cyborgs.
+    type: Add
+  - message: Cyborg surgery modules no longer come with a free brain.
+    type: Tweak
+  id: 67
+  time: '2027-01-01T00:48:16Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/89
+- author: Fiya
+  changes:
+  - message: Service access for Clown, Mime, and Chaplain
+    type: Add
+  id: 68
+  time: '2027-01-01T00:49:19Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/92
+- author: DuskTheSnep
+  changes:
+  - message: Paramedics now have a distinct Jumpsuit and Uniform.
+    type: Add
+  - message: Resprited the Paramedic Cap, Windbreaker, Winter Coat, Lizard plushie,
+      PDA, and Jumpsuits.
+    type: Tweak
+  - message: Gave every Paramedic Jacket and Jumpsuit the same protection values.
+    type: Tweak
+  - message: The Paramedic Windbreaker can now be unzipped.
+    type: Add
+  id: 69
+  time: '2027-01-01T00:53:39Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/93
+- author: PhantomDergwulf
+  changes:
+  - message: Grounding rods and tesla coils should get stuck on doors less often
+    type: Tweak
+  id: 70
+  time: '2027-01-01T00:55:01Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/94
+- author: Blumbee
+  changes:
+  - message: Survival boxes can now be opened again.
+    type: Tweak
+  - message: CentCom has reviewed survival box sizes and contents.
+    type: Tweak
+  id: 71
+  time: '2027-01-01T00:57:37Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/97
 Name: Monkelog
 Order: -2
