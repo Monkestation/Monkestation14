@@ -634,5 +634,13 @@
   id: 71
   time: '2027-01-01T00:57:37Z'
   url: https://github.com/Monkestation/Monkestation14/pull/97
+- author: raincall
+  changes:
+  - message: You can fish in lava now, butcher the orefish for raw ores. Also theres
+      a fishing set in the mining voucher.
+    type: Add
+  id: 72
+  time: '2027-01-01T04:37:54Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/83
 Name: Monkelog
 Order: -2
