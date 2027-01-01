@@ -10,12 +10,17 @@ ticket-crime-failure-to-comply = Failure to Comply
 ticket-crime-restricted-gear = Possession of Restricted Gear
 ticket-crime-rioting = Rioting
 
+#Monke, added formating
 ticket-item-name = ticket #{$number}
 ticket-paper-content = [head=2]SECURITY CITATION #{$number}[/head]
     Issued to: {$name}
+
     Offense: {$crime} ({$code})
+
     Fine: {$fine} spesos
+
     Issued by: {$issuer}
+
     Pay this fine at the ticket console in the security lobby within {$minutes} minutes. Failure to pay is a crime and will result in an arrest warrant.
 
 ticket-printer-title = Ticket Printer
