@@ -588,5 +588,14 @@
   id: 66
   time: '2027-01-01T00:42:32Z'
   url: https://github.com/Monkestation/Monkestation14/pull/87
+- author: SirCannonFodder, Blumbee
+  changes:
+  - message: Crew monitor research now unlocks a paramedic module for medical cyborgs.
+    type: Add
+  - message: Cyborg surgery modules no longer come with a free brain.
+    type: Tweak
+  id: 67
+  time: '2027-01-01T00:48:16Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/89
 Name: Monkelog
 Order: -2
