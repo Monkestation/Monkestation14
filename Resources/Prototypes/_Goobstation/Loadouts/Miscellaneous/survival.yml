@@ -5,7 +5,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxSurvivalSlotsPlasma
+    - BoxSurvivalPlasma #Monke , return of the containers
 
 - type: loadout
   id: EmergencyPlasmaExtended
@@ -14,7 +14,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxSurvivalSlotsEngineeringPlasma
+    - BoxSurvivalEngineeringPlasma #Monke , return of the containers
 
 - type: loadout
   id: EmergencyPlasmaSecurity
@@ -23,7 +23,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxSurvivalSlotsSecurityPlasma
+    - BoxSurvivalSecurityPlasma #Monke , return of the containers
 
 - type: loadout
   id: EmergencyPlasmaMedical
@@ -32,7 +32,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxSurvivalSlotsMedicalPlasma
+    - BoxSurvivalMedicalPlasma #Monke , return of the containers
 
 - type: loadout
   id: EmergencyPlasmaSyndicate
@@ -41,7 +41,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxSurvivalSlotsSyndicatePlasma
+    - BoxSurvivalSyndicatePlasma #Monke , return of the containers
 
 - type: loadout
   id: EmergencyPlasmaMime
@@ -50,7 +50,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxMimeSlotsPlasma
+    - BoxSurvivalPlasma #Monke , return of the containers
 
 - type: loadout
   id: EmergencyPlasmaClown
@@ -59,7 +59,7 @@
     proto: PlasmaBreather
   storage:
     back:
-    - BoxHugSlotsPlasma
+    - BoxHugPlasma #Monke , return of the containers
 
 # Full tank for plasmamen as part of any Survival loadout
 - type: loadout
@@ -77,4 +77,4 @@
     proto: Silicon
   storage:
     back:
-    - BoxSurvivalSlotsSilicon
+    - BoxSurvivalSilicon #Monke , return of the containers

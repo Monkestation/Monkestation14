@@ -1,0 +1,141 @@
+- type: entity
+  parent: BoxSurvival
+  id: BoxSurvivalPlasma
+  suffix: Standard Plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingMaskBreath
+        - id: EmergencyPlasmaTankFilled
+        - id: EmergencyMedipen
+        - id: SpaceMedipen
+        - id: Flare
+  - type: Sprite
+    layers:
+    - state: internals
+    - state: plasmatank
+  - type: Label
+    currentLabel: reagent-name-plasma
+
+- type: entity
+  parent: BoxSurvivalEngineering
+  id: BoxSurvivalEngineeringPlasma
+  suffix: Extended Plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingMaskBreath
+        - id: ExtendedEmergencyPlasmaTankFilled
+        - id: EmergencyMedipen
+        - id: SpaceMedipen
+        - id: Flare
+  - type: Sprite
+    layers:
+    - state: internals
+    - state: plasmatank
+  - type: Label
+    currentLabel: reagent-name-plasma
+
+- type: entity
+  parent: BoxSurvivalSecurity
+  id: BoxSurvivalSecurityPlasma
+  suffix: Security Plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingMaskGasSecurity
+        - id: EmergencyPlasmaTankFilled
+        - id: EmergencyMedipen
+        - id: SpaceMedipen
+        - id: Flare
+  - type: Sprite
+    layers:
+    - state: internals
+    - state: plasmatank
+  - type: Label
+    currentLabel: reagent-name-plasma
+
+- type: entity
+  parent: BoxSurvivalMedical
+  id: BoxSurvivalMedicalPlasma
+  suffix: Medical Plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingMaskBreathMedical
+        - id: EmergencyPlasmaTankFilled
+        - id: EmergencyMedipen
+        - id: SpaceMedipen
+        - id: Flare
+  - type: Sprite
+    layers:
+    - state: internals
+    - state: plasmatank
+  - type: Label
+    currentLabel: reagent-name-plasma
+
+- type: entity
+  parent: BoxHug
+  id: BoxHugPlasma
+  suffix: Emergency Plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingMaskBreath
+        - id: EmergencyPlasmaTankFilled
+        - id: EmergencyMedipen
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
+  - type: Label
+    currentLabel: reagent-name-plasma
+
+- type: entity
+  parent: BoxSurvivalSyndicate
+  id: BoxSurvivalSyndicatePlasma
+  suffix: Syndicate Plasma
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: ClothingMaskGasSyndicate
+        - id: ExtendedEmergencyPlasmaTankFilled
+        - id: EmergencyMedipen
+        - id: SpaceMedipen
+  - type: Sprite
+    layers:
+    - state: internals
+    - state: plasmatank
+  - type: Label
+    currentLabel: reagent-name-plasma
+
+- type: entity
+  parent: BoxSurvival
+  id: BoxSurvivalSilicon
+  suffix: Silicon
+  description: It's a box with basic tools for self-repair inside.
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase: !type:AllSelector
+        children:
+        - id: BatteryDisposable
+        - id: WelderMini
+        - id: CableApcStack10
+        - id: Flare
+  - type: Sprite
+    layers:
+    - state: internals
+    - state: silicon

@@ -13,7 +13,7 @@
     ears: ClothingHeadsetService
   storage:
     back:
-    - BoxSurvivalSlots # Goobstation - Slots Based Survival Boxes
+    - BoxSurvival #Monke
 
 - type: startingGear
   id: CultistGear
@@ -27,4 +27,4 @@
     ears: ClothingHeadsetService
   storage:
     back:
-    - BoxSurvivalSlots # Goobstation - Slots Based Survival Boxes
+    - BoxSurvival #Monke
