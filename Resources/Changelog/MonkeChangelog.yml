@@ -625,5 +625,14 @@
   id: 70
   time: '2027-01-01T00:55:01Z'
   url: https://github.com/Monkestation/Monkestation14/pull/94
+- author: Blumbee
+  changes:
+  - message: Survival boxes can now be opened again.
+    type: Tweak
+  - message: CentCom has reviewed survival box sizes and contents.
+    type: Tweak
+  id: 71
+  time: '2027-01-01T00:57:37Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/97
 Name: Monkelog
 Order: -2
