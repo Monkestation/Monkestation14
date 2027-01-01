@@ -11,6 +11,12 @@
   - type: ForeignerTrait
     cantUnderstand: false
     baseTranslator: TranslatorForeigner
+  requirements: # Omustation - Don't allow forigner and forigner light to be used at the same time
+    - !type:TraitsRequirement
+      traits:
+        - Foreigner
+        - Xenosocialized # Omu
+      inverted: true
 
 - type: trait
   id: Foreigner
@@ -21,6 +27,14 @@
   components:
   - type: ForeignerTrait
     baseTranslator: TranslatorForeigner
+  # Omu begin
+  requirements:
+  - !type:TraitsRequirement
+    traits:
+    - ForeignerLight
+    - Xenosocialized
+    inverted: true
+  # Omu end
 
 - type: trait
   id: SignLanguage

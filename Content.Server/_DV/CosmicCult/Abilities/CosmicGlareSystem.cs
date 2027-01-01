@@ -88,7 +88,7 @@ public sealed class CosmicGlareSystem : EntitySystem
             _flash.Flash(targetEnt, uid, args.Action, uid.Comp.CosmicGlareDuration, uid.Comp.CosmicGlarePenalty, false, false, uid.Comp.CosmicGlareStun, ignoreProtection: uid.Comp.CosmicEmpowered);
 
             // Goob start we dont have whatever EE comps they're using take ours.
-            if (HasComp<BorgChassisComponent>(targetEnt) // fuck them clankers
+            if (HasComp<BorgChassisComponent>(targetEnt)
                 || HasComp<SiliconComponent>(targetEnt))
                 _stun.TryUpdateParalyzeDuration(targetEnt, uid.Comp.CosmicGlareDuration / 2);
             // Goob end.

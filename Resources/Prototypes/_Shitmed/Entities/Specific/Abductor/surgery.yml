@@ -3,9 +3,11 @@
 - type: entity
   name: high-tech retractor
   id: MechanicalPinchesAbductor
-  description: A highly advanced retractor, it also seems to work like a hemostat.
+  description: A highly advanced retractor, it also seems to work like a hemostat. And a pair of scissors, suprisingly. # Omu - does not tell you that you can use them as scissors
   parent: [BaseToolSurgery, BaseMajorContraband]
   components:
+  - type: Sterile # Goobstation
+    permanent: true
   - type: Sprite
     sprite: _Shitmed/Objects/Specific/Medical/Surgery/cautery.rsi
     state: abductor
@@ -59,6 +61,8 @@
   id: SearingToolAbductor
   parent: [BaseToolSurgery, BaseMajorContraband]
   components:
+  - type: Sterile # Goobstation
+    permanent: true
   - type: Sprite
     sprite: _Shitmed/Objects/Specific/Medical/Surgery/drill.rsi
     state: abductor
@@ -75,6 +79,8 @@
     damage:
       types:
         Heat: 15
+    soundHit: # Omu
+      path: /Audio/Effects/lightburn.ogg # Omu
   - type: PhysicalComposition #Goobstation - Recycle update
     materialComposition:
       Steel: 150
@@ -94,6 +100,8 @@
   id: EnergyScalpelAbductor
   parent: [BaseToolSurgery, BaseMajorContraband]
   components:
+  - type: Sterile # Goobstation
+    permanent: true
   - type: Sprite
     sprite: _Shitmed/Objects/Specific/Medical/Surgery/scalpel.rsi
     state: abductor
@@ -107,6 +115,9 @@
     endSound:
       path: /Audio/_Shitmed/Medical/Surgery/scalpel2.ogg
   - type: MeleeWeapon
+    soundHit: # Omu
+      path: /Audio/Weapons/bladeslice.ogg # Omu
+    wideAnimationRotation: 90 # Omu
     damage:
       types:
         Slash: 15
@@ -131,24 +142,26 @@
   description: A highly advanced tool, capable of mending bones.
   parent: [BaseToolSurgery, BaseMajorContraband]
   components:
-    - type: Sprite
-      sprite: _Shitmed/Objects/Specific/Medical/Surgery/bonesetter.rsi
-      state: abductor
-    - type: Item
-      sprite: _Shitmed/Objects/Specific/Medical/Surgery/bonesetter.rsi
-      heldPrefix: abductor
-      storedRotation: 90
-    - type: SurgeryTool
-      startSound:
-        path: /Audio/_Shitmed/Medical/Surgery/bone_setter.ogg
-    - type: MeleeWeapon
-      damage:
-        types:
-          Blunt: 15
-    - type: BoneSetter
-      speed: 2
-    - type: BoneGel
-      speed: 2
-    - type: GuideHelp
-      guides:
-      - Abductors
+  - type: Sterile # Goobstation
+    permanent: true
+  - type: Sprite
+    sprite: _Shitmed/Objects/Specific/Medical/Surgery/bonesetter.rsi
+    state: abductor
+  - type: Item
+    sprite: _Shitmed/Objects/Specific/Medical/Surgery/bonesetter.rsi
+    heldPrefix: abductor
+    storedRotation: 90
+  - type: SurgeryTool
+    startSound:
+      path: /Audio/_Shitmed/Medical/Surgery/bone_setter.ogg
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 15
+  - type: BoneSetter
+    speed: 2
+  - type: BoneGel
+    speed: 2
+  - type: GuideHelp
+    guides:
+    - Abductors

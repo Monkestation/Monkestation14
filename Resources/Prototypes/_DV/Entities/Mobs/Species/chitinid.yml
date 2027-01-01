@@ -127,10 +127,10 @@
   - type: LanguageKnowledge # Einstein Engines - Languages
     speaks:
     - TauCetiBasic
-    - Moffic
+    - Chittin #Monke
     understands:
     - TauCetiBasic
-    - Moffic
+    - Chittin #Monke
   - type: Inventory
     speciesId: moth
   - type: ItemCougher

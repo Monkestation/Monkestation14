@@ -1,7 +1,7 @@
 {
     "version": 1,
     "license": "CC-BY-SA-3.0",
-    "copyright": "Tgstation at 97b4295aca9f31a750456e40730d05b5837e39fc",
+    "copyright": "Taken from EH: CEV-Eris at https://github.com/discordia-space/CEV-Eris/commit/6f6fcc80bac8cc72dcfe16ab062232b64d1bfa42, Assembly sprite and SS14 Edits by DuskTheSnep",
     "size": {
         "x": 32,
         "y": 32
@@ -14,14 +14,18 @@
             "name": "closing",
             "delays": [
                 [
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.4
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.11
                 ]
             ]
         },
@@ -29,14 +33,18 @@
             "name": "opening",
             "delays": [
                 [
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.1,
-                    0.4
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.08,
+                    0.11
                 ]
             ]
         },

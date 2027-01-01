@@ -89,6 +89,7 @@
       - NanoTaskCartridge
       - NewsReaderCartridge
       - NanoChatCartridge # DeltaV
+      - BankCartridge # Goobstation
     cartridgeSlot:
       priority: -1
       name: device-pda-slot-component-slot-name-cartridge
@@ -171,6 +172,7 @@
     - NewsReaderCartridge
     - WantedListCartridge
     - NanoChatCartridge # DeltaV
+    - BankCartridge # Goobstation
 
 - type: entity
   parent: BasePDA
@@ -186,6 +188,7 @@
       - NewsReaderCartridge
       - MedTekCartridge
       - NanoChatCartridge # DeltaV
+      - BankCartridge # Goobstation
 
 - type: entity
   parent: BasePDA
@@ -501,7 +504,9 @@
     - NanoTaskCartridge
     - NewsReaderCartridge
     - AstroNavCartridge
+    - StockTradingCartridge # DeltaV - StockTrading
     - NanoChatCartridge # DeltaV
+    - BankCartridge # Goobstation
 
 - type: entity
   parent: BasePDA
@@ -520,6 +525,12 @@
     borderColor: "#e39751"
   - type: Icon
     state: pda-cargo
+  - type: CartridgeLoader # DeltaV
+    preinstalled:
+    - CrewManifestCartridge
+    - NotekeeperCartridge
+    - NewsReaderCartridge
+    - StockTradingCartridge # DeltaV - StockTrading
 
 - type: entity
   parent: BasePDA
@@ -548,6 +559,7 @@
       - NewsReaderCartridge
       - AstroNavCartridge
       - NanoChatCartridge # DeltaV
+      - BankCartridge # Goobstation
 
 - type: entity
   parent: BasePDA
@@ -652,6 +664,7 @@
     - NanoTaskCartridge
     - NewsReaderCartridge
     - NanoChatCartridge
+    - BankCartridge # Goob
     - JanitorMapCartridge # Goobstation janitor map cartridge
   - type: Appearance
     appearanceDataInit:
@@ -818,7 +831,7 @@
        pda-paramedic
   - type: PdaBorderColor
     borderColor: "#d7d7d0"
-    accentVColor: "#2a4b5b"
+    accentVColor: "#364660" # Omu
   - type: Icon
     state: pda-paramedic
 
@@ -907,6 +920,7 @@
     - WantedListCartridge
     - LogProbeCartridge
     - NanoChatCartridge # DeltaV
+    - BankCartridge # Goobstation
 
 - type: entity
   parent: BaseSecurityPDA
@@ -970,6 +984,7 @@
     state: pda-centcom
   - type: CartridgeLoader
     uiKey: enum.PdaUiKey.Key
+    diskSpace: 10 # Goob
     preinstalled:
       - CrewManifestCartridge
       - NotekeeperCartridge
@@ -980,6 +995,7 @@
       - LogProbeCartridge
       - AstroNavCartridge
       - NanoChatCartridge # DeltaV
+      - BankCartridge # Goob
 
 - type: entity
   parent: CentcomPDA
@@ -1008,9 +1024,11 @@
       - MedTekCartridge
       - AstroNavCartridge
       - NanoChatCartridge # DeltaV
+      - StockTradingCartridge # Delta-V
   - type: Tag #  Ignore Chameleon tags
     tags:
     - DoorBumpOpener
+
 
 #- type: entity - Completely re-making this in goob files.
 #  parent: CentcomPDA
@@ -1130,6 +1148,7 @@
       - NotekeeperCartridge
       - NanoTaskCartridge
       - NanoChatCartridge # DeltaV
+      - BankCartridge # Goobstation
 
 - type: entity
   parent: [ SyndiPDA, BaseSyndicateContraband ]
@@ -1168,6 +1187,7 @@
       - NotekeeperCartridge
       - NanoTaskCartridge
       - MedTekCartridge
+      - BankCartridge # Goobstation
 
 - type: entity
   parent: [ SyndiOperativePDA, BaseSyndicateContraband ]
@@ -1323,6 +1343,12 @@
     borderColor: "#3f3f74"
   - type: Icon
     state: pda-reporter
+  - type: CartridgeLoader # DeltaV
+    preinstalled:
+    - CrewManifestCartridge
+    - NotekeeperCartridge
+    - NewsReaderCartridge
+    - StockTradingCartridge # DeltaV - StockTrading
 
 - type: entity
   parent: BaseSecurityPDA
@@ -1350,6 +1376,7 @@
     - WantedListCartridge
     - LogProbeCartridge
     - NanoChatCartridge # DeltaV
+    - BankCartridge # Goobstation
 
 - type: entity
   parent: BaseMedicalPDA
@@ -1379,6 +1406,7 @@
     - WantedListCartridge
     - MedTekCartridge
     - NanoChatCartridge # DeltaV
+    - BankCartridge # Goobstation
 
 - type: entity
   parent: ClownPDA
@@ -1544,6 +1572,7 @@
       - NanoTaskCartridge
       - MedTekCartridge
       - NanoChatCartridge # DeltaV
+      - BankCartridge # Goobstation
 
 - type: entity
   parent: [BasePDA, SelectableLock]

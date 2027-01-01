@@ -31,6 +31,8 @@
     - BaseStationNanotrasen
     - BaseStationDeliveries
     - BaseStationWizardTarget # Goobstation
+    - BaseStationStockMarket # DeltaV
+    - BaseStationEconomy # Goobstation
   categories: [ HideSpawnMenu ]
   components:
     - type: Transform
