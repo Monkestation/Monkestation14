@@ -574,5 +574,12 @@
   id: 64
   time: '2027-01-01T00:39:52Z'
   url: https://github.com/Monkestation/Monkestation14/pull/85
+- author: CliveOcelot
+  changes:
+  - message: Changed the RPD in CE's locker to a unique experimental version
+    type: Tweak
+  id: 65
+  time: '2027-01-01T00:41:13Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/86
 Name: Monkelog
 Order: -2
