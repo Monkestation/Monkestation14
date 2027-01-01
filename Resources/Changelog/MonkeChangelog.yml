@@ -649,5 +649,16 @@
   id: 73
   time: '2027-01-01T04:39:27Z'
   url: https://github.com/Monkestation/Monkestation14/pull/88
+- author: PhantomDergwulf, Fiya
+  changes:
+  - message: various melees including glass shard, dispatcher's spear and all derivatives
+      of the armblade now use the bladeslice sound and not the weakattack sound.
+    type: Tweak
+  - message: Re-added the Atrocity hit sound, added harm baton hit sound, added welder
+      burn sound to lit lighters.
+    type: Add
+  id: 74
+  time: '2027-01-01T04:43:04Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/95
 Name: Monkelog
 Order: -2
