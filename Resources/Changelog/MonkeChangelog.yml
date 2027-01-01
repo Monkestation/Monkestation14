@@ -551,5 +551,13 @@
   id: 61
   time: '2027-01-01T00:23:34Z'
   url: https://github.com/Monkestation/Monkestation14/pull/77
+- author: Skarlet
+  changes:
+  - message: Added a tiny few additions to the possible ion law terms & edited some
+      existing ones.
+    type: Tweak
+  id: 62
+  time: '2027-01-01T00:29:31Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/79
 Name: Monkelog
 Order: -2
