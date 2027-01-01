@@ -618,5 +618,12 @@
   id: 69
   time: '2027-01-01T00:53:39Z'
   url: https://github.com/Monkestation/Monkestation14/pull/93
+- author: PhantomDergwulf
+  changes:
+  - message: Grounding rods and tesla coils should get stuck on doors less often
+    type: Tweak
+  id: 70
+  time: '2027-01-01T00:55:01Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/94
 Name: Monkelog
 Order: -2
