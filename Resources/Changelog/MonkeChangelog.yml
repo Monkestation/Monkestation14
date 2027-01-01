@@ -519,5 +519,12 @@
   id: 57
   time: '2026-12-31T23:38:45Z'
   url: https://github.com/Monkestation/Monkestation14/pull/96
+- author: feistyfedora
+  changes:
+  - message: The Round End Summary now summarizes silicon lawsets!
+    type: Add
+  id: 58
+  time: '2027-01-01T00:00:45Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/73
 Name: Monkelog
 Order: -2
