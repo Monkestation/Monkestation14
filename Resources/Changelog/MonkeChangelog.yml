@@ -660,5 +660,15 @@
   id: 74
   time: '2027-01-01T04:43:04Z'
   url: https://github.com/Monkestation/Monkestation14/pull/95
+- author: QuillTheCreature, Blumbee
+  changes:
+  - message: 'Ported the Xenosocialized trait from Starlight: You were raised without
+      being taught the language your species normally uses.'
+    type: Add
+  - message: Chitinids now speak chittin instead of moffic.
+    type: Tweak
+  id: 75
+  time: '2027-01-01T04:46:21Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/99
 Name: Monkelog
 Order: -2
