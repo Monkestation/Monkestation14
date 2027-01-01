@@ -604,5 +604,19 @@
   id: 68
   time: '2027-01-01T00:49:19Z'
   url: https://github.com/Monkestation/Monkestation14/pull/92
+- author: DuskTheSnep
+  changes:
+  - message: Paramedics now have a distinct Jumpsuit and Uniform.
+    type: Add
+  - message: Resprited the Paramedic Cap, Windbreaker, Winter Coat, Lizard plushie,
+      PDA, and Jumpsuits.
+    type: Tweak
+  - message: Gave every Paramedic Jacket and Jumpsuit the same protection values.
+    type: Tweak
+  - message: The Paramedic Windbreaker can now be unzipped.
+    type: Add
+  id: 69
+  time: '2027-01-01T00:53:39Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/93
 Name: Monkelog
 Order: -2
