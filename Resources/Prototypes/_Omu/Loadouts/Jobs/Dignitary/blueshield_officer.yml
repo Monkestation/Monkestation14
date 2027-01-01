@@ -35,6 +35,11 @@
   equipment:
     outerClothing: ClothingBlueshieldArmoredVest
 
+- type: loadout
+  id: BSOLongcoat
+  equipment:
+    outerClothing: ClothingOuterLongcoatBlueshield    
+
 # Neck
 - type: loadout
   id: BlueshieldOfficerOuterBlueshieldMantleBlack

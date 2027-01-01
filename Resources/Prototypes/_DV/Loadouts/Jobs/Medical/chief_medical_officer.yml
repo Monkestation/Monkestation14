@@ -1,0 +1,5 @@
+# Outer clothing
+- type: loadout
+  id: ChiefMedicalOfficerLongcoat
+  equipment:
+    outerClothing: ClothingLongcoatCMO

@@ -201,6 +201,7 @@
   - CaptainWintercoat
   - CaptainJacket # Goobstation
   - CaptainWintercoatUnarmored #Goobstation
+  - CaptainLongcoat # DeltaV Longcoats
 
 - type: loadoutGroup
   id: CaptainJobTrinkets
@@ -259,6 +260,7 @@
   - ClothingFormalHoPCoat # Omu
   - ClothingFormalHoPJacket # Omu
   - ClothingFormalHoPDress # Omu
+  - HoPLongcoatDV # DeltaV Longcoats
 
 - type: loadoutGroup
   id: HoPJobTrinkets
@@ -338,6 +340,8 @@
   minLimit: 0
   loadouts:
   - PassengerWintercoat
+  - LongcoatBlack # DeltaV Longcoats
+  - LongcoatBrown # DeltaV Longcoats
 
 - type: loadoutGroup
   id: PassengerShoes
@@ -858,7 +862,7 @@
   minLimit: 0
   loadouts:
   - QuartermasterWintercoat
-
+  - QuartermasterLongcoat # DeltaV Longcoats
 - type: loadoutGroup
   id: QuartermasterShoes
   name: loadout-group-quartermaster-shoes
@@ -1009,6 +1013,7 @@
   minLimit: 0
   loadouts:
   - ChiefEngineerWintercoat
+  - ChiefEngineerLongcoat # DeltaV Longcoats
 
 - type: loadoutGroup
   id: ChiefEngineerShoes
@@ -1200,6 +1205,7 @@
   - ResearchDirectorWintercoat
   - ResearchDirectorLabCoatPurple #goob
   - LongScienceCoat # OmuStation
+  - ResearchDirectorLongcoat # DeltaV Longcoats
 
 - type: loadoutGroup
   id: ResearchDirectorShoes
@@ -1358,6 +1364,7 @@
   - ClothingHOSWinterJacket # OmuStation
   - HeadofSecurityGreatCoat # Goobstation
   - HeadofSecurityVestWeb # Goobstation
+  - HeadofSecurityLongcoat # DeltaV Longcoats
 
 - type: loadoutGroup
   id: HeadofSecurityJobTrinkets
@@ -1390,6 +1397,7 @@
   - WardenCoat
   - WardenArmoredWinterCoat
   - WardenCoatBlue #goob
+  - WardenLongcoat # DeltaV Longcoats
 
 - type: loadoutGroup
   id: WardenJobTrinkets
@@ -1452,6 +1460,7 @@
   - SecurityOfficerWintercoat
   - WinterCoatSeniorSecArmored # Goobstation
   - VeteranOfficerArmor # Goobstation
+  - LongcoatSecurity # DeltaV longcoats
 
 - type: loadoutGroup
   id: SecurityShoes
@@ -1508,6 +1517,7 @@
   - DetectiveArmorVest
   - DetectiveCoat
   - DetectiveCoatGrey
+  - LongcoatSecurity # DeltaV Longcoats
 
 - type: loadoutGroup
   id: DetectiveJobTrinkets
@@ -1576,6 +1586,7 @@
   - ChiefMedicalOfficerLabCoat
   - ChiefMedicalOfficerWintercoat
   - ChiefMedicalOfficerLabCoatWinter # Funky Station
+  - ChiefMedicalOfficerLongcoat # DeltaV Longcoats
 
 - type: loadoutGroup
   id: ChiefMedicalOfficerNeck
@@ -1651,6 +1662,8 @@
   name: loadout-group-medical-doctor-shoes
   loadouts:
   - WhiteShoes
+  - BrownShoes # Omu
+  - BlueShoes # Omu
   - MedicalWinterBoots
 
 - type: loadoutGroup
@@ -1778,6 +1791,7 @@
   name: loadout-group-paramedic-shoes
   loadouts:
   - BlueShoes
+  - BrownShoes # Omu
   - WhiteShoes
   - MedicalWinterBoots
 
