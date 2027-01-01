@@ -642,5 +642,12 @@
   id: 72
   time: '2027-01-01T04:37:54Z'
   url: https://github.com/Monkestation/Monkestation14/pull/83
+- author: harryhulse12
+  changes:
+  - message: Added the stock market, for enlightened gambling addicts.
+    type: Add
+  id: 73
+  time: '2027-01-01T04:39:27Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/88
 Name: Monkelog
 Order: -2
