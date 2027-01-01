@@ -581,5 +581,12 @@
   id: 65
   time: '2027-01-01T00:41:13Z'
   url: https://github.com/Monkestation/Monkestation14/pull/86
+- author: Raze500
+  changes:
+  - message: AI and Crew Borgs now show up on the manifest.
+    type: Tweak
+  id: 66
+  time: '2027-01-01T00:42:32Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/87
 Name: Monkelog
 Order: -2
