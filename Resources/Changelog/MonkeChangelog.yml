@@ -535,5 +535,12 @@
   id: 59
   time: '2027-01-01T00:07:40Z'
   url: https://github.com/Monkestation/Monkestation14/pull/74
+- author: pinktanuki
+  changes:
+  - message: Redshirt Trait
+    type: Add
+  id: 60
+  time: '2027-01-01T00:21:08Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/75
 Name: Monkelog
 Order: -2
