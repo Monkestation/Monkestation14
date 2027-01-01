@@ -15,12 +15,20 @@
         - id: EmergencyOxygenTankFilled
         - id: EmergencyMedipen
         - id: SpaceMedipen # Goobstation
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: Flare #Monke
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
     - state: emergencytank
+  - type: Item # Monke start
+    shape:
+      - 0,0,1,2
+  - type: Storage
+    maxItemSize: Normal
+    grid:
+    - 0,0,1,2 # Monke end
 
 - type: entity
   parent: BoxSurvival
@@ -34,9 +42,10 @@
         - id: ClothingMaskBreath
         - id: EmergencyNitrogenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -45,7 +54,7 @@
     currentLabel: reagent-name-nitrogen
 
 - type: entity
-  parent: BoxCardboard
+  parent: BoxSurvival
   id: BoxSurvivalEngineering
   name: extended-capacity survival box
   description: It's a box with basic internals inside. This one is labelled to contain an extended-capacity tank.
@@ -58,9 +67,10 @@
         - id: ClothingMaskBreath
         - id: ExtendedEmergencyOxygenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -78,9 +88,10 @@
         - id: ClothingMaskBreath
         - id: ExtendedEmergencyNitrogenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -90,7 +101,7 @@
 
 - type: entity
 
-  parent: BoxCardboard
+  parent: BoxSurvival
   id: BoxSurvivalSecurity
   name: survival box
   description: It's a box with basic internals inside.
@@ -103,9 +114,10 @@
         - id: ClothingMaskGasSecurity
         - id: EmergencyOxygenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -123,9 +135,10 @@
         - id: ClothingMaskGasSecurity
         - id: EmergencyNitrogenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -135,7 +148,7 @@
 
 - type: entity
 
-  parent: BoxCardboard
+  parent: BoxSurvival
   id: BoxSurvivalMedical
   name: survival box
   description: It's a box with basic internals inside.
@@ -148,9 +161,10 @@
         - id: ClothingMaskBreathMedical
         - id: EmergencyOxygenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -168,9 +182,10 @@
         - id: ClothingMaskBreathMedical
         - id: EmergencyNitrogenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -179,7 +194,7 @@
     currentLabel: reagent-name-nitrogen
 
 - type: entity
-  parent: BoxCardboard
+  parent: BoxSurvival
   id: BoxHug
   name: box of hugs
   description: A special box for sensitive people.
@@ -198,9 +213,10 @@
         - id: ClothingMaskBreath
         - id: EmergencyFunnyOxygenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Tag
     tags:
     - BoxCardboard
@@ -218,68 +234,72 @@
         - id: ClothingMaskBreath
         - id: EmergencyNitrogenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
-        - id: DrinkWaterBottleFull
+        - id: SpaceMedipen #Monke
+        - id: Flare 
+        #- id: FoodSnackNutribrick #Monke
+        #- id: DrinkWaterBottleFull #Monke
   - type: Label
     currentLabel: reagent-name-nitrogen
 
+#- type: entity #Monke start, no reason to keep multiple exact boxes
+#  parent: BoxSurvival
+#  id: BoxMime
+#  suffix: Mime, Emergency
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyOxygenTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke
+
+#- type: entity
+#  parent: BoxSurvivalNitrogen
+#  id: BoxMimeNitrogen
+#  suffix: Mime, Emergency N2
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyNitrogenTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke
+#  - type: Sprite
+#    layers:
+#    - state: internals
+#    - state: nitrogentank
+#  - type: Label
+#    currentLabel: reagent-name-nitrogen
+
+#- type: entity
+#  parent: BoxSurvival
+#  id: BoxMimeMoth
+#  suffix: Mime, Emergency moth
+#  components:
+#  - type: EntityTableContainerFill
+#    containers:
+#      storagebase: !type:AllSelector
+#        children:
+#        - id: ClothingMaskBreath
+#        - id: EmergencyOxygenTankFilled
+#        - id: EmergencyMedipen
+#        - id: SpaceMedipen # Monke
+#        - id: Flare
+#        #- id: FoodBreadCottonNutriBatard #Monke
+#        #- id: DrinkWaterBottleFull #Monke #Monke end
+
 - type: entity
   parent: BoxSurvival
-  id: BoxMime
-  suffix: Mime, Emergency
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyOxygenTankFilled
-        - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodBreadNutriBatard
-        - id: DrinkWaterBottleFull
-
-- type: entity
-  parent: BoxSurvivalNitrogen
-  id: BoxMimeNitrogen
-  suffix: Mime, Emergency N2
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyNitrogenTankFilled
-        - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodBreadNutriBatard
-        - id: DrinkWaterBottleFull
-  - type: Sprite
-    layers:
-    - state: internals
-    - state: nitrogentank
-  - type: Label
-    currentLabel: reagent-name-nitrogen
-
-- type: entity
-  parent: BoxSurvival
-  id: BoxMimeMoth
-  suffix: Mime, Emergency moth
-  components:
-  - type: EntityTableContainerFill
-    containers:
-      storagebase: !type:AllSelector
-        children:
-        - id: ClothingMaskBreath
-        - id: EmergencyOxygenTankFilled
-        - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodBreadCottonNutriBatard
-        - id: DrinkWaterBottleFull
-
-- type: entity
-  parent: BoxCardboard
   id: BoxSurvivalSyndicate
   name: extended-capacity survival box
   description: It's a box with basic internals inside. This one is labelled to contain an extended-capacity tank.
@@ -292,8 +312,9 @@
         - id: ClothingMaskGasSyndicate
         - id: ExtendedEmergencyOxygenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
+        - id: SpaceMedipen # Monke
+        #- id: Flare #Monke
+        #- id: FoodSnackNutribrick #Monke
   - type: Sprite
     layers:
     - state: internals
@@ -311,8 +332,9 @@
         - id: ClothingMaskGasSyndicate
         - id: ExtendedEmergencyNitrogenTankFilled
         - id: EmergencyMedipen
-        - id: Flare
-        - id: FoodSnackNutribrick
+        - id: SpaceMedipen # Monke
+        #- id: Flare #Monke
+        #- id: FoodSnackNutribrick #Monke
   - type: Sprite
     layers:
     - state: internals

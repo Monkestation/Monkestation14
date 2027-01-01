@@ -82,6 +82,17 @@ public sealed partial class BinglePitComponent : Component
     /// </summary>
     public HashSet<EntityUid?> BingleGhostRoles = [];
 
+    /// <summary>
+    /// Keep track of the point multiplier for the pit.
+    /// </summary>
+    public int PointMultiplier = 1;
+
+    /// <summary>
+    /// Bongle multiplies point generation by this much.
+    /// </summary>
+    [DataField]
+    public int BongleMultiplier = 2;
+
     // Monkestation addition - random announcers
     /// <summary>
     /// The sound to play when the pit reaches level 5

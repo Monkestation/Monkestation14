@@ -48,7 +48,7 @@
   - EnergySwordDoubleRed
   storage:
     back:
-    - BoxSurvivalSlotsSyndicate
+    - BoxSurvivalSyndicate #Monke
 
 - type: startingGear
   id: ChosenOneProtagGear
@@ -104,7 +104,7 @@
     - ClothingNeckStoleChaplain
     - ClothingHeadHatHoodVoidCloak
     - ClothingOuterHoodieChaplain
-    - BoxSurvivalSlots
+    - BoxSurvival #Monke
 
 - type: startingGear
   id: VoxRaiderAntagGear
@@ -120,7 +120,7 @@
     back: ClothingBackpack
   storage:
     back:
-    - BoxSurvivalSlotsNitrogen
+    - BoxSurvivalNitrogen #Monke
     - ExtendedEmergencyNitrogenTankFilled
     - ChameleonProjector
     - DartGun
@@ -133,15 +133,15 @@
 - type: startingGear
   id: SantaGear
   equipment:
-    ears: ClothingHeadsetCentCom
+    ears: ClothingHeadsetSantaUnremoveable
     head: ClothingHeadHatSantahat
-    jumpsuit: ClothingUniformJumpsuitColorWhite
+    jumpsuit: ClothingUniformJumpsuitSanta
     shoes: ClothingShoesColorBlack
-    id: CentcomPDA
+    id: SantaPDA
     pocket1: FoodBakedCookie
     pocket2: DrinkGlassWhite
     gloves: ClothingHandsGlovesColorWhite
     outerClothing: ClothingOuterSanta
-    back: ClothingBackpackSantasSack
+    back: ClothingBackpackSantasSackUnremoveable
   inhand:
-  - SantaCannonRegenerating
+  - SantaCannonRegeneratingUnremoveable

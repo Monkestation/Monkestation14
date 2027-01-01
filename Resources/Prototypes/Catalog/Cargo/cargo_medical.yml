@@ -106,7 +106,7 @@
     sprite: _Omu/Clothing/Head/Hoods/Bio/virology.rsi # Omu
     state: icon
   product: CrateVirologyBiosuit
-  cost: 800
+  cost: 850 # Goob
   category: cargoproduct-category-name-medical
   group: market
 
