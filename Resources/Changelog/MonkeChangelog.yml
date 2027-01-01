@@ -597,5 +597,12 @@
   id: 67
   time: '2027-01-01T00:48:16Z'
   url: https://github.com/Monkestation/Monkestation14/pull/89
+- author: Fiya
+  changes:
+  - message: Service access for Clown, Mime, and Chaplain
+    type: Add
+  id: 68
+  time: '2027-01-01T00:49:19Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/92
 Name: Monkelog
 Order: -2
