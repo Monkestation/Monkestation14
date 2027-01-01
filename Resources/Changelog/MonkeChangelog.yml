@@ -670,5 +670,12 @@
   id: 75
   time: '2027-01-01T04:46:21Z'
   url: https://github.com/Monkestation/Monkestation14/pull/99
+- author: Fiya
+  changes:
+  - message: You can now wear the firefighting backtank in your suitstorage.
+    type: Tweak
+  id: 76
+  time: '2027-01-01T04:48:58Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/104
 Name: Monkelog
 Order: -2
