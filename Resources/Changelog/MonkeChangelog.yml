@@ -526,5 +526,14 @@
   id: 58
   time: '2027-01-01T00:00:45Z'
   url: https://github.com/Monkestation/Monkestation14/pull/73
+- author: raincall
+  changes:
+  - message: Ported the longcoats from delta v, look in command loadouts
+    type: Add
+  - message: Medical doctors have like 2 more shoes in their loadout hooray
+    type: Tweak
+  id: 59
+  time: '2027-01-01T00:07:40Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/74
 Name: Monkelog
 Order: -2
