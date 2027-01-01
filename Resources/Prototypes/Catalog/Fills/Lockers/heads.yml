@@ -170,7 +170,7 @@
     - id: BoxCECircuitboards
     # - id: RCD # Goobstation
     - id: RCDAmmo
-    - id: RPD
+    - id: RPDRechargingCE # Omu, replace with recharging RPD
     - id: RCDAmmo
     - id: RubberStampCE
     - id: MetalFoamGrenade
