@@ -677,5 +677,12 @@
   id: 76
   time: '2027-01-01T04:48:58Z'
   url: https://github.com/Monkestation/Monkestation14/pull/104
+- author: Blumbee
+  changes:
+  - message: Medical masks and gloves are now self sterilizing.
+    type: Tweak
+  id: 77
+  time: '2027-01-02T01:17:16Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/107
 Name: Monkelog
 Order: -2
