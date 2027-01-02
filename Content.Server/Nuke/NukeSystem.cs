@@ -29,6 +29,7 @@ using Robust.Shared.Map.Components;
 using Robust.Shared.Random;
 using Robust.Shared.Utility;
 using Robust.Shared.Timing;
+using Content.Server._Starlight.Lock;
 
 namespace Content.Server.Nuke;
 
@@ -53,8 +54,8 @@ public sealed partial class NukeSystem : EntitySystem // Goob
     [Dependency] private readonly GameTicker _gameTicker = default!; // Goobstation
     [Dependency] private readonly TurfSystem _turf = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
-
     [Dependency] private readonly AnnouncerManager _announcerManager = default!; // Monkestation edit - announcer variation
+    [Dependency] private readonly DigitalLockSystem _digitalLock = default!; // Starlight-edit
 
     /// <summary>
     ///     Used to calculate when the nuke song should start playing for maximum kino with the nuke sfx
@@ -246,7 +247,7 @@ public sealed partial class NukeSystem : EntitySystem // Goob
 
     private void OnKeypadButtonPressed(EntityUid uid, NukeComponent component, NukeKeypadMessage args)
     {
-        PlayNukeKeypadSound(uid, args.Value, component);
+        component.LastPlayedKeypadSemitones = _digitalLock.PlayKeypadSound(uid, args.Value, component.LastPlayedKeypadSemitones, component.KeypadPressSound); // Starlight-edit
 
         if (component.Status != NukeStatus.AWAIT_CODE)
             return;
@@ -442,6 +443,7 @@ public sealed partial class NukeSystem : EntitySystem // Goob
         _ui.SetUiState(uid, NukeUiKey.Key, state);
     }
 
+    /* Starlight-edit: Moved to digital lock system
     private void PlayNukeKeypadSound(EntityUid uid, int number, NukeComponent? component = null)
     {
         if (!Resolve(uid, ref component))
@@ -473,6 +475,7 @@ public sealed partial class NukeSystem : EntitySystem // Goob
         opts = AudioHelpers.ShiftSemitone(opts, semitoneShift).AddVolume(-5f);
         _audio.PlayPvs(component.KeypadPressSound, uid, opts);
     }
+    */
 
     public string GenerateRandomNumberString(int length)
     {

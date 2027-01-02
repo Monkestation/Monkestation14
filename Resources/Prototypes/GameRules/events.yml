@@ -36,6 +36,7 @@
     # - id: CrewletOmen # Omu # Monkestation doesn't want midround crewlets. For now
     - !type:NestedSelector # Goobstation
       tableId: FestiveEventTable
+    - id: SyndicateDeadDrop #Starlight
 
 - type: entityTable
   id: BasicAntagEventsTable
