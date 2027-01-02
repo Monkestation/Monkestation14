@@ -8,7 +8,6 @@ ticket-crime-obstruction-justice = Obstruction of Justice
 ticket-crime-vigilantism = Vigilantism
 ticket-crime-pickpocketing = Pickpocketing
 ticket-crime-neglience = Neglience
-ticket-crime-trespass = Trespass
 ticket-crime-fine-evasion = Fine Evasion
 ticket-crime-disturbing-peace = Disturbing the Peace
 ticket-crime-discriminatory-language = Discriminatory Language
