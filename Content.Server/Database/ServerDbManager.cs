@@ -173,6 +173,53 @@ namespace Content.Server.Database
         /// </summary>
         /// <param name="data">The data to set</param>
         Task SetRoleTimeExemptions(NetUserId userId, List<MonkestationRoleTimeExemption> data);
+
+        /// <summary>
+        /// Gets all of the token purchases for a player
+        /// </summary>
+        /// <param name="player">The player to get the purchases for</param>
+        /// <param name="cancel"></param>
+        /// <returns></returns>
+        Task<List<MonkestationTokenPurchase>> GetTokenPurchases(Guid player, CancellationToken cancel);
+
+        /// <summary>
+        /// Gets all of the token purchases for a player
+        /// </summary>
+        /// <param name="player">The player to get the purchases for</param>
+        /// <returns></returns>
+        Task<List<MonkestationTokenPurchase>> GetTokenPurchases(Guid player);
+
+        /// <summary>
+        /// Gets the oldest unused token of a specified type
+        /// </summary>
+        /// <param name="player">The player to check</param>
+        /// <param name="tokenType">The type of token to check</param>
+        /// <returns>The found token</returns>
+        Task<MonkestationTokenPurchase?> GetUnusedTokenOfType(Guid player, string tokenType);
+
+        /// <summary>
+        /// Gets the oldest unused token of a specified type
+        /// </summary>
+        /// <param name="player">The player to check</param>
+        /// <param name="tokenType">The type of token to check</param>
+        /// <param name="cancellationToken"></param>
+        /// <returns>The found token</returns>
+        Task<MonkestationTokenPurchase?> GetUnusedTokenOfType(Guid player, string tokenType, CancellationToken cancellationToken);
+
+        /// <summary>
+        /// Adds a token purchase to a user
+        /// </summary>
+        /// <returns></returns>
+        Task AddTokenPurchase(Guid userId, string tokenType, int roundId, Guid? admin);
+
+        /// <summary>
+        /// Edits a token to mark it as used
+        /// </summary>
+        /// <param name="id">The ID of the token to use</param>
+        /// <param name="round">The round the token is being used in</param>
+        /// <param name="admin">The admin, if any, that used this token</param>
+        /// <returns></returns>
+        Task EditTokenPurchase(int id, int round, Guid? admin);
         // Monkestation edit end
 
         #endregion
@@ -670,6 +717,44 @@ namespace Content.Server.Database
         {
             DbWriteOpsMetric.Inc();
             return RunDbCommand(() => _db.SetRoleTimeExemptions(userId, data));
+        }
+
+        public Task<List<MonkestationTokenPurchase>> GetTokenPurchases(Guid player, CancellationToken cancel)
+        {
+            DbReadOpsMetric.Inc();
+            return RunDbCommand(() => _db.GetTokenPurchases(player, cancel));
+        }
+
+        public Task<List<MonkestationTokenPurchase>> GetTokenPurchases(Guid player)
+        {
+            DbReadOpsMetric.Inc();
+            return RunDbCommand(() => _db.GetTokenPurchases(player));
+        }
+
+        public Task<MonkestationTokenPurchase?> GetUnusedTokenOfType(Guid player, string tokenType)
+        {
+            DbReadOpsMetric.Inc();
+            return RunDbCommand(() => _db.GetUnusedTokenOfType(player, tokenType));
+        }
+
+        public Task<MonkestationTokenPurchase?> GetUnusedTokenOfType(Guid player,
+            string tokenType,
+            CancellationToken cancellationToken)
+        {
+            DbReadOpsMetric.Inc();
+            return RunDbCommand(() => _db.GetUnusedTokenOfType(player, tokenType, cancellationToken));
+        }
+
+        public Task AddTokenPurchase(Guid userId, string tokenType, int roundId, Guid? admin)
+        {
+            DbWriteOpsMetric.Inc();
+            return RunDbCommand(() => _db.AddTokenPurchase(userId, tokenType, roundId, admin));
+        }
+
+        public Task EditTokenPurchase(int id, int round, Guid? admin)
+        {
+            DbWriteOpsMetric.Inc();
+            return RunDbCommand(() => _db.EditTokenPurchase(id, round, admin));
         }
         // Monkestation edit end
 

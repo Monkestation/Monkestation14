@@ -3,6 +3,7 @@ using Content.Goobstation.Server.IoC;
 using Content.Goobstation.Server.VoiceChat;
 using Content.Goobstation.Common.JoinQueue;
 using Content.Goobstation.Common.ServerCurrency;
+using Content.Goobstation.Server._Monkestation.Tokens;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
@@ -15,6 +16,10 @@ public sealed class EntryPoint : GameServer
     private VoiceLogManager _voiceLogs = default!;
     private ICommonCurrencyManager _curr = default!;
     private IJoinQueueManager _joinQueue = default!;
+
+    // Monkestation edit start
+    private TokenManager _tokenManager = default!;
+    // Monkestation edit end
 
     public override void Init()
     {
@@ -37,6 +42,11 @@ public sealed class EntryPoint : GameServer
 
         _curr = IoCManager.Resolve<ICommonCurrencyManager>();
         _curr.Initialize();
+
+        // Monkestation edit start
+        _tokenManager = IoCManager.Resolve<TokenManager>();
+        _tokenManager.Initialize();
+        // Monkestation edit end
     }
 
     public override void Update(ModUpdateLevel level, FrameEventArgs frameEventArgs)
@@ -58,5 +68,9 @@ public sealed class EntryPoint : GameServer
         _curr.Shutdown();
         _voiceManager.Shutdown();
         _voiceLogs.Shutdown();
+
+        // Monkestation edit start
+        _tokenManager.Shutdown();
+        // Monkestation edit end
     }
 }

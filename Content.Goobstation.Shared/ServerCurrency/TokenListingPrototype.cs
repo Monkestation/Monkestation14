@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+using Content.Goobstation.Shared._Monkestation.Tokens;
 using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Shared.ServerCurrency;
@@ -22,6 +23,14 @@ public sealed partial class TokenListingPrototype : IPrototype
     [DataField("price", required: true)]
     public int Price { get; private set; }
 
-    [DataField("adminNote", required: true)]
+    [Obsolete("Token purchases no longer add an admin note")] // Monkestation edit
+    [DataField("adminNote")]
     public string AdminNote { get; private set; } = string.Empty;
+
+    /// <summary>
+    /// The self-service action to perform, leave blank to disallow self-service
+    /// </summary>
+    // Monkestation addition
+    [DataField, NonSerialized]
+    public TokenUseData? SelfServiceData;
 }

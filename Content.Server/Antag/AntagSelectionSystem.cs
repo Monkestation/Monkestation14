@@ -10,6 +10,7 @@ using Content.Server.GameTicking;
 using Content.Server.GameTicking.Events;
 using Content.Server.GameTicking.Rules;
 using Content.Goobstation.Shared.MisandryBox.Thunderdome;
+using Content.Server._Monkestation.Tokens;
 using Content.Server.Ghost.Roles;
 using Content.Server.Ghost.Roles.Components;
 using Content.Server.Mind;
@@ -68,6 +69,10 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
     [Dependency] private readonly PlayTimeTrackingManager _playTimeManager = default!;
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
     [Dependency] private readonly ArrivalsSystem _arrivals = default!;
+
+    // Monkestation edit start
+    [Dependency] private readonly AntagTokenManager _antagTokens = default!;
+    // Monkestation edit end
 
     // arbitrary random number to give late joining some mild interest.
     public const float LateJoinRandomChance = 0.5f;
@@ -359,6 +364,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
                 set.Add(session); // Selection done!
                 Log.Debug($"Pre-selected {session.Name} as antagonist: {ToPrettyString(ent)}");
                 _adminLogger.Add(LogType.AntagSelection, $"Pre-selected {session.Name} as antagonist: {ToPrettyString(ent)}");
+                _antagTokens.PreSelect(session);
             }
         }
     }
@@ -416,6 +422,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
             set.Add(session);
             Log.Debug($"Pre-selected {session!.Name} as antagonist: {ToPrettyString(ent)}");
             _adminLogger.Add(LogType.AntagSelection, $"Pre-selected {session.Name} as antagonist: {ToPrettyString(ent)}");
+            _antagTokens.PreSelect(session);
         }
         else
         {
@@ -439,6 +446,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
                 ent.Comp.PreSelectedSessions.Add(def, set = new HashSet<ICommonSession>());
             set.Add(session);
             ent.Comp.AssignedSessions.Add(session);
+            _antagTokens.MakeAntag(session);
 
             // we shouldn't be blocking the entity if they're just a ghost or smth.
             if (!HasComp<GhostComponent>(session.AttachedEntity))
@@ -563,6 +571,7 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
     /// </summary>
     public AntagSelectionPlayerPool GetPlayerPool(Entity<AntagSelectionComponent> ent, IList<ICommonSession> sessions, AntagSelectionDefinition def)
     {
+        var tokenList = new List<ICommonSession>(); // Monkestation edit - the list of players using a token
         var preferredList = new List<ICommonSession>();
         var fallbackList = new List<ICommonSession>();
         foreach (var session in sessions)
@@ -573,18 +582,35 @@ public sealed partial class AntagSelectionSystem : GameRuleSystem<AntagSelection
             if (ent.Comp.PreSelectedSessions.TryGetValue(def, out var preSelected) && preSelected.Contains(session))
                 continue;
 
+            var hasUsedToken = _antagTokens.HasActiveToken(session); // Monkestation edit
+
             // Add player to the appropriate antag pool
+            // Monkestation edit - add to token pool if token pool
             if (ValidAntagPreference(session, def.PrefRoles))
             {
-                preferredList.Add(session);
+                if (hasUsedToken)
+                {
+                    tokenList.Add(session);
+                }
+                else
+                {
+                    preferredList.Add(session);
+                }
             }
             else if (ValidAntagPreference(session, def.FallbackRoles))
             {
-                fallbackList.Add(session);
+                if (hasUsedToken)
+                {
+                    tokenList.Add(session);
+                }
+                else
+                {
+                    fallbackList.Add(session);
+                }
             }
         }
 
-        return new AntagSelectionPlayerPool(new() { ToWeightsDict(preferredList), ToWeightsDict(fallbackList) }); // Goobstation
+        return new AntagSelectionPlayerPool(new() { ToWeightsDict(tokenList), ToWeightsDict(preferredList), ToWeightsDict(fallbackList) }); // Goobstation - Monkestation add tokens
     }
 
     /// <summary>
