@@ -702,5 +702,15 @@
   id: 79
   time: '2027-01-02T01:21:15Z'
   url: https://github.com/Monkestation/Monkestation14/pull/108
+- author: adamsong
+  changes:
+  - message: Re-added antag tokens!
+    type: Add
+  - message: Changed antag tokens to be antag priority instead of having to ahelp
+      for an antag!
+    type: Tweak
+  id: 80
+  time: '2027-01-02T03:27:45Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/106
 Name: Monkelog
 Order: -2
