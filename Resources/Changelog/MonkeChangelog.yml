@@ -691,5 +691,16 @@
   id: 78
   time: '2027-01-02T01:16:59Z'
   url: https://github.com/Monkestation/Monkestation14/pull/109
+- author: Blumbee
+  changes:
+  - message: Security tickets are now visually unique.
+    type: Tweak
+  - message: Security tickets are now up to date with spacelaw.
+    type: Tweak
+  - message: Security now allows 15 minutes for you to pay your fines.
+    type: Tweak
+  id: 79
+  time: '2027-01-02T01:21:15Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/108
 Name: Monkelog
 Order: -2
