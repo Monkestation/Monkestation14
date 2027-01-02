@@ -15,8 +15,8 @@
       proto: VGRoidBlob
     - !type:PrototypeDunGen
       proto: VGRoidExterior
-    - !type:PrototypeDunGen
-      proto: VGRoidSmaller
+#    - !type:PrototypeDunGen    Omu commented as its cool, but laggy
+#      proto: VGRoidSmaller
     - !type:PrototypeDunGen
       proto: VGRoidSmallPaths
       inheritDungeons: All
@@ -33,56 +33,56 @@
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockIron
-      count: 50
-      minGroupSize: 20
-      maxGroupSize: 30
+      count: 30 #Monke
+      minGroupSize: 10 #Monke
+      maxGroupSize: 20 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockCoal
-      count: 50
-      minGroupSize: 15
-      maxGroupSize: 20
+      count: 30 #Monke
+      minGroupSize: 5 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockQuartz
-      count: 50
-      minGroupSize: 20
-      maxGroupSize: 30
+      count: 30 #Monke
+      minGroupSize: 5 #Monke
+      maxGroupSize: 15 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockGold
-      count: 50
-      minGroupSize: 10
-      maxGroupSize: 20
+      count: 30 #Monke
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockSilver
-      count: 50
-      minGroupSize: 10
-      maxGroupSize: 20
+      count: 30 #Monke
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockPlasma
-      count: 50
-      minGroupSize: 10
-      maxGroupSize: 20
+      count: 30 #Monke
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockUranium
-      count: 50
-      minGroupSize: 10
-      maxGroupSize: 20
+      count: 30 #Monke
+      minGroupSize: 1 #Monke
+      maxGroupSize: 10 #Monke
     - !type:OreDunGen #Goob wiznerf partial revert
       replacement: IronRock
       entity: IronRockBananium
-      count: 50
-      minGroupSize: 5
-      maxGroupSize: 10
+      count: 15 #Monke
+      minGroupSize: 1 #Monke
+      maxGroupSize: 5 #Monke
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockArtifactFragment
-      count: 50
-      minGroupSize: 2
+      count: 15 #Monke
+      minGroupSize: 1 #Monke
       maxGroupSize: 4
     - !type:OreDunGen
       replacement: IronRock
@@ -93,16 +93,22 @@
     - !type:OreDunGen # Goobstation
       replacement: IronRock
       entity: IronRockBSCrystal
-      count: 40
-      minGroupSize: 2
+      count: 10 #Monke
+      minGroupSize: 1 #Monke
       maxGroupSize: 5
     - !type:OreDunGen
       replacement: IronRock
       entity: IronRockGibtonite
-      count: 60 # you don't really hit it on purpose so it should be common
+      count: 30 #Monke
       minGroupSize: 1
       maxGroupSize: 1
-
+    - !type:OreDunGen #Monke
+      replacement: IronRock
+      entity: IronRockSalt
+      count: 15 
+      minGroupSize: 1
+      maxGroupSize: 6
+    
 # Configs
 - type: dungeonConfig
   id: VGRoidBlob
@@ -191,11 +197,11 @@
     - id: SalvageSpawnerMobMiningAsteroid
       amount: 1
 
-#- type: dungeonConfig
-#  id: VGRoidInteriorDungeons
-#  minCount: 3
-#  maxCount: 5
-#  # Just randomly spawn these in bounds, doesn't really matter if they go out.
+- type: dungeonConfig
+  id: VGRoidInteriorDungeons
+  minCount: 3
+  maxCount: 5
+  # Just randomly spawn these in bounds, doesn't really matter if they go out.
 
 - type: dungeonConfig
   id: VGRoidSmallPaths
@@ -226,8 +232,8 @@
     - id: SalvageSpawnerMobMiningAsteroid
       amount: 1
 
-#- type: dungeonConfig
-#  id: VGRoidOres
+- type: dungeonConfig     #Omu - uncommented for vgroid LL replacement.
+  id: VGRoidOres
 
 # Fill with rocks.
 - type: dungeonConfig

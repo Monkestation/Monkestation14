@@ -77,6 +77,10 @@
           paths:
             - /Maps/_Goobstation/Shuttles/trading_outpost.yml #Goobstation
           nameDataset: TradeStationNames
+        mining: !type:GridSpawnGroup #Monke start
+          paths:
+          - /Maps/Shuttles/mining.yml
+          nameDataset: MiningShuttleNames #Monke end
         # Spawn last
         ruins: !type:GridSpawnGroup
           hide: true
@@ -119,21 +123,22 @@
           - ChunkDebrisSmall
           - ChunkDebrisSmall
           - ChunkDebris
-        # goob - no vgroid
-        #vgroid: !type:DungeonSpawnGroup
-        #  minimumDistance: 300
-        #  maximumDistance: 350
-        #  nameDataset: NamesBorer
-        #  stationGrid: false
-        #  addComponents:
-        # - type: Gravity
-        #    enabled: true
-        #    inherent: true
-        #  - type: IFF
-        #    flags: HideLabel
-        #    color: "#d67e27"
-        #  protos:
-        #  - VGRoid
+
+        vgroid: !type:DungeonSpawnGroup #Monke, return of the king
+          minimumDistance: 300
+          maximumDistance: 350
+          nameDataset: NamesBorer
+          stationGrid: false
+          addComponents:
+          #- type: ForceAnchor  #Omu add force anchor #Monke, to be added with gas mining (_NF c#)
+          - type: Gravity
+            enabled: true
+            inherent: true
+          #- type: IFF
+          #  flags: HideLabel
+          #  color: "#d67e27"
+          protos:
+          - VGRoid
 
 - type: entity
   id: BaseStationCentcomm
