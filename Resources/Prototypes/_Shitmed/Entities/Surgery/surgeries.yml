@@ -229,6 +229,37 @@
   - type: SurgeryTraumaPresentCondition
     trauma: Braindeath
 
+- type: entity
+  parent: BasePartSurgery
+  id: SurgeryRepairArtery
+  name: Repair Severed Artery
+  components:
+  - type: Surgery
+    requirement: SurgeryOpenIncision
+    steps:
+    - SurgeryStepClampInternalBleeders
+    - SurgeryStepRepairArtery
+  - type: SurgeryPartCondition
+    parts: [ Head, Groin, Arm, Leg ]
+  - type: SurgeryTraumaPresentCondition
+    trauma: VeinsDamage
+
+- type: entity
+  parent: BasePartSurgery
+  id: SurgeryRepairLung
+  name: Reinflate Collapsed Lung
+  components:
+  - type: Surgery
+    requirement: SurgeryOpenIncision
+    steps:
+    - SurgeryStepSawBones
+    - SurgeryStepClampInternalBleeders
+    - SurgeryStepRepairLung
+  - type: SurgeryPartCondition
+    parts: [ Chest ]
+  - type: SurgeryTraumaPresentCondition
+    trauma: CollapsedLung
+
 # Omu start - IPC parity is good
 - type: entity
   parent: BasePartSurgery

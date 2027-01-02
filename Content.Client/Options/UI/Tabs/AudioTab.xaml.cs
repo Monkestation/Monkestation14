@@ -94,6 +94,8 @@ public sealed partial class AudioTab : Control
         Control.AddOptionCheckBox(CCVars.BwoinkSoundEnabled, BwoinkSoundCheckBox);
         Control.AddOptionCheckBox(StarlightCCVars.RadioChimeMuted, RadioChimeMuteCheckBox); // Starlight
 
+        AddGoobOptions(); // Goob
+
         Control.Initialize();
     }
 

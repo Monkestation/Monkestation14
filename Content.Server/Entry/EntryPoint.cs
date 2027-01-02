@@ -84,6 +84,7 @@ namespace Content.Server.Entry
 
         // Monkestation start
         [Dependency] private readonly RoleTimeExemptionManager _roleTimeExemptionManager = default!;
+
         // Monkestation end
 
         public override void PreInit()

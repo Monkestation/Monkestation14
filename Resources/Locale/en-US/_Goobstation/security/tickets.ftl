@@ -1,14 +1,14 @@
-ticket-crime-disturbance = Disturbance
-ticket-crime-petty-theft = Petty Theft
-ticket-crime-illegal-substances = Possession/Use of Illegal Substances
-ticket-crime-trespass = Trespass
-ticket-crime-vandalism = Vandalism
-ticket-crime-animal-cruelty = Animal Cruelty
-ticket-crime-property-damage = Damage/Destruction of Property
-ticket-crime-endangerment = Endangerment
-ticket-crime-failure-to-comply = Failure to Comply
-ticket-crime-restricted-gear = Possession of Restricted Gear
-ticket-crime-rioting = Rioting
+#ticket-crime-disturbance = Disturbance
+#ticket-crime-petty-theft = Petty Theft
+#ticket-crime-illegal-substances = Possession/Use of Illegal Substances
+#ticket-crime-trespass = Trespass
+#ticket-crime-vandalism = Vandalism
+#ticket-crime-animal-cruelty = Animal Cruelty
+#ticket-crime-property-damage = Damage/Destruction of Property
+#ticket-crime-endangerment = Endangerment
+#ticket-crime-failure-to-comply = Failure to Comply
+#ticket-crime-restricted-gear = Possession of Restricted Gear
+#ticket-crime-rioting = Rioting
 
 #Monke, added formating
 ticket-item-name = ticket #{$number}

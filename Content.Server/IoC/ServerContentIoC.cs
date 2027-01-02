@@ -5,6 +5,7 @@ using Content.Server._MACRO.Announcements;
 using Content.Server._RMC14.LinkAccount; // RMC - Patreon
 using Content.Server._Monkestation.Administration.Managers;
 using Content.Server._Monkestation.Discord.Commands;
+using Content.Server._Monkestation.Tokens;
 using Content.Server.Administration;
 using Content.Server.Administration.Logs;
 using Content.Server.Administration.Managers;
@@ -62,6 +63,7 @@ internal static class ServerContentIoC
         deps.Register<IGameMapManager, GameMapManager>();
         deps.Register<RulesManager, RulesManager>();
         deps.Register<IBanManager, BanManager>();
+        deps.Register<Content.Server._Goobstation.Administration.BanScopeManager>(); // Goob
         deps.Register<ContentNetworkResourceManager>();
         deps.Register<IAdminNotesManager, AdminNotesManager>();
         deps.Register<GhostKickManager>();
@@ -93,6 +95,7 @@ internal static class ServerContentIoC
         deps.Register<RoleTimeExemptionManager>();
         deps.Register<AnnouncerManager>();
         deps.Register<StatusDiscordCommand>();
+        deps.Register<AntagTokenManager>();
         // Monkestation end
     }
 }

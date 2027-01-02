@@ -773,6 +773,37 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.ToTable("ban_round", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Server.Database.BanScope", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasColumnName("ban_scope_id");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("BanId")
+                        .HasColumnType("integer")
+                        .HasColumnName("ban_id");
+
+                    b.Property<byte>("Type")
+                        .HasColumnType("smallint")
+                        .HasColumnName("type");
+
+                    b.Property<string>("Value")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("value");
+
+                    b.HasKey("Id")
+                        .HasName("PK_ban_scope");
+
+                    b.HasIndex("BanId", "Type", "Value")
+                        .IsUnique();
+
+                    b.ToTable("ban_scope", (string)null);
+                });
+
             modelBuilder.Entity("Content.Server.Database.BanTemplate", b =>
                 {
                     b.Property<int>("Id")
@@ -1996,6 +2027,50 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.ToTable("whitelist", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Shared.Database.MonkestationTokenPurchase", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasColumnName("monkestation_token_purchases_id");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<Guid?>("GrantingAdmin")
+                        .HasColumnType("uuid")
+                        .HasColumnName("granting_admin");
+
+                    b.Property<int>("PurchaseRound")
+                        .HasColumnType("integer")
+                        .HasColumnName("purchase_round");
+
+                    b.Property<string>("TokenType")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("token_type");
+
+                    b.Property<int?>("UsedRound")
+                        .HasColumnType("integer")
+                        .HasColumnName("used_round");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("uuid")
+                        .HasColumnName("user_id");
+
+                    b.Property<Guid?>("UsingAdmin")
+                        .HasColumnType("uuid")
+                        .HasColumnName("using_admin");
+
+                    b.HasKey("Id")
+                        .HasName("PK_monkestation_token_purchases");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("UserId", "TokenType", "UsedRound");
+
+                    b.ToTable("monkestation_token_purchases", (string)null);
+                });
+
             modelBuilder.Entity("PlayerRound", b =>
                 {
                     b.Property<int>("PlayersId")
@@ -2362,6 +2437,18 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.Navigation("Ban");
 
                     b.Navigation("Round");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.BanScope", b =>
+                {
+                    b.HasOne("Content.Server.Database.Ban", "Ban")
+                        .WithMany("Scopes")
+                        .HasForeignKey("BanId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_ban_scope_ban_ban_id");
+
+                    b.Navigation("Ban");
                 });
 
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>
@@ -2816,6 +2903,8 @@ namespace Content.Server.Database.Migrations.Postgres
                     b.Navigation("Roles");
 
                     b.Navigation("Rounds");
+
+                    b.Navigation("Scopes");
 
                     b.Navigation("Unban");
                 });

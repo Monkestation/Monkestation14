@@ -160,6 +160,7 @@
   # Goobstation start
   - type: Disposable
   - type: Sterile
+    permanent: true #Monke
   - type: Inflatable
     inflated: GloveBalloon
   - type: DiseaseProtection
@@ -182,6 +183,7 @@
     fiberMaterial: fibers-nitrile
   - type: FingerprintMask
   - type: Sterile # Goobstation
+    permanent: true #Monke
   - type: DiseaseProtection # Goobstation
     incoming:
       chanceMultipliers:

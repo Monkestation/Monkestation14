@@ -25,5 +25,14 @@
     <ProjectReference Include="..\Content.Shared.Database\Content.Shared.Database.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="Migrations\Postgres\20261125011546_monkestation_add_ticket_purchases.Designer.cs" />
+    <Compile Remove="Migrations\Postgres\20261125011546_monkestation_add_ticket_purchases.cs" />
+    <Compile Remove="Migrations\Sqlite\20261125011541_monkestation_add_ticket_purchases.Designer.cs" />
+    <Compile Remove="Migrations\Sqlite\20261125011541_monkestation_add_ticket_purchases.cs" />
+    <Compile Remove="Migrations\Sqlite\20261130005356_monkestation_add_ticket_purchases.Designer.cs" />
+    <Compile Remove="Migrations\Sqlite\20261130005356_monkestation_add_ticket_purchases.cs" />
+  </ItemGroup>
+
   <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />
 </Project>

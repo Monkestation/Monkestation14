@@ -727,6 +727,35 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.ToTable("ban_round", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Server.Database.BanScope", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("ban_scope_id");
+
+                    b.Property<int>("BanId")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("ban_id");
+
+                    b.Property<byte>("Type")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("type");
+
+                    b.Property<string>("Value")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("value");
+
+                    b.HasKey("Id")
+                        .HasName("PK_ban_scope");
+
+                    b.HasIndex("BanId", "Type", "Value")
+                        .IsUnique();
+
+                    b.ToTable("ban_scope", (string)null);
+                });
+
             modelBuilder.Entity("Content.Server.Database.BanTemplate", b =>
                 {
                     b.Property<int>("Id")
@@ -1897,6 +1926,48 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.ToTable("whitelist", (string)null);
                 });
 
+            modelBuilder.Entity("Content.Shared.Database.MonkestationTokenPurchase", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("monkestation_token_purchases_id");
+
+                    b.Property<Guid?>("GrantingAdmin")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("granting_admin");
+
+                    b.Property<int>("PurchaseRound")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("purchase_round");
+
+                    b.Property<string>("TokenType")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("token_type");
+
+                    b.Property<int?>("UsedRound")
+                        .HasColumnType("INTEGER")
+                        .HasColumnName("used_round");
+
+                    b.Property<Guid>("UserId")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("user_id");
+
+                    b.Property<Guid?>("UsingAdmin")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("using_admin");
+
+                    b.HasKey("Id")
+                        .HasName("PK_monkestation_token_purchases");
+
+                    b.HasIndex("UserId");
+
+                    b.HasIndex("UserId", "TokenType", "UsedRound");
+
+                    b.ToTable("monkestation_token_purchases", (string)null);
+                });
+
             modelBuilder.Entity("PlayerRound", b =>
                 {
                     b.Property<int>("PlayersId")
@@ -2263,6 +2334,18 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.Navigation("Ban");
 
                     b.Navigation("Round");
+                });
+
+            modelBuilder.Entity("Content.Server.Database.BanScope", b =>
+                {
+                    b.HasOne("Content.Server.Database.Ban", "Ban")
+                        .WithMany("Scopes")
+                        .HasForeignKey("BanId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired()
+                        .HasConstraintName("FK_ban_scope_ban_ban_id");
+
+                    b.Navigation("Ban");
                 });
 
             modelBuilder.Entity("Content.Server.Database.ConnectionLog", b =>
@@ -2717,6 +2800,8 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.Navigation("Roles");
 
                     b.Navigation("Rounds");
+
+                    b.Navigation("Scopes");
 
                     b.Navigation("Unban");
                 });
