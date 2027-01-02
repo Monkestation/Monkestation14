@@ -108,6 +108,8 @@
         color: "#5ba0cf" # Omu
   - type: Fiber
     fiberMaterial: fibers-nitrile
+  - type: Sterile #Monke
+    permanent: true
   - type: FingerprintMask
 
 - type: entity

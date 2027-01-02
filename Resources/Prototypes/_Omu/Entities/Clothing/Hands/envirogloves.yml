@@ -84,4 +84,6 @@
         color: "#EEEEEE"
   - type: Fiber
     fiberMaterial: fibers-latex
+  - type: Sterile #Monke
+    permanent: true
   - type: FingerprintMask
