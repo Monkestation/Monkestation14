@@ -684,5 +684,12 @@
   id: 77
   time: '2027-01-02T01:17:16Z'
   url: https://github.com/Monkestation/Monkestation14/pull/107
+- author: adamsong
+  changes:
+  - message: Added upstream changes, check their changelog for details!
+    type: Add
+  id: 78
+  time: '2027-01-02T01:16:59Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/109
 Name: Monkelog
 Order: -2
