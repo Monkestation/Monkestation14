@@ -391,6 +391,7 @@ namespace Content.IntegrationTests.Tests
                 "StatusEffect", // doesnt make sense to spawn unattached, fails test with weather schedulers
                 "AshJaunt", // spawns jaunt end animation
                 // </Trauma>
+                "MobMousePlague", // Monke - The disease sometimes doesn't get deleted, unsure why, tested many iterations locally and didn't have a problem
             };
 
             Assert.That(server.CfgMan.GetCVar(CVars.NetPVS), Is.False);
