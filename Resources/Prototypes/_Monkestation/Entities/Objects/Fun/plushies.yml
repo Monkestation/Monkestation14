@@ -1,3 +1,5 @@
+# SERVER PLUSHIES
+# Ook
 - type: entity
   parent: BasePlushie
   id: MSPlushieOok
@@ -28,3 +30,58 @@
     sprite: _Monkestation/Objects/Fun/Plushies/ook.rsi
     slots:
     - HEAD
+# ADMIN PLUSHIES
+# Skarlet
+- type: entity
+  parent: BasePlushie
+  id: MSPlushieAdminSkarlet
+  name: admiral deckard plushie
+  description: The face of the Department of Finance, cursed into a cute and marketable form. Probably don't want to anger the guy that handles your paychecks... Or his likeness, for that matter.
+  components:
+  - type: Sprite
+    sprite: _Monkestation/Objects/Fun/Plushies/Admins/skarlet.rsi
+    state: icon
+  - type: EmitSoundOnUse
+    sound: &PlushieSkarletUse
+      path: /Audio/_Goobstation/Machines/SlotMachine/slotmachine_spin.ogg
+  - type: EmitSoundOnLand
+    sound: &PlushieSkarletBoing
+      path: /Audio/Misc/boing.ogg
+  - type: EmitSoundOnActivate
+    sound: *PlushieSkarletUse
+  - type: EmitSoundOnTrigger
+    sound: *PlushieSkarletBoing
+  - type: EmitSoundOnCollide
+    sound: *PlushieSkarletBoing
+  - type: Edible
+    sound: &PlushieSkarletEat
+        path: /Audio/_Goobstation/Items/handling/ring_pickup.ogg
+  - type: MeleeWeapon
+    soundHit: *PlushieSkarletBoing
+# Deacon
+- type: entity
+  parent: BasePlushie
+  id: MSPlushieAdminDeacon
+  name: julian hardy plushie
+  description: For some reason, the clones thought their original was a good idea for a marketable plushie. And somehow this thing sells.
+  components:
+  - type: Sprite
+    sprite: _Monkestation/Objects/Fun/Plushies/Admins/deacon.rsi
+    state: icon
+  - type: EmitSoundOnUse
+    sound: &PlushieDeaconUse
+      path: /Audio/_Floofstation/Voice/Vulpkanin/gekker.ogg
+  - type: EmitSoundOnLand
+    sound: &PlushieDeaconBoing
+      path: /Audio/Misc/boing.ogg
+  - type: EmitSoundOnActivate
+    sound: *PlushieDeaconUse
+  - type: EmitSoundOnTrigger
+    sound: *PlushieDeaconBoing
+  - type: EmitSoundOnCollide
+    sound: *PlushieDeaconBoing
+  - type: Edible
+    sound: *PlushieDeaconBoing
+  - type: MeleeWeapon
+    soundHit: &PlushieDeaconHit
+        path: /Audio/_EinsteinEngines/Voice/Vulpkanin/vulpscream2.ogg
