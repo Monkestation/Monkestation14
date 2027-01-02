@@ -1,79 +1,79 @@
-- type: ticketableCrime
-  id: Disturbance
-  name: ticket-crime-disturbance
-  code: I-I
-  tier: 1
-  fine: 75
+#- type: ticketableCrime #Monke, we have our own law
+#  id: Disturbance
+#  name: ticket-crime-disturbance
+#  code: I-I
+#  tier: 1
+#  fine: 75
 
-- type: ticketableCrime
-  id: PettyTheft
-  name: ticket-crime-petty-theft
-  code: I-II
-  tier: 1
-  fine: 75
+#- type: ticketableCrime
+#  id: PettyTheft
+#  name: ticket-crime-petty-theft
+#  code: I-II
+#  tier: 1
+# fine: 75
 
-- type: ticketableCrime
-  id: IllegalSubstances
-  name: ticket-crime-illegal-substances
-  code: I-III
-  tier: 1
-  fine: 75
+#- type: ticketableCrime
+#  id: IllegalSubstances
+#  name: ticket-crime-illegal-substances
+#  code: I-III
+#  tier: 1
+#  fine: 75
 
-- type: ticketableCrime
-  id: Trespass
-  name: ticket-crime-trespass
-  code: I-IV
-  tier: 1
-  fine: 75
+#- type: ticketableCrime
+#  id: Trespass
+#  name: ticket-crime-trespass
+#  code: I-IV
+#  tier: 1
+#  fine: 75
 
-- type: ticketableCrime
-  id: Vandalism
-  name: ticket-crime-vandalism
-  code: I-V
-  tier: 1
-  fine: 75
+#- type: ticketableCrime
+#  id: Vandalism
+#  name: ticket-crime-vandalism
+#  code: I-V
+#  tier: 1
+#  fine: 75
 
-- type: ticketableCrime
-  id: AnimalCruelty
-  name: ticket-crime-animal-cruelty
-  code: II-I
-  tier: 2
-  fine: 150
+#- type: ticketableCrime
+#  id: AnimalCruelty
+#  name: ticket-crime-animal-cruelty
+#  code: II-I
+#  tier: 2
+#  fine: 150
 
-- type: ticketableCrime
-  id: PropertyDamage
-  name: ticket-crime-property-damage
-  code: II-II
-  tier: 2
-  fine: 150
+#- type: ticketableCrime
+#  id: PropertyDamage
+#  name: ticket-crime-property-damage
+#  code: II-II
+#  tier: 2
+#  fine: 150
 
-- type: ticketableCrime
-  id: Endangerment
-  name: ticket-crime-endangerment
-  code: II-III
-  tier: 2
-  fine: 150
+#- type: ticketableCrime
+#  id: Endangerment
+#  name: ticket-crime-endangerment
+#  code: II-III
+#  tier: 2
+#  fine: 150
 
-- type: ticketableCrime
-  id: FailureToComply
-  name: ticket-crime-failure-to-comply
-  code: II-IV
-  tier: 2
-  fine: 150
+#- type: ticketableCrime
+#  id: FailureToComply
+#  name: ticket-crime-failure-to-comply
+#  code: II-IV
+#  tier: 2
+#  fine: 150
 
-- type: ticketableCrime
-  id: RestrictedGear
-  name: ticket-crime-restricted-gear
-  code: II-V
-  tier: 2
-  fine: 150
+#- type: ticketableCrime
+#  id: RestrictedGear
+#  name: ticket-crime-restricted-gear
+#  code: II-V
+#  tier: 2
+#  fine: 150
 
-- type: ticketableCrime
-  id: Rioting
-  name: ticket-crime-rioting
-  code: II-VI
-  tier: 2
-  fine: 150
+#- type: ticketableCrime
+#  id: Rioting
+#  name: ticket-crime-rioting
+#  code: II-VI
+#  tier: 2
+#  fine: 150 #Monke end
 
 - type: entity
   parent: [ BaseItem, BaseSecurityContraband ]
@@ -129,8 +129,10 @@
     layers:
     - sprite: _Goobstation/Objects/Misc/security_ticket.rsi
       state: ticket
+      color: pink #Monke
     - sprite: _Goobstation/Objects/Misc/security_ticket.rsi
       state: ticket_words
+      color: pink #Monke
       map: ["enum.PaperVisualLayers.Writing"]
       visible: false
     - state: paper_stamp-generic
@@ -139,6 +141,15 @@
   - type: Ticket
   - type: Paper
     editingDisabled: true
+  - type: PaperVisuals #Monke start
+    backgroundImagePath: "/Textures/Interface/Paper/paper_background_perforated.svg.96dpi.png"
+    backgroundImageTile: true
+    backgroundModulate: pink
+    contentImageModulate: pink
+    backgroundPatchMargin: 0.0, 6.0, 0.0, 6.0
+    contentMargin: 12.0, 10.0, 12.0, 0.0
+    # This is a narrow piece of paper
+    maxWritableArea: 300.0, 350.0 #Monke end
 
 - type: entity
   parent: BaseComputerAiAccess

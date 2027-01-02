@@ -1,0 +1,97 @@
+- type: ticketableCrime 
+  id: Superficial_Vandalism
+  name: ticket-crime-superficial-vandalism
+  code: "103"
+  tier: 1
+  fine: 50
+
+- type: ticketableCrime 
+  id: Creating_a_Hazard
+  name: ticket-crime-creating-hazard
+  code: "108"
+  tier: 1
+  fine: 100
+
+- type: ticketableCrime 
+  id: Disorderly_Conduct
+  name: ticket-crime-disorderly-conduct
+  code: "111"
+  tier: 1
+  fine: 150
+
+- type: ticketableCrime 
+  id: Disruptive_Communication
+  name: ticket-crime-disruptive-communication
+  code: "114"
+  tier: 1
+  fine: 200
+
+- type: ticketableCrime 
+  id: Assault
+  name: ticket-crime-assault
+  code: "201"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Vandalism
+  name: ticket-crime-vandalism
+  code: "203"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Obstruction_of_Justice
+  name: ticket-crime-obstruction-justice
+  code: "205"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Vigilantism
+  name: ticket-crime-vigilantism
+  code: "206"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Pickpocketing
+  name: ticket-crime-pickpocketing
+  code: "207"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Neglience
+  name: ticket-crime-neglience
+  code: "208"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Trespass
+  name: ticket-crime-trespass
+  code: "209"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Fine_Evasion
+  name: ticket-crime-fine-evasion
+  code: "211"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Disturbing_the_Peace
+  name: ticket-crime-disturbing-peace
+  code: "214"
+  tier: 2
+  fine: 300
+
+- type: ticketableCrime 
+  id: Discriminatory_Language
+  name: ticket-crime-discriminatory-language
+  code: "215"
+  tier: 2
+  fine: 300
