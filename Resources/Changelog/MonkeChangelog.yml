@@ -712,5 +712,14 @@
   id: 80
   time: '2027-01-02T03:27:45Z'
   url: https://github.com/Monkestation/Monkestation14/pull/106
+- author: adamsong
+  changes:
+  - message: Added new features from upstream (again)!
+    type: Add
+  - message: ->
+    type: Tweak
+  id: 81
+  time: '2027-01-02T14:23:33Z'
+  url: https://github.com/Monkestation/Monkestation14/pull/113
 Name: Monkelog
 Order: -2
