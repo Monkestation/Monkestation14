@@ -41,3 +41,11 @@
     - CQC
   - type: StealTarget
     stealGroup: WeaponSecHeadSword
+
+- type: entity
+  parent: ClothingBeltBandolier
+  id: ClothingBeltBandolierHighCaliberFilled
+  suffix: Filled, 8 Gauge
+  components:
+  - type: BallisticAmmoProvider
+    proto: ShellShotgunHighCaliber

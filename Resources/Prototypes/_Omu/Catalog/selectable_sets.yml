@@ -39,6 +39,19 @@
   - WeaponEnergyShotgun
 
 - type: selectableSet
+  id: WardenHenriettaSet
+  name: selectable-set-warden-henrietta-name
+  description: selectable-set-warden-henrietta-description
+  sprite:
+    sprite: _Omu/Objects/Weapons/Guns/Lever/henrietta_icon_48x.rsi
+    state: base
+  content:
+  - WeaponLeverHenrietta
+  - ClothingBeltBandolierHighCaliberFilled
+  - MagazineBoxShotgunHighCaliberFlash
+  - MagazineBoxShotgunHighCaliberEnsnaring
+  
+- type: selectableSet
   id: BrigmedWeaponDisablerSMGSet
   name: selectable-set-brigmed-disabler-name
   description: selectable-set-brigmed-disabler-description

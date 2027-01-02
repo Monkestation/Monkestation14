@@ -2,6 +2,11 @@ selectable-set-warden-eshotty-name = Energy Shotgun
 selectable-set-warden-eshotty-description =
     The classic tool for quickly swapping straight to lethal.
 
+selectable-set-warden-henrietta-name = Henrietta
+selectable-set-warden-henrietta-description =
+    A dependable 8 gauge lever-action shotgun with a bayonet.
+    Comes with a bandolier and some ammo to keep her fed.
+    
 selectable-set-hos-belt-name = Qua Nar'Vulna
 selectable-set-hos-belt-description =
     An emulation,
