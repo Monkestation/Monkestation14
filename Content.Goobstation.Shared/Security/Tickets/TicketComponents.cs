@@ -71,7 +71,7 @@ public sealed partial class StationTicketsComponent : Component
     public int NextNumber = 1;
 
     [DataField]
-    public TimeSpan PayWindow = TimeSpan.FromMinutes(5);
+    public TimeSpan PayWindow = TimeSpan.FromMinutes(15); //Monke, was 5
 
     [DataField(customTypeSerializer: typeof(TimeOffsetSerializer)), AutoPausedField]
     public TimeSpan NextCheck;
